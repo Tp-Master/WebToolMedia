@@ -15,7 +15,31 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 </script>
-  
+
+  <style>
+    section#packages {
+      padding-bottom: 1.25rem !important;
+    }
+    #compare {
+      margin-bottom: 0 !important;
+    }
+    section.extras-band {
+      padding-top: 1.25rem !important;
+      padding-bottom: 2rem !important;
+    }
+    section.extras-band .section-head {
+      padding-top: 0 !important;
+      margin-bottom: 1.5rem !important;
+    }
+    @media (max-width: 768px) {
+      section#packages {
+        padding-bottom: 0.75rem !important;
+      }
+      section.extras-band {
+        padding-top: 0.75rem !important;
+      }
+    }
+  </style>
 </head>
 <body>
   <div class="bg-glow-orb orb-1"></div>
@@ -181,7 +205,7 @@
     </div>
   </section>
 
-  <section class="extras-band" style="padding-bottom: 2rem;">
+  <section class="extras-band">
     <div class="section-head reveal-up">
       <span class="eyebrow">Add-Ons & Optimization</span>
       <h2>Additional Services & Pricing</h2>
