@@ -130,58 +130,6 @@
     }
   }
   </script>
-
-  <style>
-    /* Expandable Half-Package Card Styles (Mobile & Desktop Friendly) */
-    .pkg-extra-content {
-      display: none;
-      margin-top: 0.5rem;
-      animation: pkgFadeIn 0.25s ease;
-    }
-
-    .pkg-card.is-expanded .pkg-extra-content {
-      display: block;
-    }
-
-    .pkg-toggle-btn {
-      width: 100%;
-      min-height: 44px;
-      margin: 0.75rem 0;
-      padding: 0.65rem 1rem;
-      background: rgba(56, 189, 248, 0.12);
-      color: #38bdf8;
-      border: 1px solid rgba(56, 189, 248, 0.35);
-      border-radius: 10px;
-      font-weight: 700;
-      font-size: 0.9rem;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.45rem;
-      transition: background 0.2s ease, border-color 0.2s ease;
-    }
-
-    .pkg-toggle-btn:hover,
-    .pkg-toggle-btn:focus-visible {
-      background: rgba(56, 189, 248, 0.22);
-      border-color: #38bdf8;
-    }
-
-    .pkg-toggle-btn .pkg-arrow {
-      transition: transform 0.25s ease;
-      display: inline-block;
-    }
-
-    .pkg-card.is-expanded .pkg-toggle-btn .pkg-arrow {
-      transform: rotate(180deg);
-    }
-
-    @keyframes pkgFadeIn {
-      from { opacity: 0; transform: translateY(-4px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-  </style>
 </head>
 <body>
   <div class="bg-glow-orb orb-1" aria-hidden="true"></div>
@@ -275,284 +223,271 @@
       </div>
     </section>
 
-    <!-- Main Website Packages Section (Redesigned Cards + One-by-One Shuffle) -->
+    <!-- Main Website Packages Section (Featured Front Card + Smaller Left/Right Cards + Left/Right Shuffle) -->
     <section class="container" id="packages">
       <div class="section-head reveal-up">
         <span class="eyebrow">Transparent Pricing &amp; Clear Ownership</span>
         <h2>Website Design &amp; Development Packages</h2>
-        <p>Choose the right website for your business. Click <strong>See Full Package</strong> on any card to view the remaining features plus hosting and domain running costs.</p>
+        <p>Use the left and right buttons to shuffle through all 5 packages. Every included feature is shown up front—click <strong>See Full Package</strong> to view <strong>Hosting &amp; Running Costs</strong> and hide it again.</p>
       </div>
 
-      <div class="packages-grid" id="packagesShuffleGrid">
-        <!-- Package 1: Landing Page Website -->
-        <article class="pkg-card featured pkg-shuffle-card" style="--shuffle-delay: 0ms;">
-          <span class="pkg-badge">Most Popular Starter</span>
-          <h3>1. Landing Page Website</h3>
-          <div class="price">From R1,500 <span>(once-off)</span></div>
-          <p class="pkg-desc">A professional online presence for businesses that want to attract customers and generate enquiries.</p>
+      <div class="pkg-stage-wrapper" id="pkgShuffleStage">
+        <button type="button" class="pkg-nav-btn pkg-nav-prev" id="pkgPrevBtn" aria-label="Previous Website Package">‹</button>
 
-          <ul class="pkg-features">
-            <li>Custom-designed single-page website</li>
-            <li>Professional homepage layout</li>
-            <li>Business introduction and description</li>
-            <li>Products or services section</li>
-            <li>WhatsApp enquiry button &amp; contact form</li>
-          </ul>
+        <div class="pkg-stage-track">
+          <!-- 1. Landing Page Website — From R1,500 -->
+          <article class="pkg-card featured" data-pkg-index="0">
+            <span class="pkg-badge">Single-Page Enquiry</span>
+            <h3>1. Landing Page Website</h3>
+            <div class="price">From R1,500</div>
+            <p class="pkg-desc">A professional online presence for businesses that want to attract customers and generate enquiries.</p>
 
-          <button type="button" class="pkg-toggle-btn" aria-expanded="false" onclick="togglePackageDetails(this)">
-            <span class="pkg-toggle-text">See Full Package</span>
-            <span class="pkg-arrow" aria-hidden="true">▼</span>
-          </button>
-
-          <div class="pkg-extra-content">
+            <div class="pkg-subhead">What's Included</div>
             <ul class="pkg-features">
-              <li>Contact information</li>
-              <li>Google Maps integration (where required)</li>
-              <li>Mobile and tablet compatibility</li>
-              <li>Basic SEO optimisation</li>
-              <li>Google Search Console &amp; Analytics setup</li>
-              <li>SSL connection &amp; domain connection</li>
+              <li>Custom-designed single-page website.</li>
+              <li>Professional homepage layout.</li>
+              <li>Business introduction and description.</li>
+              <li>Products or services section.</li>
+              <li>Contact information.</li>
+              <li>WhatsApp enquiry button.</li>
+              <li>Contact form.</li>
+              <li>Google Maps integration (where required).</li>
+              <li>Mobile and tablet compatibility.</li>
+              <li>Basic SEO optimisation.</li>
+              <li>Google Search Console setup.</li>
+              <li>Google Analytics setup.</li>
+              <li>SSL connection.</li>
+              <li>Domain connection.</li>
             </ul>
-            <div class="pkg-note">
-              <strong>Hosting &amp; Running Costs</strong>
-              <p>
-                • Development: <strong>From R1,500 (once-off)</strong><br>
-                • Hosting: <strong>From R99/month</strong> (Commercial static hosting)<br>
-                • Domain (.co.za): <strong>~R100–R130/year</strong><br>
-                <em>Ideal for: Startups, mechanics, salons, restaurants, contractors and small businesses.</em>
-              </p>
+
+            <button type="button" class="pkg-toggle-btn" aria-expanded="false" onclick="togglePackageDetails(this, true)">
+              <span>See Full Package</span>
+              <span aria-hidden="true">▼</span>
+            </button>
+
+            <div class="pkg-extra-content">
+              <div class="pkg-note">
+                <strong>Hosting &amp; Running Costs</strong>
+                <ul>
+                  <li>Website development: From R1,500 (once-off).</li>
+                  <li>Hosting: From R99 per month.</li>
+                  <li>Domain: Approximately R100–R130 per year for a .co.za domain.</li>
+                </ul>
+                <p class="pkg-meta-line"><strong>Hosting platform:</strong> Commercial static website hosting.</p>
+                <p class="pkg-meta-line"><strong>Ideal for:</strong> Startups, mechanics, salons, restaurants, contractors and small businesses.</p>
+              </div>
+              <button type="button" class="pkg-collapse-btn" onclick="togglePackageDetails(this, false)">
+                <span>Hide Full Package</span>
+                <span aria-hidden="true">▲</span>
+              </button>
             </div>
-          </div>
 
-          <a href="#quote" class="pkg-btn" onclick="selectPackage('Landing Page Website (From R1,500)')">Select Landing Page</a>
-        </article>
+            <a href="#quote" class="pkg-btn" onclick="selectPackage('Landing Page Website — From R1,500')">Select Landing Page</a>
+          </article>
 
-        <!-- Package 2: WordPress Website -->
-        <article class="pkg-card pkg-shuffle-card" style="--shuffle-delay: 120ms;">
-          <span class="pkg-badge">Self-Managed CMS</span>
-          <h3>2. WordPress Website</h3>
-          <div class="price">From R2,500 <span>(once-off)</span></div>
-          <p class="pkg-desc">A flexible website that allows you to manage and update your own content easily.</p>
+          <!-- 2. WordPress Website — From R2,500 -->
+          <article class="pkg-card" data-pkg-index="1">
+            <span class="pkg-badge">Self-Managed CMS</span>
+            <h3>2. WordPress Website</h3>
+            <div class="price">From R2,500</div>
+            <p class="pkg-desc">A flexible website that allows you to manage and update your own content.</p>
 
-          <ul class="pkg-features">
-            <li>WordPress installation and configuration</li>
-            <li>Up to 3 pages (About Us, Services/Products, Contact)</li>
-            <li>Professional mobile-responsive design</li>
-            <li>Contact forms &amp; WhatsApp integration</li>
-            <li>Full website administration access</li>
-          </ul>
-
-          <button type="button" class="pkg-toggle-btn" aria-expanded="false" onclick="togglePackageDetails(this)">
-            <span class="pkg-toggle-text">See Full Package</span>
-            <span class="pkg-arrow" aria-hidden="true">▼</span>
-          </button>
-
-          <div class="pkg-extra-content">
+            <div class="pkg-subhead">What's Included</div>
             <ul class="pkg-features">
-              <li>Google Maps integration</li>
-              <li>Basic SEO configuration</li>
-              <li>Google Analytics &amp; Search Console setup</li>
-              <li>Security configuration</li>
+              <li>WordPress installation and configuration.</li>
+              <li>Up to 3 pages.</li>
+              <li>Professional website design.</li>
+              <li>Mobile-responsive layout.</li>
+              <li>About Us page.</li>
+              <li>Services or Products page.</li>
+              <li>Contact page.</li>
+              <li>Contact forms.</li>
+              <li>WhatsApp integration.</li>
+              <li>Google Maps integration.</li>
+              <li>Basic SEO configuration.</li>
+              <li>Google Analytics setup.</li>
+              <li>Google Search Console setup.</li>
+              <li>Security configuration.</li>
+              <li>Website administration access.</li>
             </ul>
-            <div class="pkg-note">
-              <strong>Hosting &amp; Running Costs</strong>
-              <p>
-                • Development: <strong>From R2,500 (once-off)</strong><br>
-                • WordPress Hosting: <strong>From R90/month</strong> (WordPress-compatible commercial hosting)<br>
-                • Domain (.co.za): <strong>~R100–R130/year</strong><br>
-                <em>Ideal for: Businesses that regularly update their services, information, products or announcements.</em>
-              </p>
+
+            <button type="button" class="pkg-toggle-btn" aria-expanded="false" onclick="togglePackageDetails(this, true)">
+              <span>See Full Package</span>
+              <span aria-hidden="true">▼</span>
+            </button>
+
+            <div class="pkg-extra-content">
+              <div class="pkg-note">
+                <strong>Hosting &amp; Running Costs</strong>
+                <ul>
+                  <li>Website development: From R2,500 (once-off).</li>
+                  <li>WordPress hosting: From R90 per month.</li>
+                  <li>Domain: Approximately R100–R130 per year for a .co.za domain.</li>
+                </ul>
+                <p class="pkg-meta-line"><strong>Hosting platform:</strong> WordPress-compatible commercial hosting.</p>
+                <p class="pkg-meta-line"><strong>Ideal for:</strong> Businesses that regularly update their services, information, products or announcements.</p>
+              </div>
+              <button type="button" class="pkg-collapse-btn" onclick="togglePackageDetails(this, false)">
+                <span>Hide Full Package</span>
+                <span aria-hidden="true">▲</span>
+              </button>
             </div>
-          </div>
 
-          <a href="#quote" class="pkg-btn" onclick="selectPackage('WordPress Website (From R2,500)')">Select WordPress Website</a>
-        </article>
+            <a href="#quote" class="pkg-btn" onclick="selectPackage('WordPress Website — From R2,500')">Select WordPress Website</a>
+          </article>
 
-        <!-- Package 3: Business Website -->
-        <article class="pkg-card pkg-shuffle-card" style="--shuffle-delay: 240ms;">
-          <span class="pkg-badge">Multi-Page Credibility</span>
-          <h3>3. Business Website</h3>
-          <div class="price">From R3,500 <span>(once-off)</span></div>
-          <p class="pkg-desc">A complete business website designed to establish credibility and showcase your company professionally.</p>
+          <!-- 3. Business Website — From R3,500 -->
+          <article class="pkg-card" data-pkg-index="2">
+            <span class="pkg-badge">Up to 5 Pages</span>
+            <h3>3. Business Website</h3>
+            <div class="price">From R3,500</div>
+            <p class="pkg-desc">A complete business website designed to establish credibility and showcase your company professionally.</p>
 
-          <ul class="pkg-features">
-            <li>Up to 5 professionally designed pages</li>
-            <li>Custom business branding</li>
-            <li>Homepage, About Us &amp; Services pages</li>
-            <li>Gallery or portfolio &amp; Contact page</li>
-            <li>WhatsApp integration &amp; contact forms</li>
-          </ul>
-
-          <button type="button" class="pkg-toggle-btn" aria-expanded="false" onclick="togglePackageDetails(this)">
-            <span class="pkg-toggle-text">See Full Package</span>
-            <span class="pkg-arrow" aria-hidden="true">▼</span>
-          </button>
-
-          <div class="pkg-extra-content">
+            <div class="pkg-subhead">What's Included</div>
             <ul class="pkg-features">
-              <li>Google Maps &amp; social media integration</li>
-              <li>Mobile-responsive design</li>
-              <li>Basic SEO optimisation</li>
-              <li>Google Analytics &amp; Google Search Console</li>
+              <li>Up to 5 professionally designed pages.</li>
+              <li>Custom business branding.</li>
+              <li>Homepage.</li>
+              <li>About Us page.</li>
+              <li>Services page.</li>
+              <li>Gallery or portfolio.</li>
+              <li>Contact page.</li>
+              <li>WhatsApp integration.</li>
+              <li>Contact forms.</li>
+              <li>Google Maps integration.</li>
+              <li>Mobile-responsive design.</li>
+              <li>Basic SEO optimisation.</li>
+              <li>Google Analytics.</li>
+              <li>Google Search Console.</li>
+              <li>Social media integration.</li>
             </ul>
-            <div class="pkg-note">
-              <strong>Hosting &amp; Running Costs</strong>
-              <p>
-                • Development: <strong>From R3,500 (once-off)</strong><br>
-                • Hosting: <strong>From R99/month</strong> (Commercial web hosting)<br>
-                • Domain (.co.za): <strong>~R100–R130/year</strong><br>
-                <em>Ideal for: Construction companies, professional services, dealerships, established businesses and organisations.</em>
-              </p>
+
+            <button type="button" class="pkg-toggle-btn" aria-expanded="false" onclick="togglePackageDetails(this, true)">
+              <span>See Full Package</span>
+              <span aria-hidden="true">▼</span>
+            </button>
+
+            <div class="pkg-extra-content">
+              <div class="pkg-note">
+                <strong>Hosting &amp; Running Costs</strong>
+                <ul>
+                  <li>Website development: From R3,500 (once-off).</li>
+                  <li>Hosting: From R99 per month.</li>
+                  <li>Domain: Approximately R100–R130 per year for a .co.za domain.</li>
+                </ul>
+                <p class="pkg-meta-line"><strong>Hosting platform:</strong> Commercial web hosting.</p>
+                <p class="pkg-meta-line"><strong>Ideal for:</strong> Construction companies, professional services, dealerships, established businesses and organisations.</p>
+              </div>
+              <button type="button" class="pkg-collapse-btn" onclick="togglePackageDetails(this, false)">
+                <span>Hide Full Package</span>
+                <span aria-hidden="true">▲</span>
+              </button>
             </div>
-          </div>
 
-          <a href="#quote" class="pkg-btn" onclick="selectPackage('Business Website (From R3,500)')">Select Business Website</a>
-        </article>
+            <a href="#quote" class="pkg-btn" onclick="selectPackage('Business Website — From R3,500')">Select Business Website</a>
+          </article>
 
-        <!-- Package 4: Booking Website -->
-        <article class="pkg-card pkg-shuffle-card" style="--shuffle-delay: 360ms;">
-          <span class="pkg-badge">Online Appointments</span>
-          <h3>4. Booking Website</h3>
-          <div class="price">From R4,500 <span>(once-off)</span></div>
-          <p class="pkg-desc">Make it easier for customers to discover your services and request appointments online 24/7.</p>
+          <!-- 4. E-commerce Website — From R5,000 -->
+          <article class="pkg-card" data-pkg-index="3">
+            <span class="pkg-badge">Online Store</span>
+            <h3>4. E-commerce Website</h3>
+            <div class="price">From R5,000</div>
+            <p class="pkg-desc">Take your business online and allow customers to browse products and place orders.</p>
 
-          <ul class="pkg-features">
-            <li>Professional booking website</li>
-            <li>Services and pricing section</li>
-            <li>Appointment request &amp; booking forms</li>
-            <li>Customer contact details collection</li>
-            <li>Booking management functionality</li>
-          </ul>
-
-          <button type="button" class="pkg-toggle-btn" aria-expanded="false" onclick="togglePackageDetails(this)">
-            <span class="pkg-toggle-text">See Full Package</span>
-            <span class="pkg-arrow" aria-hidden="true">▼</span>
-          </button>
-
-          <div class="pkg-extra-content">
+            <div class="pkg-subhead">What's Included</div>
             <ul class="pkg-features">
-              <li>Business operating hours &amp; Google Maps</li>
-              <li>WhatsApp integration</li>
-              <li>Mobile-responsive design</li>
-              <li>Basic SEO optimisation</li>
+              <li>E-commerce website setup.</li>
+              <li>Product catalogue.</li>
+              <li>Product descriptions and images.</li>
+              <li>Shopping cart.</li>
+              <li>Checkout functionality.</li>
+              <li>Payment gateway integration.</li>
+              <li>Order management.</li>
+              <li>Customer account functionality.</li>
+              <li>Mobile-responsive design.</li>
+              <li>WhatsApp customer support integration.</li>
+              <li>Basic SEO configuration.</li>
+              <li>Website administration access.</li>
             </ul>
-            <div class="pkg-note">
-              <strong>Hosting &amp; Running Costs</strong>
-              <p>
-                • Development: <strong>From R4,500 (once-off)</strong><br>
-                • Hosting: <strong>From R90/month</strong> (Commercial booking-compatible hosting)<br>
-                • Domain (.co.za): <strong>~R100–R130/year</strong><br>
-                <em>Ideal for: Salons, guest houses, lodges, driving schools, consultants and service providers.</em>
-              </p>
+
+            <button type="button" class="pkg-toggle-btn" aria-expanded="false" onclick="togglePackageDetails(this, true)">
+              <span>See Full Package</span>
+              <span aria-hidden="true">▼</span>
+            </button>
+
+            <div class="pkg-extra-content">
+              <div class="pkg-note">
+                <strong>Hosting &amp; Running Costs</strong>
+                <ul>
+                  <li>Website development: From R5,000 (once-off).</li>
+                  <li>E-commerce hosting: From R120 per month.</li>
+                  <li>Domain: Approximately R100–R130 per year for a .co.za domain.</li>
+                  <li>Payment gateway transaction fees may apply.</li>
+                </ul>
+                <p class="pkg-meta-line"><strong>Hosting platform:</strong> WooCommerce-compatible commercial hosting.</p>
+                <p class="pkg-meta-line"><strong>Ideal for:</strong> Clothing stores, electronics shops, retailers, boutiques and businesses selling products online.</p>
+              </div>
+              <button type="button" class="pkg-collapse-btn" onclick="togglePackageDetails(this, false)">
+                <span>Hide Full Package</span>
+                <span aria-hidden="true">▲</span>
+              </button>
             </div>
-          </div>
 
-          <a href="#quote" class="pkg-btn" onclick="selectPackage('Booking Website (From R4,500)')">Select Booking Website</a>
-        </article>
+            <a href="#quote" class="pkg-btn" onclick="selectPackage('E-commerce Website — From R5,000')">Select E-commerce Website</a>
+          </article>
 
-        <!-- Package 5: E-commerce Website -->
-        <article class="pkg-card pkg-shuffle-card" style="--shuffle-delay: 480ms;">
-          <span class="pkg-badge">Online Store</span>
-          <h3>5. E-commerce Website</h3>
-          <div class="price">From R5,000 <span>(once-off)</span></div>
-          <p class="pkg-desc">Take your business online and allow customers to browse products and place orders securely.</p>
+          <!-- 5. Booking Website — From R4,500 -->
+          <article class="pkg-card" data-pkg-index="4">
+            <span class="pkg-badge">Online Appointments</span>
+            <h3>5. Booking Website</h3>
+            <div class="price">From R4,500</div>
+            <p class="pkg-desc">Make it easier for customers to discover your services and request appointments online.</p>
 
-          <ul class="pkg-features">
-            <li>Full E-commerce website setup</li>
-            <li>Product catalogue with descriptions &amp; images</li>
-            <li>Shopping cart &amp; checkout functionality</li>
-            <li>South African payment gateway integration</li>
-            <li>Order management &amp; customer accounts</li>
-          </ul>
-
-          <button type="button" class="pkg-toggle-btn" aria-expanded="false" onclick="togglePackageDetails(this)">
-            <span class="pkg-toggle-text">See Full Package</span>
-            <span class="pkg-arrow" aria-hidden="true">▼</span>
-          </button>
-
-          <div class="pkg-extra-content">
+            <div class="pkg-subhead">What's Included</div>
             <ul class="pkg-features">
-              <li>WhatsApp customer support integration</li>
-              <li>Mobile-responsive design</li>
-              <li>Basic SEO configuration</li>
-              <li>Website administration access</li>
+              <li>Professional booking website.</li>
+              <li>Services and pricing section.</li>
+              <li>Appointment request system.</li>
+              <li>Booking forms.</li>
+              <li>Customer contact details collection.</li>
+              <li>WhatsApp integration.</li>
+              <li>Business operating hours.</li>
+              <li>Google Maps integration.</li>
+              <li>Mobile-responsive design.</li>
+              <li>Basic SEO optimisation.</li>
+              <li>Booking management functionality.</li>
             </ul>
-            <div class="pkg-note">
-              <strong>Hosting &amp; Running Costs</strong>
-              <p>
-                • Development: <strong>From R5,000 (once-off)</strong><br>
-                • E-commerce Hosting: <strong>From R120/month</strong> (WooCommerce-compatible commercial hosting)<br>
-                • Domain (.co.za): <strong>~R100–R130/year</strong> (Payment gateway transaction fees may apply)<br>
-                <em>Ideal for: Clothing stores, electronics shops, retailers, boutiques and businesses selling products online.</em>
-              </p>
+
+            <button type="button" class="pkg-toggle-btn" aria-expanded="false" onclick="togglePackageDetails(this, true)">
+              <span>See Full Package</span>
+              <span aria-hidden="true">▼</span>
+            </button>
+
+            <div class="pkg-extra-content">
+              <div class="pkg-note">
+                <strong>Hosting &amp; Running Costs</strong>
+                <ul>
+                  <li>Website development: From R4,500 (once-off).</li>
+                  <li>Hosting: From R90 per month.</li>
+                  <li>Domain: Approximately R100–R130 per year for a .co.za domain.</li>
+                </ul>
+                <p class="pkg-meta-line"><strong>Hosting platform:</strong> Commercial hosting compatible with the selected booking system.</p>
+                <p class="pkg-meta-line"><strong>Ideal for:</strong> Salons, guest houses, lodges, driving schools, consultants and service providers.</p>
+              </div>
+              <button type="button" class="pkg-collapse-btn" onclick="togglePackageDetails(this, false)">
+                <span>Hide Full Package</span>
+                <span aria-hidden="true">▲</span>
+              </button>
             </div>
-          </div>
 
-          <a href="#quote" class="pkg-btn" onclick="selectPackage('E-commerce Website (From R5,000)')">Select E-commerce Website</a>
-        </article>
-      </div>
-
-      <!-- Comparison Table -->
-      <div class="compare-box reveal-up" id="compare">
-        <h3>Compare All 5 Website Packages</h3>
-        <div class="table-responsive">
-          <table>
-            <thead>
-              <tr>
-                <th scope="col">Package</th>
-                <th scope="col">Development (Once-Off)</th>
-                <th scope="col">Pages / Scope</th>
-                <th scope="col">Hosting / Month</th>
-                <th scope="col">.co.za Domain / Year</th>
-                <th scope="col">Best For</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>1. Landing Page Website</strong></td>
-                <td><strong>From R1,500</strong></td>
-                <td>Single-Page Site</td>
-                <td>From R99/mo</td>
-                <td>~R100–R130/yr</td>
-                <td>Startups, mechanics, salons, restaurants &amp; contractors</td>
-              </tr>
-              <tr>
-                <td><strong>2. WordPress Website</strong></td>
-                <td><strong>From R2,500</strong></td>
-                <td>Up to 3 Pages (CMS)</td>
-                <td>From R90/mo</td>
-                <td>~R100–R130/yr</td>
-                <td>Businesses updating services, products or news regularly</td>
-              </tr>
-              <tr>
-                <td><strong>3. Business Website</strong></td>
-                <td><strong>From R3,500</strong></td>
-                <td>Up to 5 Pages + Gallery</td>
-                <td>From R99/mo</td>
-                <td>~R100–R130/yr</td>
-                <td>Construction, dealerships &amp; established companies</td>
-              </tr>
-              <tr>
-                <td><strong>4. Booking Website</strong></td>
-                <td><strong>From R4,500</strong></td>
-                <td>Online Appointment System</td>
-                <td>From R90/mo</td>
-                <td>~R100–R130/yr</td>
-                <td>Salons, guest houses, lodges, driving schools &amp; consultants</td>
-              </tr>
-              <tr>
-                <td><strong>5. E-commerce Website</strong></td>
-                <td><strong>From R5,000</strong></td>
-                <td>Online Store + Payments</td>
-                <td>From R120/mo</td>
-                <td>~R100–R130/yr</td>
-                <td>Clothing stores, electronics, boutiques &amp; retailers</td>
-              </tr>
-            </tbody>
-          </table>
+            <a href="#quote" class="pkg-btn" onclick="selectPackage('Booking Website — From R4,500')">Select Booking Website</a>
+          </article>
         </div>
+
+        <button type="button" class="pkg-nav-btn pkg-nav-next" id="pkgNextBtn" aria-label="Next Website Package">›</button>
       </div>
-    </section>
+
+      <div class="pkg-dots" id="pkgDots" role="tablist" aria-label="Choose Package"></div>
 
       <!-- Comparison Table -->
       <div class="compare-box reveal-up" id="compare">
@@ -595,20 +530,20 @@
                 <td>Construction, dealerships &amp; established companies</td>
               </tr>
               <tr>
-                <td><strong>4. Booking Website</strong></td>
-                <td><strong>From R4,500</strong></td>
-                <td>Online Appointment System</td>
-                <td>From R90/mo</td>
-                <td>~R100–R130/yr</td>
-                <td>Salons, guest houses, lodges, driving schools &amp; consultants</td>
-              </tr>
-              <tr>
-                <td><strong>5. E-commerce Website</strong></td>
+                <td><strong>4. E-commerce Website</strong></td>
                 <td><strong>From R5,000</strong></td>
                 <td>Online Store + Payments</td>
                 <td>From R120/mo</td>
                 <td>~R100–R130/yr</td>
                 <td>Clothing stores, electronics, boutiques &amp; retailers</td>
+              </tr>
+              <tr>
+                <td><strong>5. Booking Website</strong></td>
+                <td><strong>From R4,500</strong></td>
+                <td>Online Appointment System</td>
+                <td>From R90/mo</td>
+                <td>~R100–R130/yr</td>
+                <td>Salons, guest houses, lodges, driving schools &amp; consultants</td>
               </tr>
             </tbody>
           </table>
@@ -925,11 +860,11 @@
             <label for="websiteType" class="sr-only">Select Website Package</label>
             <select id="websiteType" name="websiteType">
               <option value="Not Specified">Select Website Package</option>
-              <option value="Landing Page Website (From R1,500)">1. Landing Page Website (From R1,500)</option>
-              <option value="WordPress Website (From R2,500)">2. WordPress Website (From R2,500)</option>
-              <option value="Business Website (From R3,500)">3. Business Website (From R3,500)</option>
-              <option value="Booking Website (From R4,500)">4. Booking Website (From R4,500)</option>
-              <option value="E-commerce Website (From R5,000)">5. E-commerce Website (From R5,000)</option>
+              <option value="Landing Page Website — From R1,500">1. Landing Page Website — From R1,500</option>
+              <option value="WordPress Website — From R2,500">2. WordPress Website — From R2,500</option>
+              <option value="Business Website — From R3,500">3. Business Website — From R3,500</option>
+              <option value="E-commerce Website — From R5,000">4. E-commerce Website — From R5,000</option>
+              <option value="Booking Website — From R4,500">5. Booking Website — From R4,500</option>
               <option value="Template Request">Template Request</option>
               <option value="Not Sure">Not Sure</option>
             </select>
@@ -1013,8 +948,8 @@
         <a href="packages.html">Landing Page Website (From R1,500)</a>
         <a href="packages.html">WordPress Website (From R2,500)</a>
         <a href="packages.html">Business Website (From R3,500)</a>
-        <a href="packages.html">Booking Website (From R4,500)</a>
         <a href="packages.html">E-commerce Website (From R5,000)</a>
+        <a href="packages.html">Booking Website (From R4,500)</a>
       </div>
       <div>
         <div class="footer-heading">Quick Links</div>
@@ -1030,14 +965,6 @@
     </div>
   </footer>
 
-  <script>
-    function togglePackageDetails(button) {
-      const card = button.closest('.pkg-card');
-      const isExpanded = card.classList.toggle('is-expanded');
-      button.setAttribute('aria-expanded', isExpanded ? 'true' : 'false');
-      button.querySelector('.pkg-toggle-text').textContent = isExpanded ? 'Hide Full Package' : 'See Full Package';
-    }
-  </script>
   <script src="js/main.js"></script>
 </body>
 </html>
