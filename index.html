@@ -275,23 +275,22 @@
       </div>
     </section>
 
-    <!-- Main Website Packages Section (Half-Card View + See Full Package Button) -->
+    <!-- Main Website Packages Section (Redesigned Cards + One-by-One Shuffle) -->
     <section class="container" id="packages">
       <div class="section-head reveal-up">
         <span class="eyebrow">Transparent Pricing &amp; Clear Ownership</span>
         <h2>Website Design &amp; Development Packages</h2>
-        <p>Choose the right website for your business. Click <strong>See Full Package</strong> on any card to view the complete feature list plus monthly hosting and domain running costs.</p>
+        <p>Choose the right website for your business. Click <strong>See Full Package</strong> on any card to view the remaining features plus hosting and domain running costs.</p>
       </div>
 
-      <div class="packages-grid">
+      <div class="packages-grid" id="packagesShuffleGrid">
         <!-- Package 1: Landing Page Website -->
-        <article class="pkg-card featured reveal-up">
+        <article class="pkg-card featured pkg-shuffle-card" style="--shuffle-delay: 0ms;">
           <span class="pkg-badge">Most Popular Starter</span>
           <h3>1. Landing Page Website</h3>
-          <div class="price">From R1,500 <span style="font-size:0.85rem; font-weight:500; opacity:0.85;">(once-off)</span></div>
+          <div class="price">From R1,500 <span>(once-off)</span></div>
           <p class="pkg-desc">A professional online presence for businesses that want to attract customers and generate enquiries.</p>
 
-          <!-- First Half (Visible Immediately) -->
           <ul class="pkg-features">
             <li>Custom-designed single-page website</li>
             <li>Professional homepage layout</li>
@@ -305,7 +304,6 @@
             <span class="pkg-arrow" aria-hidden="true">▼</span>
           </button>
 
-          <!-- Second Half (Revealed on Click) -->
           <div class="pkg-extra-content">
             <ul class="pkg-features">
               <li>Contact information</li>
@@ -330,13 +328,12 @@
         </article>
 
         <!-- Package 2: WordPress Website -->
-        <article class="pkg-card reveal-up delay-1">
+        <article class="pkg-card pkg-shuffle-card" style="--shuffle-delay: 120ms;">
           <span class="pkg-badge">Self-Managed CMS</span>
           <h3>2. WordPress Website</h3>
-          <div class="price">From R2,500 <span style="font-size:0.85rem; font-weight:500; opacity:0.85;">(once-off)</span></div>
+          <div class="price">From R2,500 <span>(once-off)</span></div>
           <p class="pkg-desc">A flexible website that allows you to manage and update your own content easily.</p>
 
-          <!-- First Half (Visible Immediately) -->
           <ul class="pkg-features">
             <li>WordPress installation and configuration</li>
             <li>Up to 3 pages (About Us, Services/Products, Contact)</li>
@@ -350,7 +347,6 @@
             <span class="pkg-arrow" aria-hidden="true">▼</span>
           </button>
 
-          <!-- Second Half (Revealed on Click) -->
           <div class="pkg-extra-content">
             <ul class="pkg-features">
               <li>Google Maps integration</li>
@@ -373,13 +369,12 @@
         </article>
 
         <!-- Package 3: Business Website -->
-        <article class="pkg-card reveal-up">
+        <article class="pkg-card pkg-shuffle-card" style="--shuffle-delay: 240ms;">
           <span class="pkg-badge">Multi-Page Credibility</span>
           <h3>3. Business Website</h3>
-          <div class="price">From R3,500 <span style="font-size:0.85rem; font-weight:500; opacity:0.85;">(once-off)</span></div>
+          <div class="price">From R3,500 <span>(once-off)</span></div>
           <p class="pkg-desc">A complete business website designed to establish credibility and showcase your company professionally.</p>
 
-          <!-- First Half (Visible Immediately) -->
           <ul class="pkg-features">
             <li>Up to 5 professionally designed pages</li>
             <li>Custom business branding</li>
@@ -393,7 +388,6 @@
             <span class="pkg-arrow" aria-hidden="true">▼</span>
           </button>
 
-          <!-- Second Half (Revealed on Click) -->
           <div class="pkg-extra-content">
             <ul class="pkg-features">
               <li>Google Maps &amp; social media integration</li>
@@ -416,13 +410,12 @@
         </article>
 
         <!-- Package 4: Booking Website -->
-        <article class="pkg-card reveal-up delay-1">
+        <article class="pkg-card pkg-shuffle-card" style="--shuffle-delay: 360ms;">
           <span class="pkg-badge">Online Appointments</span>
           <h3>4. Booking Website</h3>
-          <div class="price">From R4,500 <span style="font-size:0.85rem; font-weight:500; opacity:0.85;">(once-off)</span></div>
+          <div class="price">From R4,500 <span>(once-off)</span></div>
           <p class="pkg-desc">Make it easier for customers to discover your services and request appointments online 24/7.</p>
 
-          <!-- First Half (Visible Immediately) -->
           <ul class="pkg-features">
             <li>Professional booking website</li>
             <li>Services and pricing section</li>
@@ -436,7 +429,6 @@
             <span class="pkg-arrow" aria-hidden="true">▼</span>
           </button>
 
-          <!-- Second Half (Revealed on Click) -->
           <div class="pkg-extra-content">
             <ul class="pkg-features">
               <li>Business operating hours &amp; Google Maps</li>
@@ -459,13 +451,12 @@
         </article>
 
         <!-- Package 5: E-commerce Website -->
-        <article class="pkg-card reveal-up">
+        <article class="pkg-card pkg-shuffle-card" style="--shuffle-delay: 480ms;">
           <span class="pkg-badge">Online Store</span>
           <h3>5. E-commerce Website</h3>
-          <div class="price">From R5,000 <span style="font-size:0.85rem; font-weight:500; opacity:0.85;">(once-off)</span></div>
+          <div class="price">From R5,000 <span>(once-off)</span></div>
           <p class="pkg-desc">Take your business online and allow customers to browse products and place orders securely.</p>
 
-          <!-- First Half (Visible Immediately) -->
           <ul class="pkg-features">
             <li>Full E-commerce website setup</li>
             <li>Product catalogue with descriptions &amp; images</li>
@@ -479,7 +470,6 @@
             <span class="pkg-arrow" aria-hidden="true">▼</span>
           </button>
 
-          <!-- Second Half (Revealed on Click) -->
           <div class="pkg-extra-content">
             <ul class="pkg-features">
               <li>WhatsApp customer support integration</li>
@@ -501,6 +491,68 @@
           <a href="#quote" class="pkg-btn" onclick="selectPackage('E-commerce Website (From R5,000)')">Select E-commerce Website</a>
         </article>
       </div>
+
+      <!-- Comparison Table -->
+      <div class="compare-box reveal-up" id="compare">
+        <h3>Compare All 5 Website Packages</h3>
+        <div class="table-responsive">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Package</th>
+                <th scope="col">Development (Once-Off)</th>
+                <th scope="col">Pages / Scope</th>
+                <th scope="col">Hosting / Month</th>
+                <th scope="col">.co.za Domain / Year</th>
+                <th scope="col">Best For</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>1. Landing Page Website</strong></td>
+                <td><strong>From R1,500</strong></td>
+                <td>Single-Page Site</td>
+                <td>From R99/mo</td>
+                <td>~R100–R130/yr</td>
+                <td>Startups, mechanics, salons, restaurants &amp; contractors</td>
+              </tr>
+              <tr>
+                <td><strong>2. WordPress Website</strong></td>
+                <td><strong>From R2,500</strong></td>
+                <td>Up to 3 Pages (CMS)</td>
+                <td>From R90/mo</td>
+                <td>~R100–R130/yr</td>
+                <td>Businesses updating services, products or news regularly</td>
+              </tr>
+              <tr>
+                <td><strong>3. Business Website</strong></td>
+                <td><strong>From R3,500</strong></td>
+                <td>Up to 5 Pages + Gallery</td>
+                <td>From R99/mo</td>
+                <td>~R100–R130/yr</td>
+                <td>Construction, dealerships &amp; established companies</td>
+              </tr>
+              <tr>
+                <td><strong>4. Booking Website</strong></td>
+                <td><strong>From R4,500</strong></td>
+                <td>Online Appointment System</td>
+                <td>From R90/mo</td>
+                <td>~R100–R130/yr</td>
+                <td>Salons, guest houses, lodges, driving schools &amp; consultants</td>
+              </tr>
+              <tr>
+                <td><strong>5. E-commerce Website</strong></td>
+                <td><strong>From R5,000</strong></td>
+                <td>Online Store + Payments</td>
+                <td>From R120/mo</td>
+                <td>~R100–R130/yr</td>
+                <td>Clothing stores, electronics, boutiques &amp; retailers</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
 
       <!-- Comparison Table -->
       <div class="compare-box reveal-up" id="compare">
