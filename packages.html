@@ -59,10 +59,173 @@
     }
     section.extras-band {
       padding-top: 1.5rem;
-      padding-bottom: 3rem;
+      padding-bottom: 2rem;
     }
     section.extras-band .section-head {
       margin-bottom: 1.75rem;
+    }
+
+    /* Included With Every Website & Ownership / Running Costs Sections */
+    .info-band {
+      padding: 2rem 1.5rem 3.5rem;
+    }
+    .info-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+    .included-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.25rem;
+      margin-bottom: 3.5rem;
+    }
+    .included-item {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-glass);
+      border-radius: 15px;
+      padding: 1.35rem 1.4rem;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+    .included-item:hover {
+      transform: translateY(-4px);
+      border-color: rgba(56, 189, 248, 0.45);
+    }
+    .included-item h3 {
+      font-size: 1.05rem;
+      color: var(--cyan-light);
+      margin-bottom: 0.4rem;
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+    .included-item p {
+      font-size: 0.9rem;
+      color: #cbd5e1;
+      line-height: 1.55;
+      margin: 0;
+    }
+
+    .ownership-panel {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-glass);
+      border-radius: 20px;
+      padding: 2.25rem 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.75rem;
+    }
+    .ownership-lead {
+      background: rgba(56, 189, 248, 0.08);
+      border-left: 4px solid var(--cyan-light);
+      border-radius: 10px;
+      padding: 1.15rem 1.35rem;
+    }
+    .ownership-lead h3 {
+      font-size: 1.2rem;
+      color: var(--text-main);
+      margin-bottom: 0.45rem;
+    }
+    .ownership-lead p {
+      color: #cbd5e1;
+      font-size: 0.94rem;
+      margin: 0;
+    }
+
+    .costs-3col {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
+    }
+    .cost-pillar {
+      background: rgba(7, 9, 19, 0.65);
+      border: 1px solid var(--border-glass);
+      border-radius: 14px;
+      padding: 1.35rem;
+    }
+    .cost-pillar h4 {
+      color: var(--cyan-light);
+      font-size: 1.05rem;
+      margin-bottom: 0.5rem;
+    }
+    .cost-pillar p {
+      color: #cbd5e1;
+      font-size: 0.89rem;
+      line-height: 1.55;
+      margin: 0;
+    }
+    .domain-sample {
+      display: inline-block;
+      margin-top: 0.55rem;
+      padding: 0.25rem 0.65rem;
+      border-radius: 6px;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      color: #67e8f9;
+      font-family: monospace;
+      font-size: 0.84rem;
+    }
+
+    .ownership-split {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 1.5rem;
+      align-items: start;
+    }
+    .hosting-box,
+    .important-box {
+      background: rgba(7, 9, 19, 0.65);
+      border: 1px solid var(--border-glass);
+      border-radius: 14px;
+      padding: 1.4rem 1.5rem;
+    }
+    .hosting-box h4,
+    .important-box h4 {
+      color: var(--text-main);
+      font-size: 1.1rem;
+      margin-bottom: 0.5rem;
+    }
+    .hosting-box > p {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin-bottom: 0.9rem;
+    }
+    .clean-bullet-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+    }
+    .clean-bullet-list li {
+      position: relative;
+      padding-left: 1.35rem;
+      font-size: 0.9rem;
+      color: #e2e8f0;
+      line-height: 1.5;
+    }
+    .clean-bullet-list li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--emerald);
+      font-weight: 800;
+    }
+    .hosting-confirm {
+      margin-top: 0.95rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid var(--border-glass);
+      color: #94a3b8;
+      font-size: 0.86rem;
+      font-style: italic;
+    }
+
+    @media (max-width: 960px) {
+      .costs-3col,
+      .ownership-split {
+        grid-template-columns: 1fr;
+      }
     }
     @media (max-width: 768px) {
       section#packages {
@@ -71,6 +234,9 @@
       }
       section.extras-band {
         padding-top: 1rem;
+      }
+      .ownership-panel {
+        padding: 1.5rem 1.15rem;
       }
     }
   </style>
@@ -512,6 +678,110 @@
                 </tr>
               </tbody>
             </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- What's Included With Every Website & Ownership / Running Costs -->
+    <section class="info-band" id="included-and-ownership">
+      <div class="info-inner">
+        <div class="section-head reveal-up">
+          <span class="eyebrow">Standard Across Every Build</span>
+          <h2>What's Included With Every Website?</h2>
+          <p>Every website package comes built with essential essentials so your business looks sharp, loads cleanly, and connects with customers.</p>
+        </div>
+
+        <div class="included-grid reveal-up">
+          <article class="included-item">
+            <h3>📱 Responsive Design</h3>
+            <p>Your website automatically adapts to mobile phones, tablets and desktop computers.</p>
+          </article>
+
+          <article class="included-item">
+            <h3>🔎 Basic SEO</h3>
+            <p>Search-friendly page titles, descriptions and website structure to help search engines understand your website.</p>
+          </article>
+
+          <article class="included-item">
+            <h3>🔒 SSL Security</h3>
+            <p>A secure HTTPS connection to protect information transferred between visitors and your website, when correctly configured.</p>
+          </article>
+
+          <article class="included-item">
+            <h3>🌐 Domain Connection</h3>
+            <p>Your website is connected to your own business domain name.</p>
+          </article>
+
+          <article class="included-item">
+            <h3>💬 WhatsApp Integration</h3>
+            <p>Customers can contact your business directly through WhatsApp.</p>
+          </article>
+
+          <article class="included-item">
+            <h3>📊 Google Analytics</h3>
+            <p>Monitor website visits, visitor activity and traffic sources.</p>
+          </article>
+
+          <article class="included-item">
+            <h3>📈 Google Search Console</h3>
+            <p>Monitor Google's indexing, search performance and website visibility.</p>
+          </article>
+        </div>
+
+        <div class="section-head reveal-up">
+          <span class="eyebrow">Clear Terms &amp; Transparency</span>
+          <h2>Website Ownership &amp; Running Costs</h2>
+          <p>Know exactly what you own, how running costs work, and where your website is hosted before you start.</p>
+        </div>
+
+        <div class="ownership-panel reveal-up">
+          <div class="ownership-lead">
+            <h3>Do You Own Your Website?</h3>
+            <p>Yes. Once your website development project has been paid for, you receive the agreed website files and access. Your domain and hosting are separate services.</p>
+          </div>
+
+          <div class="costs-3col">
+            <article class="cost-pillar">
+              <h4>1. Website Development</h4>
+              <p>A once-off payment to WebToolMedia for designing and developing your website.</p>
+            </article>
+
+            <article class="cost-pillar">
+              <h4>2. Website Hosting</h4>
+              <p>Hosting keeps your website files online and accessible to visitors. Hosting is a recurring cost, normally paid monthly or annually, depending on your hosting provider.</p>
+            </article>
+
+            <article class="cost-pillar">
+              <h4>3. Domain Registration</h4>
+              <p>Your domain is your business's internet address, for example: <span class="domain-sample">www.yourbusiness.co.za</span> You register and own your domain, and renew it annually to keep it active.</p>
+            </article>
+          </div>
+
+          <div class="ownership-split">
+            <div class="hosting-box">
+              <h4>Where Are Websites Hosted?</h4>
+              <p>WebToolMedia uses commercial hosting services appropriate to each website type.</p>
+              <ul class="clean-bullet-list">
+                <li><strong>Landing pages and business websites:</strong> Commercial static or web hosting.</li>
+                <li><strong>WordPress websites:</strong> WordPress-compatible hosting.</li>
+                <li><strong>E-commerce websites:</strong> WooCommerce-compatible hosting.</li>
+                <li><strong>Booking websites:</strong> Hosting compatible with the selected booking system.</li>
+              </ul>
+              <p class="hosting-confirm">Hosting arrangements and provider details will be confirmed before your project begins.</p>
+            </div>
+
+            <div class="important-box">
+              <h4>Important Information</h4>
+              <ul class="clean-bullet-list">
+                <li>Website development is a once-off charge.</li>
+                <li>Hosting is a separate recurring expense.</li>
+                <li>Domain registration is a separate annual expense.</li>
+                <li>Customers can register their domains in their own names.</li>
+                <li>Hosting and domain renewal prices are subject to the selected provider's pricing.</li>
+                <li>Additional features, premium plugins and third-party services may incur extra charges.</li>
+              </ul>
+            </div>
           </div>
         </div>
       </div>
