@@ -119,6 +119,82 @@
     }
   }
   </script>
+
+  <style>
+    .home-about-strip {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-glass);
+      border-left: 4px solid var(--cyan-light);
+      border-radius: 18px;
+      padding: 1.5rem 1.65rem;
+      margin-bottom: 2.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.25rem;
+    }
+    .home-about-copy {
+      max-width: 72ch;
+    }
+    .home-about-copy h2 {
+      font-size: clamp(1.2rem, 2.2vw, 1.5rem);
+      color: var(--text-main);
+      margin-bottom: 0.45rem;
+    }
+    .home-about-copy p {
+      color: #cbd5e1;
+      font-size: 0.94rem;
+      line-height: 1.6;
+      margin: 0;
+    }
+    .home-about-link {
+      display: inline-block;
+      padding: 0.68rem 1.2rem;
+      border-radius: 10px;
+      border: 1px solid rgba(56, 189, 248, 0.5);
+      color: var(--cyan-light);
+      font-weight: 700;
+      font-size: 0.9rem;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .home-about-link:hover {
+      background: rgba(56, 189, 248, 0.12);
+    }
+    .quote-send-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.75rem;
+      margin-top: 0.25rem;
+    }
+    .email-quote-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      width: 100%;
+      padding: 0.85rem 1rem;
+      border-radius: 12px;
+      border: 1px solid rgba(56, 189, 248, 0.55);
+      background: rgba(56, 189, 248, 0.12);
+      color: var(--text-main);
+      font-weight: 700;
+      font-size: 0.92rem;
+      cursor: pointer;
+    }
+    .email-quote-btn:hover {
+      background: rgba(56, 189, 248, 0.22);
+    }
+    @media (max-width: 640px) {
+      .quote-send-actions {
+        grid-template-columns: 1fr;
+      }
+      .home-about-strip {
+        padding: 1.25rem 1.15rem;
+      }
+    }
+  </style>
 </head>
 <body>
   <div class="bg-glow-orb orb-1" aria-hidden="true"></div>
@@ -215,6 +291,14 @@
 
     <!-- Main Website Packages Section -->
     <section class="container" id="packages">
+      <aside class="home-about-strip" aria-label="About WebToolMedia">
+        <div class="home-about-copy">
+          <h2>About WebToolMedia</h2>
+          <p>We believe every business deserves a professional online presence regardless of size or budget. From single-page static builds to multi-page business sites, e-commerce, and custom web development, we tailor solutions around your business goals with flexible ownership options.</p>
+        </div>
+        <a href="about.html" class="home-about-link">More About Us →</a>
+      </aside>
+
       <div class="section-head reveal-up">
         <span class="eyebrow">Professional Websites. Affordable Solutions. Built Around Your Business.</span>
         <h2>Website Design &amp; Development Packages</h2>
@@ -738,14 +822,14 @@
       <div class="section-head reveal-up">
         <span class="eyebrow">Get Started Today</span>
         <h2>Request A Free Website Design Quote</h2>
-        <p>Looking for a local web developer in Limpopo or anywhere in South Africa? Send your project details for a fast, free quotation.</p>
+        <p>Looking for a local web developer in Limpopo or anywhere in South Africa? Send your project details via WhatsApp or Email for a fast, free quotation.</p>
       </div>
 
       <div class="quote-contact-grid">
-        <!-- Quote Form (Sends straight to WhatsApp!) -->
+        <!-- Quote Form (Sends via WhatsApp OR Email!) -->
         <div class="form-card reveal-up">
           <h3>Project Details</h3>
-          <p>Fill in the form below to send your website package or template request directly to our WhatsApp.</p>
+          <p>Fill in the form below and send your quote request either via <strong>WhatsApp</strong> or <strong>Email</strong>.</p>
 
           <form class="quote-form" id="whatsappQuoteForm">
             <label for="clientName" class="sr-only">Your Name</label>
@@ -789,9 +873,14 @@
             <label for="projectNotes" class="sr-only">Project Notes</label>
             <textarea id="projectNotes" name="projectNotes" placeholder="Tell us about your website, pages needed, or chosen template..."></textarea>
 
-            <button type="submit" class="submit-btn">
-              🚀 Request Quote via WhatsApp
-            </button>
+            <div class="quote-send-actions">
+              <button type="submit" class="submit-btn">
+                🚀 Send via WhatsApp
+              </button>
+              <button type="button" class="email-quote-btn" id="sendEmailQuoteBtn" onclick="sendQuoteViaEmail()">
+                ✉️ Send via Email
+              </button>
+            </div>
           </form>
         </div>
 
@@ -880,6 +969,35 @@
     </div>
   </footer>
 
+  <script>
+    function sendQuoteViaEmail() {
+      const form = document.getElementById('whatsappQuoteForm');
+      if (form && !form.reportValidity()) {
+        return;
+      }
+
+      const name = document.getElementById('clientName').value.trim();
+      const business = document.getElementById('businessName').value.trim();
+      const phone = document.getElementById('clientPhone').value.trim();
+      const email = document.getElementById('clientEmail').value.trim();
+      const pkg = document.getElementById('websiteType').value;
+      const category = document.getElementById('businessCategory').value;
+      const notes = document.getElementById('projectNotes').value.trim();
+
+      const subject = encodeURIComponent(`Website Quote Request - ${business || name || 'WebToolMedia'}`);
+      const body = encodeURIComponent(
+        `Name: ${name}\n` +
+        `Business Name: ${business}\n` +
+        `Phone: ${phone}\n` +
+        `Email: ${email}\n` +
+        `Selected Package: ${pkg}\n` +
+        `Business Category: ${category}\n` +
+        `Project Notes:\n${notes || 'None provided'}`
+      );
+
+      window.location.href = `mailto:quote@webtoolmedia.co.za?subject=${subject}&body=${body}`;
+    }
+  </script>
   <script src="js/main.js"></script>
 </body>
 </html>
