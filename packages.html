@@ -65,6 +65,55 @@
       margin-bottom: 1.75rem;
     }
 
+    /* Screen-fitting tables that scale down cleanly on small viewports */
+    .fit-table-wrap {
+      width: 100%;
+      max-width: 100%;
+      overflow-x: clip;
+    }
+
+    .fit-screen-table {
+      width: 100%;
+      max-width: 100%;
+      table-layout: fixed;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+      line-height: 1.4;
+    }
+
+    .fit-screen-table th,
+    .fit-screen-table td {
+      padding: 0.65rem 0.55rem;
+      text-align: left;
+      vertical-align: top;
+      overflow-wrap: break-word;
+      word-break: normal;
+    }
+
+    @media (max-width: 640px) {
+      .fit-screen-table {
+        font-size: 0.72rem;
+        line-height: 1.32;
+      }
+
+      .fit-screen-table th,
+      .fit-screen-table td {
+        padding: 0.45rem 0.32rem;
+      }
+    }
+
+    @media (max-width: 390px) {
+      .fit-screen-table {
+        font-size: 0.65rem;
+        line-height: 1.28;
+      }
+
+      .fit-screen-table th,
+      .fit-screen-table td {
+        padding: 0.38rem 0.24rem;
+      }
+    }
+
     /* Included With Every Website & Ownership / Running Costs Sections */
     .info-band {
       padding: 2rem 1.5rem 3.5rem;
@@ -473,12 +522,18 @@
 
       <div class="compare-box reveal-up" id="compare">
         <h3>Compare Website Design &amp; Development Packages</h3>
-        <div class="table-responsive">
-          <table>
+        <div class="fit-table-wrap">
+          <table class="fit-screen-table">
+            <colgroup>
+              <col style="width: 24%;">
+              <col style="width: 18%;">
+              <col style="width: 33%;">
+              <col style="width: 25%;">
+            </colgroup>
             <thead>
               <tr>
                 <th scope="col">Package</th>
-                <th scope="col">Starting Price</th>
+                <th scope="col">Price</th>
                 <th scope="col">Scope</th>
                 <th scope="col">Ideal For</th>
               </tr>
@@ -487,26 +542,26 @@
               <tr>
                 <td><strong>1. Custom Static Website</strong></td>
                 <td><strong>From R1,500</strong></td>
-                <td>Single page once-off · Free hosting · Additional pages R500 per page · WhatsApp, enquiry form, SEO &amp; Search Console</td>
-                <td>Startups, small businesses, independent service providers and entrepreneurs</td>
+                <td>Single page once-off · Free hosting · Extra pages R500/page · WhatsApp, form, SEO &amp; Search Console</td>
+                <td>Startups, small businesses, solo pros &amp; entrepreneurs</td>
               </tr>
               <tr>
                 <td><strong>2. Business Website</strong></td>
                 <td><strong>From R3,500</strong></td>
-                <td>Up to 5 pages, gallery, enquiry forms, Google Analytics &amp; Search Console integration</td>
-                <td>Mechanics, salons, restaurants, contractors, retailers and established small businesses</td>
+                <td>Up to 5 pages, gallery, enquiry forms, Google Analytics &amp; Search Console</td>
+                <td>Mechanics, salons, restaurants, contractors &amp; small shops</td>
               </tr>
               <tr>
                 <td><strong>3. Professional Business Website</strong></td>
                 <td><strong>From R5,000</strong></td>
-                <td>Up to 10 pages, service pages, catalogues, multi-location &amp; project galleries</td>
-                <td>Construction, manufacturing, aluminium companies, corporate &amp; multi-branch businesses</td>
+                <td>Up to 10 pages, service pages, catalogues, multi-location &amp; portfolios</td>
+                <td>Construction, manufacturing, aluminium &amp; multi-branch firms</td>
               </tr>
               <tr>
-                <td><strong>4. Advanced Custom Website Development</strong></td>
+                <td><strong>4. Advanced Custom Website</strong></td>
                 <td><strong>From R7,500</strong></td>
-                <td>Custom quotation/booking systems, interactive catalogues, APIs, databases &amp; custom tools</td>
-                <td>Businesses requiring customised digital solutions and advanced functionality</td>
+                <td>Custom quote/booking tools, interactive catalogues, APIs &amp; databases</td>
+                <td>Businesses needing custom systems &amp; integrations</td>
               </tr>
             </tbody>
           </table>
@@ -524,12 +579,17 @@
 
       <div class="extra-card reveal-up">
         <h3>🔧 Platform &amp; Store Solutions</h3>
-        <div class="table-responsive">
-          <table>
+        <div class="fit-table-wrap">
+          <table class="fit-screen-table">
+            <colgroup>
+              <col style="width: 32%;">
+              <col style="width: 18%;">
+              <col style="width: 50%;">
+            </colgroup>
             <thead>
               <tr>
                 <th scope="col">Service</th>
-                <th scope="col">Starting From</th>
+                <th scope="col">Starting</th>
                 <th scope="col">Overview</th>
               </tr>
             </thead>
@@ -537,27 +597,27 @@
               <tr>
                 <td><strong>WordPress Website Development</strong></td>
                 <td><strong>From R5,000</strong></td>
-                <td>Custom WordPress website development, configuration, theme customisation and website setup for businesses that need a manageable content platform.</td>
+                <td>WordPress setup, custom theme &amp; content management so you can update pages easily.</td>
               </tr>
               <tr>
                 <td><strong>Shopify Store Development</strong></td>
                 <td><strong>From R7,500</strong></td>
-                <td>Shopify store design, configuration and customisation for businesses looking to sell products online.</td>
+                <td>Shopify store design, configuration &amp; customisation for selling products online.</td>
               </tr>
               <tr>
                 <td><strong>WooCommerce Installation</strong></td>
                 <td><strong>From R2,000</strong></td>
-                <td>WooCommerce installation and configuration for existing WordPress websites looking to introduce online shopping functionality.</td>
+                <td>WooCommerce setup &amp; configuration on existing WordPress sites for online shopping.</td>
               </tr>
               <tr>
                 <td><strong>E-commerce Website Development</strong></td>
                 <td><strong>From R8,500</strong></td>
-                <td>Complete online shopping solutions featuring product catalogues, shopping carts, checkout functionality and payment gateway integration.</td>
+                <td>Online shopping build with product catalogue, cart, checkout &amp; payment gateway setup.</td>
               </tr>
               <tr>
                 <td><strong>Website Redesign</strong></td>
                 <td><strong>From R2,500</strong></td>
-                <td>Give your existing website a fresh, modern appearance with improved design, navigation, responsiveness and overall user experience.</td>
+                <td>Fresh modern layout, clearer navigation &amp; mobile usability for an existing website.</td>
               </tr>
             </tbody>
           </table>
