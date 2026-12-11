@@ -93,19 +93,7 @@
     a, button, .service-img-wrap, .portfolio-item { touch-action: manipulation; }
     a { text-decoration: none; color: inherit; }
 
-    /* Inline highlight badge that wraps cleanly without inflating boxes */
-    .editable-highlight {
-      display: inline;
-      -webkit-box-decoration-break: clone;
-      box-decoration-break: clone;
-      background: rgba(239, 68, 68, 0.18);
-      color: #fecaca;
-      border: 1px dashed var(--accent-red);
-      padding: 1px 6px;
-      border-radius: 5px;
-      font-weight: 700;
-      font-size: 0.92em;
-    }
+    
 
     .container {
       width: 100%;
@@ -113,6 +101,41 @@
       margin: 0 auto;
       padding: 0 18px;
     }
+
+    /* ==================== EASY-ADD SECTION & COLUMN HELPERS ==================== */
+    .custom-section {
+      background:
+        radial-gradient(ellipse 70% 45% at 50% 0%, rgba(37, 99, 235, 0.1), transparent 70%),
+        var(--bg-secondary);
+    }
+    .cols-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .cols-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .cols-4 {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .info-card {
+      background: linear-gradient(160deg, rgba(21, 34, 61, 0.92), rgba(14, 23, 42, 0.96));
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 18px;
+      transition: transform 0.22s ease, border-color 0.22s ease;
+    }
+    .info-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent-blue-light);
+    }
+    .info-card h3 { font-size: 1rem; margin-bottom: 6px; }
+    .info-card p { font-size: 0.82rem; color: var(--text-muted); }
 
     /* ==================== TOP UTILITY BAR ==================== */
     .top-bar {
@@ -241,7 +264,7 @@
       align-items: center;
       background:
         linear-gradient(95deg, rgba(8, 13, 26, 0.95) 0%, rgba(14, 23, 42, 0.82) 55%, rgba(8, 13, 26, 0.38) 100%),
-        url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920&q=85') center/cover no-repeat;
+        url('https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0030.jpg?raw=true') center/cover no-repeat;
       padding: 46px 0;
     }
     .hero::after {
@@ -908,7 +931,8 @@
     /* Tablet Breakpoint (<= 1024px) */
     @media (max-width: 1024px) {
       .services-grid,
-      .portfolio-grid {
+      .portfolio-grid,
+      .cols-4 {
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
       .about-grid {
@@ -918,7 +942,8 @@
       .about-visual img {
         height: 280px;
       }
-      .branches-grid {
+      .branches-grid,
+      .cols-3 {
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
       .branches-grid .branch-card:last-child {
@@ -954,7 +979,10 @@
       .process-grid,
       .hero-stats,
       .quote-submit-row,
-      .about-features {
+      .about-features,
+      .cols-2,
+      .cols-3,
+      .cols-4 {
         grid-template-columns: 1fr;
       }
       .branches-grid .branch-card:last-child {
@@ -977,7 +1005,7 @@
   <div class="top-bar">
     <div class="container top-bar-inner">
       <div>
-        Direct: <span class="editable-highlight">[+27 XX XXX XXXX]</span> &nbsp;|&nbsp;
+        Direct: <span class="editable-highlight">068 489 7030</span> &nbsp;|&nbsp;
         Email: <span class="editable-highlight">[quotes@yourdomain.co.za]</span>
       </div>
       <div></div>
@@ -988,8 +1016,8 @@
   <header>
     <div class="container nav-inner">
       <a href="#home" class="logo">
-        <div class="logo-icon">BG</div>
-        <span><span class="editable-highlight">[BUSINESS NAME]</span></span>
+        <div class="logo-icon">BT</div>
+        <span><span class="editable-highlight">Bisah Trading</span></span>
       </a>
 
       <nav>
@@ -1054,7 +1082,7 @@
   <section id="about" class="about-section">
     <div class="container about-grid">
       <div class="about-visual">
-        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=80" alt="Modern aluminium sliding doors and architectural glass installation" loading="lazy" />
+        <img src="https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0081.jpg?raw=true" alt="Modern aluminium sliding doors and architectural glass installation" loading="lazy" />
         <div class="about-floating-card">
           <div>
             <strong style="color: #60a5fa; display:block; font-size:0.86rem;">Direct Manufacturing &amp; Fitment</strong>
@@ -1067,7 +1095,7 @@
       <div>
         <span class="section-tag">About Us</span>
         <h2 style="font-size: 1.55rem; margin-bottom: 10px;">
-          Trusted Craftsmanship Across <span class="editable-highlight">[BUSINESS NAME]</span>
+          Trusted Craftsmanship Across <span class="editable-highlight">Bisah Trading</span>
         </h2>
         <p style="color: var(--text-muted); margin-bottom: 10px; font-size:0.88rem;">
           We are a specialist architectural aluminium, glass, stainless steel, and exterior building solutions company operating across three branches in <strong>Soweto (Gauteng)</strong>, <strong>Ka-Bungeni (Limpopo)</strong>, and <strong>Giyani (Limpopo)</strong>.
@@ -1088,7 +1116,7 @@
     </div>
   </section>
 
-  <!-- ==================== OUR SERVICES SECTION (SINGLE ORIGINAL GRID, NEW ITEMS ADDED, REPAIRS LAST) ==================== -->
+  <!-- ==================== OUR SERVICES SECTION ==================== -->
   <section id="services" class="services-section">
     <div class="container">
       <div class="section-header">
@@ -1097,6 +1125,7 @@
         <p>Tap any service photo to view full screen, or click "Get Quote" to pre-select that service.</p>
       </div>
 
+      <!-- To add a card, append an object to servicesData in the <script> below -->
       <div class="services-grid" id="servicesGrid">
         <!-- Rendered dynamically from JS -->
       </div>
@@ -1150,25 +1179,46 @@
       </div>
 
       <div class="filter-tabs" role="tablist">
-        <button class="filter-btn active" data-filter="all">All Projects (12)</button>
+        <button class="filter-btn active" data-filter="all" id="allProjectsFilterBtn">All Projects (12)</button>
         <button class="filter-btn" data-filter="aluminium">Aluminium Windows &amp; Doors</button>
         <button class="filter-btn" data-filter="garage-security">Garage &amp; Security Doors</button>
         <button class="filter-btn" data-filter="stainless-balustrades">Glass &amp; Stainless Steel</button>
         <button class="filter-btn" data-filter="roofing-repairs">Roofing, Fascia &amp; Repairs</button>
       </div>
 
+      <!-- To add a project card, append an object to portfolioData in the <script> below -->
       <div class="portfolio-grid" id="portfolioGrid">
         <!-- Rendered dynamically from JS -->
       </div>
 
-      <!-- Button Below Portfolio to Open All 12 Portfolio Images in Full-Screen Gallery -->
+      <!-- Button Below Portfolio to Open All Portfolio Images in Full-Screen Gallery -->
       <div class="portfolio-cta-bottom">
-        <button type="button" class="btn btn-blue" onclick="openAllPortfolioGallery()">
+        <button type="button" class="btn btn-blue" id="viewAllPortfolioBtn" onclick="openAllPortfolioGallery()">
           View All Portfolio Images (12 Photos) →
         </button>
       </div>
     </div>
   </section>
+
+  <!-- ==================== ADD NEW SECTIONS / COLUMNS / CARDS HERE (NO EXISTING CODE CHANGED) ====================
+  Copy the block below whenever you want a brand-new section with 2, 3, or 4 columns and cards:
+
+  <section id="new-section" class="custom-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Section Tag</span>
+        <h2>New Section Heading</h2>
+        <p>Short description for this section.</p>
+      </div>
+      <div class="cols-3">
+        <div class="info-card">
+          <h3>Card Title</h3>
+          <p>Card description goes here.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  ======================================================================================================= -->
 
   <!-- ==================== CONTACT US / 3 BRANCHES & QUOTE FORM (EMAIL + WHATSAPP) ==================== -->
   <section id="contact" class="contact-section">
@@ -1179,7 +1229,7 @@
         <p>Every enquiry is routed directly to your chosen branch team in Soweto, Ka-Bungeni, or Giyani.</p>
       </div>
 
-      <!-- 3 Branch Cards -->
+      <!-- Branch Cards Grid (Add more .branch-card items here if needed) -->
       <div class="branches-grid">
         <div class="branch-card">
           <span class="branch-region">Gauteng Branch</span>
@@ -1193,8 +1243,8 @@
         <div class="branch-card">
           <span class="branch-region">Limpopo Branch</span>
           <h3>Ka-Bungeni Branch</h3>
-          <p class="branch-detail">📍 <span class="editable-highlight">[EDIT: Ka-Bungeni Address]</span></p>
-          <p class="branch-detail">📞 <span class="editable-highlight">[EDIT: Ka-Bungeni Phone]</span></p>
+          <p class="branch-detail">📍 <span class="editable-highlight">305, Ka-Bungeni, 0920</span></p>
+          <p class="branch-detail">📞 <span class="editable-highlight">068 489 7030</span></p>
           <p class="branch-detail">🕒 Mon – Sat: 07:30 – 17:00</p>
           <button class="btn btn-outline-blue" style="width:100%; margin-top:8px;" onclick="selectBranchForQuote('Ka-Bungeni Branch')">Enquire at Ka-Bungeni →</button>
         </div>
@@ -1292,7 +1342,7 @@
       <div class="footer-grid">
         <div>
           <h3 style="color: var(--text-main); margin-bottom:6px; font-size:1rem;">
-            <span class="editable-highlight">[EDIT: BUSINESS NAME]</span>
+            <span class="editable-highlight">Bisah Trading</span>
           </h3>
           <p style="margin-bottom:8px;">
             <span class="editable-highlight">[EDIT SLOGAN: "Precision Built. Security Assured. Crafted for Modern Living."]</span>
@@ -1309,14 +1359,14 @@
 
         <div>
           <h4 style="color: var(--text-main); margin-bottom:6px; font-size:0.9rem;">Contact</h4>
-          <p>Email: <span class="editable-highlight">[EDIT: quotes@yourdomain.co.za]</span></p>
-          <p>Phone: <span class="editable-highlight">[EDIT: +27 XX XXX XXXX]</span></p>
+          <p>Email: <span class="editable-highlight">[quotes@yourdomain.co.za]</span></p>
+          <p>Phone: <span class="editable-highlight">068 489 7030</span></p>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <span>© 2026 <span class="editable-highlight">[EDIT: BUSINESS NAME]</span>. All Rights Reserved.</span>
-        <span>SEO Optimised • Desktop, Tablet &amp; Mobile Ready</span>
+        <span>© 2026 <span class="editable-highlight">Bisah Trading</span>. All Rights Reserved.</span>
+        <span></span>
       </div>
     </div>
   </footer>
@@ -1366,173 +1416,186 @@
 
   <!-- ==================== INTERACTIVE JAVASCRIPT ==================== -->
   <script>
-    // 1. Services Catalog (New items added before Maintenance & Repairs, which stays LAST)
+    // 1. Services Catalog — ADD NEW SERVICE CARDS BY PUSHING/APPENDING AN OBJECT HERE
     const servicesData = [
       {
         name: 'Aluminium Windows & Doors',
         categoryLabel: 'Architectural Glass',
         meta: 'Custom top-hung, side-hung, casement windows & pivot entrance doors',
-        img: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=85'
+        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0006.jpg?raw=true'
       },
       {
         name: 'Garage Doors & Automation',
         categoryLabel: 'Sectional & Roll-Up',
         meta: 'Aluminium, glass & aluzinc sectional garage doors with heavy-duty motors',
-        img: 'https://images.unsplash.com/photo-1558036117-15d82a90b9b1?auto=format&fit=crop&w=1400&q=85'
+        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0064.jpg?raw=true'
       },
       {
         name: 'Aluminium Sliding & Folding Doors',
         categoryLabel: 'Patio & Stacker Systems',
         meta: 'Smooth-glide patio sliding doors & multi-panel stacker folding doors',
-        img: 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85'
+        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0063.jpg?raw=true'
       },
       {
         name: 'Security Doors & Windows',
         categoryLabel: 'Max Protection',
         meta: 'Reinforced security gates, burglar bars & slam-lock security doors',
-        img: 'https://images.unsplash.com/photo-1505843513577-22bb7d21e455?auto=format&fit=crop&w=1400&q=85'
+        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0023.jpg?raw=true'
       },
       {
         name: 'Glass & Stainless Steel Balustrades',
         categoryLabel: 'Balconies & Staircases',
         meta: 'Toughened safety glass & brushed 304 stainless steel balustrades',
-        img: 'https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=1400&q=85'
+        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0037.jpg?raw=true'
       },
       {
-        name: 'Stainless Steel Gutters (Gadas)',
+        name: 'Stainless Steel Fascia Board & Gutters Installation',
         categoryLabel: 'Corrosion-Free Drainage',
         meta: 'Seamless, rust-proof stainless steel gutters & downpipes',
-        img: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1400&q=85'
+        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0059.jpg?raw=true'
       },
       {
-        name: 'Fascia Board Installation',
+        name: 'Burial Stands Installation',
         categoryLabel: 'Roofline Finishing',
         meta: 'Weather-resistant fibre-cement & PVC fascia and barge boards',
-        img: 'https://images.unsplash.com/photo-1632759145351-1d592919f522?auto=format&fit=crop&w=1400&q=85'
+        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0007.jpg?raw=true'
       },
       {
         name: 'Stainless Steel Gates',
         categoryLabel: 'Custom Fabrication',
         meta: '304-grade brushed stainless steel sliding driveway & pedestrian gates',
-        img: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1400&q=85'
+        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0072.jpg?raw=true'
       },
       {
         name: 'Roof Proofing & Waterproofing',
         categoryLabel: 'Leak Protection',
         meta: 'Torch-on waterproofing, rubberised roof coatings & ridge sealing',
-        img: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1400&q=85'
+        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0077.jpg?raw=true'
       },
       {
         name: 'Custom Stainless Steel House Numbers',
         categoryLabel: 'Entrance Signage',
         meta: 'Modern, custom-made stainless steel house numbers with premium finishes, designed to enhance your property\'s entrance and street appeal.',
-        img: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1400&q=85'
+        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0082.jpg?raw=true'
       },
       {
         name: 'Stainless Steel Pillar Covers',
         categoryLabel: 'Pillar Cladding',
         meta: 'Custom-fabricated stainless steel pillar cladding and covers, providing a sleek, modern finish and added protection for entrance pillars and columns.',
-        img: 'https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=1400&q=85'
+        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0056.jpg?raw=true'
       },
       {
         name: 'Maintenance, Glass & General Repairs / Replacement',
         categoryLabel: 'Repairs & Maintenance',
         meta: 'Broken window/door glass replacement, sliding rollers, hinges, locks, roof & gutter maintenance',
-        img: 'https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=1400&q=85'
+        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0031.jpg?raw=true'
       }
+      // ADD NEW SERVICE OBJECT HERE:
+      // , { name: 'New Service Title', categoryLabel: 'Tag', meta: 'Description', img: 'https://...' }
     ];
 
-    // 2. Portfolio Gallery Items (Total of 12 Images)
+    // 2. Portfolio Gallery Items — ADD NEW PORTFOLIO CARDS BY APPENDING AN OBJECT HERE
     const portfolioData = [
       {
-        name: 'Charcoal Patio Sliding & Folding System',
-        categoryLabel: 'Aluminium Windows & Doors',
+        name: '',
+        categoryLabel: '',
         categoryKey: 'aluminium',
-        meta: 'Full-height double-glazed frames • Soweto Installation',
-        img: 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1600&q=85'
+        meta: '',
+        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0001.jpg?raw=true'
       },
       {
-        name: 'Toughened Glass & 304 Stainless Steel Balustrades',
-        categoryLabel: 'Glass & Stainless Steel Balustrades',
+        name: '',
+        categoryLabel: '',
         categoryKey: 'stainless-balustrades',
-        meta: 'Frameless balcony & staircase safety rail • Giyani',
-        img: 'https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=1600&q=85'
+        meta: '',
+        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0000.jpg?raw=true'
       },
       {
-        name: 'Flush-Glazed Automated Double Garage Door',
-        categoryLabel: 'Garage & Security Doors',
+        name: '',
+        categoryLabel: '',
         categoryKey: 'garage-security',
-        meta: 'Motorised aluzinc & aluminium frame • Giyani Project',
-        img: 'https://images.unsplash.com/photo-1558036117-15d82a90b9b1?auto=format&fit=crop&w=1600&q=85'
+        meta: '',
+        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0015.jpg?raw=true'
       },
       {
-        name: 'Brushed Stainless Steel Driveway Gate & Gutters',
-        categoryLabel: 'Glass & Stainless Steel',
+        name: '',
+        categoryLabel: '',
         categoryKey: 'stainless-balustrades',
-        meta: 'Heavy-duty motor track & seamless gutters • Ka-Bungeni',
-        img: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1600&q=85'
+        meta: '',
+        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0002.jpg?raw=true'
       },
       {
-        name: 'PVC Fascia Boards & Full Torch-On Roof Proofing',
-        categoryLabel: 'Roofing, Fascia & Repairs',
+        name: '',
+        categoryLabel: '',
         categoryKey: 'roofing-repairs',
-        meta: 'Complete weather-seal & barge board upgrade • Soweto',
-        img: 'https://images.unsplash.com/photo-1632759145351-1d592919f522?auto=format&fit=crop&w=1600&q=85'
+        meta: '',
+        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0003.jpg?raw=true'
       },
       {
-        name: 'Reinforced Security Gates & Burglar Proofing',
-        categoryLabel: 'Garage & Security Doors',
+        name: '',
+        categoryLabel: '',
         categoryKey: 'garage-security',
-        meta: 'Custom-fitted window & door security • Ka-Bungeni',
-        img: 'https://images.unsplash.com/photo-1505843513577-22bb7d21e455?auto=format&fit=crop&w=1600&q=85'
+        meta: '',
+        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0004.jpg?raw=true'
       },
       {
-        name: 'Bronze Top-Hung Windows & Pivot Entrance Door',
-        categoryLabel: 'Aluminium Windows & Doors',
+        name: '',
+        categoryLabel: '',
         categoryKey: 'aluminium',
-        meta: 'Modern residential aluminium window suite • Soweto',
-        img: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1600&q=85'
+        meta: '',
+        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0008.jpg?raw=true'
       },
       {
-        name: 'Architectural Glass Replacement & Sliding Track Overhaul',
-        categoryLabel: 'Roofing, Fascia & Repairs',
+        name: '',
+        categoryLabel: '',
         categoryKey: 'roofing-repairs',
-        meta: 'Safety glass pane replacement & hardware servicing • Giyani',
-        img: 'https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=1600&q=85'
+        meta: '',
+        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0010.jpg?raw=true'
       },
       {
-        name: 'Floor-to-Ceiling Aluminium Glass Facade',
-        categoryLabel: 'Aluminium Windows & Doors',
+        name: '',
+        categoryLabel: '',
         categoryKey: 'aluminium',
-        meta: 'Slimline black aluminium framing & solar glass • Giyani',
-        img: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1600&q=85'
+        meta: '',
+        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0013.jpg?raw=true'
       },
       {
-        name: 'Stainless Steel Handrail & Glass Staircase',
-        categoryLabel: 'Glass & Stainless Steel Balustrades',
+        name: '',
+        categoryLabel: '',
         categoryKey: 'stainless-balustrades',
-        meta: 'Brushed stainless posts & laminated glass panels • Soweto',
-        img: 'https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=1600&q=85'
+        meta: '',
+        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0024.jpg?raw=true'
       },
       {
-        name: 'Sectional Garage Door & Front Entry Security',
-        categoryLabel: 'Garage & Security Doors',
+        name: '',
+        categoryLabel: '',
         categoryKey: 'garage-security',
-        meta: 'Smooth quiet automation & reinforced entry • Ka-Bungeni',
-        img: 'https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=1600&q=85'
+        meta: '',
+        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0027.jpg?raw=true'
       },
       {
-        name: 'Full Roof Waterproofing & Rainwater Drainage',
-        categoryLabel: 'Roofing, Fascia & Repairs',
+        name: '',
+        categoryLabel: '',
         categoryKey: 'roofing-repairs',
-        meta: 'Leak-proof roof membrane & gutter alignment • Ka-Bungeni',
-        img: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1600&q=85'
+        meta: '',
+        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0069.jpg?raw=true'
       }
+      
+      // ADD NEW PORTFOLIO OBJECT HERE:
+      // , { name: 'Project Name', categoryLabel: 'Category', categoryKey: 'aluminium', meta: 'Details', img: 'https://...' }
     ];
 
     let filteredPortfolioList = [...portfolioData];
     let activeGalleryList = [...portfolioData];
     let currentGalleryIndex = 0;
+
+    function syncPortfolioCounts() {
+      const total = portfolioData.length;
+      const allBtn = document.getElementById('allProjectsFilterBtn');
+      const viewAllBtn = document.getElementById('viewAllPortfolioBtn');
+      if (allBtn) allBtn.textContent = `All Projects (${total})`;
+      if (viewAllBtn) viewAllBtn.textContent = `View All Portfolio Images (${total} Photos) →`;
+    }
 
     function renderServices() {
       const grid = document.getElementById('servicesGrid');
@@ -1558,6 +1621,7 @@
     }
 
     function renderPortfolio(filter = 'all') {
+      syncPortfolioCounts();
       const grid = document.getElementById('portfolioGrid');
       filteredPortfolioList = filter === 'all'
         ? [...portfolioData]
@@ -1576,7 +1640,7 @@
       `).join('');
     }
 
-    // Opens ALL 12 portfolio images in full-screen gallery from the button below portfolio
+    // Opens ALL portfolio images in full-screen gallery from the button below portfolio
     function openAllPortfolioGallery() {
       openGalleryWithList(portfolioData, 0);
     }
