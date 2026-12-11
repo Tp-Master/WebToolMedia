@@ -93,7 +93,19 @@
     a, button, .service-img-wrap, .portfolio-item { touch-action: manipulation; }
     a { text-decoration: none; color: inherit; }
 
-    
+   /* Inline highlight badge that wraps cleanly without inflating boxes */
+    .editable-highlight {
+      display: inline;
+      -webkit-box-decoration-break: clone;
+      box-decoration-break: clone;
+      background: rgba(239, 68, 68, 0.18);
+      color: #fecaca;
+      border: 1px dashed var(--accent-red);
+      padding: 1px 6px;
+      border-radius: 5px;
+      font-weight: 700;
+      font-size: 0.92em;
+    }
 
     .container {
       width: 100%;
@@ -1005,7 +1017,7 @@
   <div class="top-bar">
     <div class="container top-bar-inner">
       <div>
-        Direct: <span class="editable-highlight">068 489 7030</span> &nbsp;|&nbsp;
+        Direct: <span class="editable-highlight">[+27 XX XXX XXXX]</span> &nbsp;|&nbsp;
         Email: <span class="editable-highlight">[quotes@yourdomain.co.za]</span>
       </div>
       <div></div>
@@ -1017,7 +1029,7 @@
     <div class="container nav-inner">
       <a href="#home" class="logo">
         <div class="logo-icon">BT</div>
-        <span><span class="editable-highlight">Bisah Trading</span></span>
+        <span><span class="editable-highlight">[BUSINESS NAME]</span></span>
       </a>
 
       <nav>
@@ -1095,7 +1107,7 @@
       <div>
         <span class="section-tag">About Us</span>
         <h2 style="font-size: 1.55rem; margin-bottom: 10px;">
-          Trusted Craftsmanship Across <span class="editable-highlight">Bisah Trading</span>
+          Trusted Craftsmanship Across <span class="editable-highlight">[BUSINESS NAME]</span>
         </h2>
         <p style="color: var(--text-muted); margin-bottom: 10px; font-size:0.88rem;">
           We are a specialist architectural aluminium, glass, stainless steel, and exterior building solutions company operating across three branches in <strong>Soweto (Gauteng)</strong>, <strong>Ka-Bungeni (Limpopo)</strong>, and <strong>Giyani (Limpopo)</strong>.
@@ -1243,8 +1255,8 @@
         <div class="branch-card">
           <span class="branch-region">Limpopo Branch</span>
           <h3>Ka-Bungeni Branch</h3>
-          <p class="branch-detail">📍 <span class="editable-highlight">305, Ka-Bungeni, 0920</span></p>
-          <p class="branch-detail">📞 <span class="editable-highlight">068 489 7030</span></p>
+          <p class="branch-detail">📍 <span class="editable-highlight">[EDIT: Ka-Bungeni Address]</span></p>
+          <p class="branch-detail">📞 <span class="editable-highlight">[EDIT: Ka-Bungeni Phone]</span></p>
           <p class="branch-detail">🕒 Mon – Sat: 07:30 – 17:00</p>
           <button class="btn btn-outline-blue" style="width:100%; margin-top:8px;" onclick="selectBranchForQuote('Ka-Bungeni Branch')">Enquire at Ka-Bungeni →</button>
         </div>
@@ -1342,7 +1354,7 @@
       <div class="footer-grid">
         <div>
           <h3 style="color: var(--text-main); margin-bottom:6px; font-size:1rem;">
-            <span class="editable-highlight">Bisah Trading</span>
+            <span class="editable-highlight">[BUSINESS NAME]</span>
           </h3>
           <p style="margin-bottom:8px;">
             <span class="editable-highlight">[EDIT SLOGAN: "Precision Built. Security Assured. Crafted for Modern Living."]</span>
@@ -1360,7 +1372,7 @@
         <div>
           <h4 style="color: var(--text-main); margin-bottom:6px; font-size:0.9rem;">Contact</h4>
           <p>Email: <span class="editable-highlight">[quotes@yourdomain.co.za]</span></p>
-          <p>Phone: <span class="editable-highlight">068 489 7030</span></p>
+          <p>Phone: <span class="editable-highlight"> [+27 XX XXX XXXX]</span></p>
         </div>
       </div>
 
