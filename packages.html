@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#0b1120">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-  <meta name="description" content="WebToolMedia offers transparent website design & development packages in South Africa: Landing Page from R1,500, WordPress from R2,500, Business Website from R3,500, Booking Website from R4,500, and E-commerce from R5,000.">
-  <title>Website Design &amp; Development Packages &amp; Pricing | WebToolMedia</title>
+  <meta name="description" content="WebToolMedia offers affordable website design & development packages in South Africa: Custom Static Website from R1,500, Business Website from R3,500, Professional Business Website from R5,000, and Advanced Custom from R7,500.">
+  <title>Website Design &amp; Development Packages | WebToolMedia</title>
   <link rel="canonical" href="https://webtoolmedia.co.za/packages.html">
   <link rel="stylesheet" href="css/style.css">
   <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/Tp-Master/WebToolMedia/refs/heads/main/images/favicon.png">
@@ -15,8 +15,8 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_ZA">
   <meta property="og:site_name" content="WebToolMedia">
-  <meta property="og:title" content="Website Design & Development Packages & Pricing | WebToolMedia">
-  <meta property="og:description" content="Transparent pricing & clear ownership: Landing Page (From R1,500), WordPress (From R2,500), Business Website (From R3,500), Booking Website (From R4,500), and E-commerce (From R5,000).">
+  <meta property="og:title" content="Website Design & Development Packages | WebToolMedia">
+  <meta property="og:description" content="Professional Websites. Affordable Solutions. Built Around Your Business. Custom Static Website (From R1,500), Business Website (From R3,500), Professional Business Website (From R5,000), and Advanced Custom (From R7,500).">
   <meta property="og:url" content="https://webtoolmedia.co.za/packages.html">
   <meta property="og:image" content="https://raw.githubusercontent.com/Tp-Master/WebToolMedia/refs/heads/main/images/favicon.png">
 
@@ -38,7 +38,7 @@
     "url": "https://webtoolmedia.co.za/packages.html",
     "email": "info@webtoolmedia.co.za",
     "telephone": "+27703572248",
-    "priceRange": "R1500 - R5000+",
+    "priceRange": "R1500 - R8500+",
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Ka-Bungeni",
@@ -113,6 +113,7 @@
       display: flex;
       flex-direction: column;
       gap: 1.75rem;
+      margin-bottom: 3rem;
     }
     .ownership-lead {
       background: rgba(56, 189, 248, 0.08);
@@ -153,21 +154,10 @@
       line-height: 1.55;
       margin: 0;
     }
-    .domain-sample {
-      display: inline-block;
-      margin-top: 0.55rem;
-      padding: 0.25rem 0.65rem;
-      border-radius: 6px;
-      background: rgba(56, 189, 248, 0.12);
-      border: 1px solid rgba(56, 189, 248, 0.3);
-      color: #67e8f9;
-      font-family: monospace;
-      font-size: 0.84rem;
-    }
 
     .ownership-split {
       display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
+      grid-template-columns: 1fr 1fr;
       gap: 1.5rem;
       align-items: start;
     }
@@ -178,16 +168,30 @@
       border-radius: 14px;
       padding: 1.4rem 1.5rem;
     }
-    .hosting-box h4,
-    .important-box h4 {
+    .hosting-box h3,
+    .important-box h3 {
       color: var(--text-main);
-      font-size: 1.1rem;
+      font-size: 1.15rem;
+      margin-bottom: 0.35rem;
+    }
+    .ownership-tagline {
+      color: var(--cyan-light);
+      font-weight: 600;
+      font-size: 0.92rem;
       margin-bottom: 0.5rem;
     }
-    .hosting-box > p {
-      color: var(--text-muted);
+    .hosting-box > p,
+    .important-box > p {
+      color: #cbd5e1;
       font-size: 0.9rem;
-      margin-bottom: 0.9rem;
+      line-height: 1.55;
+      margin-bottom: 0.85rem;
+    }
+    .ownership-subhead {
+      color: var(--text-main);
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 0.55rem;
     }
     .clean-bullet-list {
       list-style: none;
@@ -216,9 +220,8 @@
       margin-top: 0.95rem;
       padding-top: 0.85rem;
       border-top: 1px solid var(--border-glass);
-      color: #94a3b8;
-      font-size: 0.86rem;
-      font-style: italic;
+      color: #cbd5e1;
+      font-size: 0.88rem;
     }
 
     @media (max-width: 960px) {
@@ -281,89 +284,36 @@
   <main>
     <section class="container" id="packages">
       <div class="section-head reveal-up">
-        <span class="eyebrow">Transparent Pricing &amp; Clear Ownership</span>
+        <span class="eyebrow">Professional Websites. Affordable Solutions. Built Around Your Business.</span>
         <h1>Website Design &amp; Development Packages</h1>
-        <p>Choose the right website for your business. Shuffle through all 5 packages or click <strong>See Full Package</strong> to view hosting and domain running costs.</p>
+        <p>Whether you're starting a new business, growing an established company or looking to upgrade your existing website, WebToolMedia provides professional website design and development solutions tailored to your requirements.</p>
+        <p>From simple landing pages to advanced custom-developed websites, we help businesses establish a professional online presence and make it easier for customers to discover their services and get in touch.</p>
       </div>
 
       <div class="pkg-stage-wrapper" id="pkgShuffleStage">
         <button type="button" class="pkg-nav-btn pkg-nav-prev" id="pkgPrevBtn" aria-label="Previous Website Package">‹</button>
 
         <div class="pkg-stage-track">
-          <!-- 1. Landing Page Website — From R1,500 -->
+          <!-- 1. Custom Static Website — From R1,500 -->
           <article class="pkg-card featured" data-pkg-index="0">
-            <span class="pkg-badge">Single-Page Enquiry</span>
-            <h2>1. Landing Page Website</h2>
+            <span class="pkg-badge">Single Page · Free Hosting</span>
+            <h2>1. Custom Static Website</h2>
             <div class="price">From R1,500</div>
-            <p class="pkg-desc">A professional online presence for businesses that want to attract customers and generate enquiries.</p>
+            <p class="pkg-desc">Single page once-off build. Hosting is free, and additional pages are R500 per page.</p>
 
-            <div class="pkg-subhead">What's Included</div>
+            <div class="pkg-subhead">Includes</div>
             <ul class="pkg-features">
-              <li>Custom-designed single-page website.</li>
-              <li>Professional homepage layout.</li>
-              <li>Business introduction and description.</li>
-              <li>Products or services section.</li>
-              <li>Contact information.</li>
-              <li>WhatsApp enquiry button.</li>
-              <li>Contact form.</li>
-              <li>Google Maps integration (where required).</li>
-              <li>Mobile and tablet compatibility.</li>
-              <li>Basic SEO optimisation.</li>
-              <li>Google Search Console setup.</li>
-              <li>Google Analytics setup.</li>
-              <li>SSL connection.</li>
-              <li>Domain connection.</li>
-            </ul>
-
-            <button type="button" class="pkg-toggle-btn" aria-expanded="false" onclick="togglePackageDetails(this, true)">
-              <span>See Full Package</span>
-              <span aria-hidden="true">▼</span>
-            </button>
-
-            <div class="pkg-extra-content">
-              <div class="pkg-note">
-                <strong>Hosting &amp; Running Costs</strong>
-                <ul>
-                  <li>Website development: From R1,500 (once-off).</li>
-                  <li>Hosting: Free.</li>
-                  <li>Domain: Approximately R100–R130 per year for a .co.za domain.</li>
-                </ul>
-                <p class="pkg-meta-line"><strong>Hosting platform:</strong> Commercial static website hosting.</p>
-                <p class="pkg-meta-line"><strong>Ideal for:</strong> Startups, mechanics, salons, restaurants, contractors and small businesses.</p>
-              </div>
-              <button type="button" class="pkg-collapse-btn" onclick="togglePackageDetails(this, false)">
-                <span>Hide Full Package</span>
-                <span aria-hidden="true">▲</span>
-              </button>
-            </div>
-
-            <a href="contact.html#quote" class="pkg-btn" onclick="selectPackage('Landing Page Website — From R1,500')">Select Landing Page</a>
-          </article>
-
-          <!-- 2. WordPress Website — From R2,500 -->
-          <article class="pkg-card" data-pkg-index="1">
-            <span class="pkg-badge">Self-Managed CMS</span>
-            <h2>2. WordPress Website</h2>
-            <div class="price">From R2,500</div>
-            <p class="pkg-desc">A flexible website that allows you to manage and update your own content.</p>
-
-            <div class="pkg-subhead">What's Included</div>
-            <ul class="pkg-features">
-              <li>WordPress installation and configuration.</li>
-              <li>Up to 3 pages.</li>
-              <li>Professional website design.</li>
-              <li>Mobile-responsive layout.</li>
-              <li>About Us page.</li>
-              <li>Services or Products page.</li>
-              <li>Contact page.</li>
-              <li>Contact forms.</li>
+              <li>Single page once-off development (From R1,500).</li>
+              <li>Additional pages at R500 per page.</li>
+              <li>Hosting is free.</li>
+              <li>Business introduction and services overview.</li>
+              <li>About section and contact information.</li>
               <li>WhatsApp integration.</li>
-              <li>Google Maps integration.</li>
-              <li>Basic SEO configuration.</li>
-              <li>Google Analytics setup.</li>
+              <li>Contact or enquiry form.</li>
+              <li>Google Maps integration (if required).</li>
+              <li>Mobile and tablet optimisation.</li>
+              <li>Basic SEO setup.</li>
               <li>Google Search Console setup.</li>
-              <li>Security configuration.</li>
-              <li>Website administration access.</li>
             </ul>
 
             <button type="button" class="pkg-toggle-btn" aria-expanded="false" onclick="togglePackageDetails(this, true)">
@@ -373,14 +323,10 @@
 
             <div class="pkg-extra-content">
               <div class="pkg-note">
-                <strong>Hosting &amp; Running Costs</strong>
-                <ul>
-                  <li>Website development: From R2,500 (once-off).</li>
-                  <li>WordPress hosting: From R90 per month.</li>
-                  <li>Domain: Approximately R100–R130 per year for a .co.za domain.</li>
-                </ul>
-                <p class="pkg-meta-line"><strong>Hosting platform:</strong> WordPress-compatible commercial hosting.</p>
-                <p class="pkg-meta-line"><strong>Ideal for:</strong> Businesses that regularly update their services, information, products or announcements.</p>
+                <strong>Pricing &amp; Ideal For</strong>
+                <p class="pkg-meta-line"><strong>Once-off build:</strong> From R1,500 (single page) · <strong>Extra pages:</strong> R500 per page.</p>
+                <p class="pkg-meta-line"><strong>Hosting:</strong> Free.</p>
+                <p class="pkg-meta-line"><strong>Ideal for:</strong> Startups, small businesses, independent service providers and entrepreneurs.</p>
               </div>
               <button type="button" class="pkg-collapse-btn" onclick="togglePackageDetails(this, false)">
                 <span>Hide Full Package</span>
@@ -388,33 +334,31 @@
               </button>
             </div>
 
-            <a href="contact.html#quote" class="pkg-btn" onclick="selectPackage('WordPress Website — From R2,500')">Select WordPress Website</a>
+            <a href="contact.html#quote" class="pkg-btn" onclick="selectPackage('Custom Static Website — From R1,500')">Select Custom Static Website</a>
           </article>
 
-          <!-- 3. Business Website — From R3,500 -->
-          <article class="pkg-card" data-pkg-index="2">
+          <!-- 2. Business Website — From R3,500 -->
+          <article class="pkg-card" data-pkg-index="1">
             <span class="pkg-badge">Up to 5 Pages</span>
-            <h2>3. Business Website</h2>
+            <h2>2. Business Website</h2>
             <div class="price">From R3,500</div>
-            <p class="pkg-desc">A complete business website designed to establish credibility and showcase your company professionally.</p>
+            <p class="pkg-desc">A multi-page website designed to give your business more room to showcase its services, products and company information.</p>
 
-            <div class="pkg-subhead">What's Included</div>
+            <div class="pkg-subhead">Includes</div>
             <ul class="pkg-features">
               <li>Up to 5 professionally designed pages.</li>
-              <li>Custom business branding.</li>
+              <li>Custom website design.</li>
               <li>Homepage.</li>
               <li>About Us page.</li>
-              <li>Services page.</li>
-              <li>Gallery or portfolio.</li>
+              <li>Services or products pages.</li>
               <li>Contact page.</li>
+              <li>Image gallery.</li>
               <li>WhatsApp integration.</li>
-              <li>Contact forms.</li>
+              <li>Enquiry forms.</li>
               <li>Google Maps integration.</li>
-              <li>Mobile-responsive design.</li>
-              <li>Basic SEO optimisation.</li>
-              <li>Google Analytics.</li>
-              <li>Google Search Console.</li>
-              <li>Social media integration.</li>
+              <li>Mobile and tablet optimisation.</li>
+              <li>Basic SEO setup.</li>
+              <li>Google Analytics and Search Console integration.</li>
             </ul>
 
             <button type="button" class="pkg-toggle-btn" aria-expanded="false" onclick="togglePackageDetails(this, true)">
@@ -424,14 +368,9 @@
 
             <div class="pkg-extra-content">
               <div class="pkg-note">
-                <strong>Hosting &amp; Running Costs</strong>
-                <ul>
-                  <li>Website development: From R3,500 (once-off).</li>
-                  <li>Hosting: From R99 per month.</li>
-                  <li>Domain: Approximately R100–R130 per year for a .co.za domain.</li>
-                </ul>
-                <p class="pkg-meta-line"><strong>Hosting platform:</strong> Commercial web hosting.</p>
-                <p class="pkg-meta-line"><strong>Ideal for:</strong> Construction companies, professional services, dealerships, established businesses and organisations.</p>
+                <strong>Ideal For</strong>
+                <p class="pkg-meta-line">Mechanics, salons, restaurants, contractors, retailers and established small businesses.</p>
+                <p class="pkg-meta-line"><strong>Running costs:</strong> Separate hosting and domain registration/renewal apply.</p>
               </div>
               <button type="button" class="pkg-collapse-btn" onclick="togglePackageDetails(this, false)">
                 <span>Hide Full Package</span>
@@ -442,27 +381,27 @@
             <a href="contact.html#quote" class="pkg-btn" onclick="selectPackage('Business Website — From R3,500')">Select Business Website</a>
           </article>
 
-          <!-- 4. E-commerce Website — From R5,000 -->
-          <article class="pkg-card" data-pkg-index="3">
-            <span class="pkg-badge">Online Store</span>
-            <h2>4. E-commerce Website</h2>
+          <!-- 3. Professional Business Website — From R5,000 -->
+          <article class="pkg-card" data-pkg-index="2">
+            <span class="pkg-badge">Up to 10 Pages</span>
+            <h2>3. Professional Business Website</h2>
             <div class="price">From R5,000</div>
-            <p class="pkg-desc">Take your business online and allow customers to browse products and place orders.</p>
+            <p class="pkg-desc">A comprehensive website for businesses that require more pages, detailed service information and a stronger online presentation.</p>
 
-            <div class="pkg-subhead">What's Included</div>
+            <div class="pkg-subhead">Includes</div>
             <ul class="pkg-features">
-              <li>E-commerce website setup.</li>
-              <li>Product catalogue.</li>
-              <li>Product descriptions and images.</li>
-              <li>Shopping cart.</li>
-              <li>Checkout functionality.</li>
-              <li>Payment gateway integration.</li>
-              <li>Order management.</li>
-              <li>Customer account functionality.</li>
-              <li>Mobile-responsive design.</li>
-              <li>WhatsApp customer support integration.</li>
-              <li>Basic SEO configuration.</li>
-              <li>Website administration access.</li>
+              <li>Up to 10 professionally designed pages.</li>
+              <li>Custom website layout.</li>
+              <li>Dedicated service pages.</li>
+              <li>Detailed product or service catalogues.</li>
+              <li>Multiple business locations.</li>
+              <li>Project galleries and portfolios.</li>
+              <li>Advanced enquiry forms.</li>
+              <li>WhatsApp integration.</li>
+              <li>Mobile and tablet optimisation.</li>
+              <li>SEO configuration.</li>
+              <li>Google Analytics integration.</li>
+              <li>Google Search Console setup.</li>
             </ul>
 
             <button type="button" class="pkg-toggle-btn" aria-expanded="false" onclick="togglePackageDetails(this, true)">
@@ -472,15 +411,9 @@
 
             <div class="pkg-extra-content">
               <div class="pkg-note">
-                <strong>Hosting &amp; Running Costs</strong>
-                <ul>
-                  <li>Website development: From R5,000 (once-off).</li>
-                  <li>E-commerce hosting: From R120 per month.</li>
-                  <li>Domain: Approximately R100–R130 per year for a .co.za domain.</li>
-                  <li>Payment gateway transaction fees may apply.</li>
-                </ul>
-                <p class="pkg-meta-line"><strong>Hosting platform:</strong> WooCommerce-compatible commercial hosting.</p>
-                <p class="pkg-meta-line"><strong>Ideal for:</strong> Clothing stores, electronics shops, retailers, boutiques and businesses selling products online.</p>
+                <strong>Ideal For</strong>
+                <p class="pkg-meta-line">Construction companies, manufacturing businesses, aluminium companies, corporate businesses and multi-branch organisations.</p>
+                <p class="pkg-meta-line"><strong>Running costs:</strong> Separate hosting and domain registration/renewal apply.</p>
               </div>
               <button type="button" class="pkg-collapse-btn" onclick="togglePackageDetails(this, false)">
                 <span>Hide Full Package</span>
@@ -488,29 +421,28 @@
               </button>
             </div>
 
-            <a href="contact.html#quote" class="pkg-btn" onclick="selectPackage('E-commerce Website — From R5,000')">Select E-commerce Website</a>
+            <a href="contact.html#quote" class="pkg-btn" onclick="selectPackage('Professional Business Website — From R5,000')">Select Pro Business Website</a>
           </article>
 
-          <!-- 5. Booking Website — From R4,500 -->
-          <article class="pkg-card" data-pkg-index="4">
-            <span class="pkg-badge">Online Appointments</span>
-            <h2>5. Booking Website</h2>
-            <div class="price">From R4,500</div>
-            <p class="pkg-desc">Make it easier for customers to discover your services and request appointments online.</p>
+          <!-- 4. Advanced Custom Website Development — From R7,500 -->
+          <article class="pkg-card" data-pkg-index="3">
+            <span class="pkg-badge">Custom Functionality</span>
+            <h2>4. Advanced Custom Website Development</h2>
+            <div class="price">From R7,500</div>
+            <p class="pkg-desc">Custom-developed website solutions for businesses with specialised requirements that go beyond standard website packages.</p>
 
-            <div class="pkg-subhead">What's Included</div>
+            <div class="pkg-subhead">Possible Features Include</div>
             <ul class="pkg-features">
-              <li>Professional booking website.</li>
-              <li>Services and pricing section.</li>
-              <li>Appointment request system.</li>
-              <li>Booking forms.</li>
-              <li>Customer contact details collection.</li>
-              <li>WhatsApp integration.</li>
-              <li>Business operating hours.</li>
-              <li>Google Maps integration.</li>
-              <li>Mobile-responsive design.</li>
-              <li>Basic SEO optimisation.</li>
-              <li>Booking management functionality.</li>
+              <li>Custom quotation systems.</li>
+              <li>Online booking systems.</li>
+              <li>Interactive product catalogues.</li>
+              <li>Advanced search and filtering.</li>
+              <li>Multiple branch functionality.</li>
+              <li>Customer dashboards.</li>
+              <li>Database integrations.</li>
+              <li>API integrations.</li>
+              <li>Custom calculators and interactive tools.</li>
+              <li>Specialised business functionality.</li>
             </ul>
 
             <button type="button" class="pkg-toggle-btn" aria-expanded="false" onclick="togglePackageDetails(this, true)">
@@ -520,14 +452,9 @@
 
             <div class="pkg-extra-content">
               <div class="pkg-note">
-                <strong>Hosting &amp; Running Costs</strong>
-                <ul>
-                  <li>Website development: From R4,500 (once-off).</li>
-                  <li>Hosting: From R90 per month.</li>
-                  <li>Domain: Approximately R100–R130 per year for a .co.za domain.</li>
-                </ul>
-                <p class="pkg-meta-line"><strong>Hosting platform:</strong> Commercial hosting compatible with the selected booking system.</p>
-                <p class="pkg-meta-line"><strong>Ideal for:</strong> Salons, guest houses, lodges, driving schools, consultants and service providers.</p>
+                <strong>Ideal For</strong>
+                <p class="pkg-meta-line">Businesses requiring customised digital solutions and advanced website functionality.</p>
+                <p class="pkg-meta-line"><strong>Pricing note:</strong> Final pricing depends on project requirements, complexity and integrations.</p>
               </div>
               <button type="button" class="pkg-collapse-btn" onclick="togglePackageDetails(this, false)">
                 <span>Hide Full Package</span>
@@ -535,7 +462,7 @@
               </button>
             </div>
 
-            <a href="contact.html#quote" class="pkg-btn" onclick="selectPackage('Booking Website — From R4,500')">Select Booking Website</a>
+            <a href="contact.html#quote" class="pkg-btn" onclick="selectPackage('Advanced Custom Website Development — From R7,500')">Select Custom Development</a>
           </article>
         </div>
 
@@ -545,59 +472,41 @@
       <div class="pkg-dots" id="pkgDots" role="tablist" aria-label="Choose Package"></div>
 
       <div class="compare-box reveal-up" id="compare">
-        <h3>Compare All 5 Website Packages</h3>
+        <h3>Compare Website Design &amp; Development Packages</h3>
         <div class="table-responsive">
           <table>
             <thead>
               <tr>
                 <th scope="col">Package</th>
-                <th scope="col">Development (Once-Off)</th>
-                <th scope="col">Pages / Scope</th>
-                <th scope="col">Hosting / Month</th>
-                <th scope="col">.co.za Domain / Year</th>
-                <th scope="col">Best For</th>
+                <th scope="col">Starting Price</th>
+                <th scope="col">Scope</th>
+                <th scope="col">Ideal For</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td><strong>1. Landing Page Website</strong></td>
+                <td><strong>1. Custom Static Website</strong></td>
                 <td><strong>From R1,500</strong></td>
-                <td>Single-Page Site</td>
-                <td>Free</td>
-                <td>~R100–R130/yr</td>
-                <td>Startups, mechanics, salons, restaurants &amp; contractors</td>
+                <td>Single page once-off · Free hosting · Additional pages R500 per page · WhatsApp, enquiry form, SEO &amp; Search Console</td>
+                <td>Startups, small businesses, independent service providers and entrepreneurs</td>
               </tr>
               <tr>
-                <td><strong>2. WordPress Website</strong></td>
-                <td><strong>From R2,500</strong></td>
-                <td>Up to 3 Pages (CMS)</td>
-                <td>From R90/mo</td>
-                <td>~R100–R130/yr</td>
-                <td>Businesses updating services, products or news regularly</td>
-              </tr>
-              <tr>
-                <td><strong>3. Business Website</strong></td>
+                <td><strong>2. Business Website</strong></td>
                 <td><strong>From R3,500</strong></td>
-                <td>Up to 5 Pages + Gallery</td>
-                <td>From R99/mo</td>
-                <td>~R100–R130/yr</td>
-                <td>Construction, dealerships &amp; established companies</td>
+                <td>Up to 5 pages, gallery, enquiry forms, Google Analytics &amp; Search Console integration</td>
+                <td>Mechanics, salons, restaurants, contractors, retailers and established small businesses</td>
               </tr>
               <tr>
-                <td><strong>4. E-commerce Website</strong></td>
+                <td><strong>3. Professional Business Website</strong></td>
                 <td><strong>From R5,000</strong></td>
-                <td>Online Store + Payments</td>
-                <td>From R120/mo</td>
-                <td>~R100–R130/yr</td>
-                <td>Clothing stores, electronics, boutiques &amp; retailers</td>
+                <td>Up to 10 pages, service pages, catalogues, multi-location &amp; project galleries</td>
+                <td>Construction, manufacturing, aluminium companies, corporate &amp; multi-branch businesses</td>
               </tr>
               <tr>
-                <td><strong>5. Booking Website</strong></td>
-                <td><strong>From R4,500</strong></td>
-                <td>Online Appointment System</td>
-                <td>From R90/mo</td>
-                <td>~R100–R130/yr</td>
-                <td>Salons, guest houses, lodges, driving schools &amp; consultants</td>
+                <td><strong>4. Advanced Custom Website Development</strong></td>
+                <td><strong>From R7,500</strong></td>
+                <td>Custom quotation/booking systems, interactive catalogues, APIs, databases &amp; custom tools</td>
+                <td>Businesses requiring customised digital solutions and advanced functionality</td>
               </tr>
             </tbody>
           </table>
@@ -605,182 +514,192 @@
       </div>
     </section>
 
-    <section class="extras-band">
+    <!-- Specialised Website Development -->
+    <section class="extras-band" id="specialised-development">
       <div class="section-head reveal-up">
-        <span class="eyebrow">Add-Ons &amp; Optimization</span>
-        <h2>Additional Services &amp; Pricing</h2>
-        <p>Boost your visibility on Google or expand your website functionality anytime.</p>
+        <span class="eyebrow">Platforms, Stores &amp; Upgrades</span>
+        <h2>Specialised Website Development</h2>
+        <p>Need a particular platform or an online store? We also provide specialised development services. All specialised services are quoted according to individual project requirements.</p>
       </div>
 
-      <div class="extras-grid">
-        <div class="extra-card reveal-up">
-          <h3>📈 Google Services</h3>
-          <div class="table-responsive">
-            <table>
-              <thead>
-                <tr>
-                  <th scope="col">Service</th>
-                  <th scope="col">Price</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>Google Analytics Setup</td>
-                  <td><strong>From R300</strong></td>
-                </tr>
-                <tr>
-                  <td>Google Search Console</td>
-                  <td><strong>From R300</strong></td>
-                </tr>
-                <tr>
-                  <td>Google Search Indexing</td>
-                  <td><strong>From R300</strong></td>
-                </tr>
-                <tr>
-                  <td>Google Business Profile Setup</td>
-                  <td><strong>From R500</strong></td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-
-        <div class="extra-card reveal-up delay-1">
-          <h3>🌐 Website Extras</h3>
-          <div class="table-responsive">
-            <table>
-              <thead>
-                <tr>
-                  <th scope="col">Service</th>
-                  <th scope="col">Price</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>Additional Page</td>
-                  <td><strong>From R500</strong></td>
-                </tr>
-                <tr>
-                  <td>Domain Connection</td>
-                  <td><strong>From R300</strong></td>
-                </tr>
-                <tr>
-                  <td>Basic SEO Services for Small Business</td>
-                  <td><strong>From R500</strong></td>
-                </tr>
-                <tr>
-                  <td>Website Maintenance Packages</td>
-                  <td><strong>From R500 / Month</strong></td>
-                </tr>
-                <tr>
-                  <td>.co.za Domain Registration</td>
-                  <td><strong>~R100–R130 / Year</strong></td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
+      <div class="extra-card reveal-up">
+        <h3>🔧 Platform &amp; Store Solutions</h3>
+        <div class="table-responsive">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Service</th>
+                <th scope="col">Starting From</th>
+                <th scope="col">Overview</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>WordPress Website Development</strong></td>
+                <td><strong>From R5,000</strong></td>
+                <td>Custom WordPress website development, configuration, theme customisation and website setup for businesses that need a manageable content platform.</td>
+              </tr>
+              <tr>
+                <td><strong>Shopify Store Development</strong></td>
+                <td><strong>From R7,500</strong></td>
+                <td>Shopify store design, configuration and customisation for businesses looking to sell products online.</td>
+              </tr>
+              <tr>
+                <td><strong>WooCommerce Installation</strong></td>
+                <td><strong>From R2,000</strong></td>
+                <td>WooCommerce installation and configuration for existing WordPress websites looking to introduce online shopping functionality.</td>
+              </tr>
+              <tr>
+                <td><strong>E-commerce Website Development</strong></td>
+                <td><strong>From R8,500</strong></td>
+                <td>Complete online shopping solutions featuring product catalogues, shopping carts, checkout functionality and payment gateway integration.</td>
+              </tr>
+              <tr>
+                <td><strong>Website Redesign</strong></td>
+                <td><strong>From R2,500</strong></td>
+                <td>Give your existing website a fresh, modern appearance with improved design, navigation, responsiveness and overall user experience.</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </div>
     </section>
 
-    <!-- What's Included With Every Website & Ownership / Running Costs -->
-    <section class="info-band" id="included-and-ownership">
+    <!-- Development Process Included, How It Works, Ownership Options & Free Quote CTA -->
+    <section class="info-band" id="process-and-ownership">
       <div class="info-inner">
         <div class="section-head reveal-up">
-          <span class="eyebrow">Standard Across Every Build</span>
-          <h2>What's Included With Every Website?</h2>
-          <p>Every website package comes built with essential essentials so your business looks sharp, loads cleanly, and connects with customers.</p>
+          <span class="eyebrow">Built For Clarity &amp; Reliability</span>
+          <h2>What's Included in Our Website Development Process?</h2>
+          <p>We focus on delivering websites that are professional, functional and accessible across different devices.</p>
         </div>
 
         <div class="included-grid reveal-up">
           <article class="included-item">
-            <h3>📱 Responsive Design</h3>
-            <p>Your website automatically adapts to mobile phones, tablets and desktop computers.</p>
+            <h3>🛠️ Custom Design &amp; Development</h3>
+            <p>Tailored layout and build aligned with your business identity and goals.</p>
           </article>
 
           <article class="included-item">
-            <h3>🔎 Basic SEO</h3>
-            <p>Search-friendly page titles, descriptions and website structure to help search engines understand your website.</p>
+            <h3>📱 Responsive Mobile-Friendly Layouts</h3>
+            <p>Designed to adapt smoothly across smartphones, tablets and desktops.</p>
           </article>
 
           <article class="included-item">
-            <h3>🔒 SSL Security</h3>
-            <p>A secure HTTPS connection to protect information transferred between visitors and your website, when correctly configured.</p>
+            <h3>💬 WhatsApp &amp; Enquiry Integration</h3>
+            <p>Direct messaging and enquiry forms so customers can reach you easily.</p>
           </article>
 
           <article class="included-item">
-            <h3>🌐 Domain Connection</h3>
-            <p>Your website is connected to your own business domain name.</p>
+            <h3>🔎 Basic Search Engine Optimisation</h3>
+            <p>Foundational on-page structure and metadata to support search visibility.</p>
           </article>
 
           <article class="included-item">
-            <h3>💬 WhatsApp Integration</h3>
-            <p>Customers can contact your business directly through WhatsApp.</p>
+            <h3>📈 Google Search Console Setup</h3>
+            <p>Property setup to monitor indexing and search presence on Google.</p>
           </article>
 
           <article class="included-item">
-            <h3>📊 Google Analytics</h3>
-            <p>Monitor website visits, visitor activity and traffic sources.</p>
+            <h3>📊 Google Analytics Integration</h3>
+            <p>Traffic and visitor tracking configured where applicable.</p>
           </article>
 
           <article class="included-item">
-            <h3>📈 Google Search Console</h3>
-            <p>Monitor Google's indexing, search performance and website visibility.</p>
+            <h3>✅ Testing Before Launch</h3>
+            <p>Pre-launch checks across devices, links, forms and page flow.</p>
+          </article>
+
+          <article class="included-item">
+            <h3>🌐 Domain Connection Assistance</h3>
+            <p>Guidance and setup support connecting your domain name at launch.</p>
           </article>
         </div>
 
         <div class="section-head reveal-up">
-          <span class="eyebrow">Clear Terms &amp; Transparency</span>
-          <h2>Website Ownership &amp; Running Costs</h2>
-          <p>Know exactly what you own, how running costs work, and where your website is hosted before you start.</p>
+          <span class="eyebrow">Simple 5-Step Workflow</span>
+          <h2>How It Works</h2>
+          <p>A clear, step-by-step path from initial business brief to a live website.</p>
         </div>
 
         <div class="ownership-panel reveal-up">
-          <div class="ownership-lead">
-            <h3>Do You Own Your Website?</h3>
-            <p>Yes. Once your website development project has been paid for, you receive the agreed website files and access. Your domain and hosting are separate services.</p>
-          </div>
-
           <div class="costs-3col">
             <article class="cost-pillar">
-              <h4>1. Website Development</h4>
-              <p>A once-off payment to WebToolMedia for designing and developing your website.</p>
+              <h4>1. Tell Us About Your Business</h4>
+              <p>Share your business information, goals and website requirements.</p>
             </article>
 
             <article class="cost-pillar">
-              <h4>2. Website Hosting</h4>
-              <p>Hosting keeps your website files online and accessible to visitors. Hosting is a recurring cost, normally paid monthly or annually, depending on your hosting provider.</p>
+              <h4>2. Choose Your Website Solution</h4>
+              <p>We'll recommend a suitable package based on your needs and budget.</p>
             </article>
 
             <article class="cost-pillar">
-              <h4>3. Domain Registration</h4>
-              <p>Your domain is your business's internet address, for example: <span class="domain-sample">www.yourbusiness.co.za</span> You register and own your domain, and renew it annually to keep it active.</p>
+              <h4>3. Design &amp; Development</h4>
+              <p>We customise and develop your website using your business information, content and images.</p>
             </article>
           </div>
 
           <div class="ownership-split">
             <div class="hosting-box">
-              <h4>Where Are Websites Hosted?</h4>
-              <p>WebToolMedia uses commercial hosting services appropriate to each website type.</p>
-              <ul class="clean-bullet-list">
-                <li><strong>Landing pages and business websites:</strong> Commercial static or web hosting.</li>
-                <li><strong>WordPress websites:</strong> WordPress-compatible hosting.</li>
-                <li><strong>E-commerce websites:</strong> WooCommerce-compatible hosting.</li>
-                <li><strong>Booking websites:</strong> Hosting compatible with the selected booking system.</li>
-              </ul>
-              <p class="hosting-confirm">Hosting arrangements and provider details will be confirmed before your project begins.</p>
+              <h4>4. Review &amp; Approval</h4>
+              <p>Review your website and request any agreed adjustments before launch.</p>
             </div>
 
             <div class="important-box">
-              <h4>Important Information</h4>
+              <h4>5. Launch Your Website</h4>
+              <p>Once approved and payment is completed, we connect your domain and prepare your website for visitors.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-head reveal-up" id="ownership-options">
+          <span class="eyebrow">Control &amp; Technical Management</span>
+          <h2>Website Ownership &amp; Hosting Options</h2>
+          <p>Choose the ownership and management arrangement that best fits how you want to run your website.</p>
+        </div>
+
+        <div class="ownership-panel reveal-up">
+          <div class="ownership-split">
+            <article class="hosting-box">
+              <h3>1. Customer-Owned Website</h3>
+              <p class="ownership-tagline">You own your website. You control your digital assets.</p>
+              <p>This option is designed for customers who want complete ownership and control.</p>
+              <div class="ownership-subhead">How it works:</div>
               <ul class="clean-bullet-list">
-                <li>Website development is a once-off charge.</li>
-                <li>Hosting is a separate recurring expense.</li>
-                <li>Domain registration is a separate annual expense.</li>
-                <li>Customers can register their domains in their own names.</li>
-                <li>Hosting and domain renewal prices are subject to the selected provider's pricing.</li>
-                <li>Additional features, premium plugins and third-party services may incur extra charges.</li>
+                <li>Customer purchases their own domain.</li>
+                <li>Website is deployed to the customer's own GitHub repository.</li>
+                <li>Website is hosted using GitHub Pages.</li>
+                <li>Customer has access to their website files and repository.</li>
+                <li>Customer gets access to Google Analytics.</li>
+                <li>Customer gets access to Google Search Console.</li>
+                <li>WebToolMedia can provide optional maintenance and updates.</li>
               </ul>
+              <p class="hosting-confirm"><strong>The important part:</strong> The customer owns their website and doesn't depend on WebToolMedia to keep it online.</p>
+            </article>
+
+            <article class="important-box">
+              <h3>2. Managed Website</h3>
+              <p class="ownership-tagline">We handle the technical side. You focus on your business.</p>
+              <p>This option is for customers who don't want to deal with technical matters.</p>
+              <div class="ownership-subhead">How it works:</div>
+              <ul class="clean-bullet-list">
+                <li>Customer purchases and owns their domain.</li>
+                <li>WebToolMedia handles website deployment.</li>
+                <li>WebToolMedia manages hosting and technical configuration.</li>
+                <li>WebToolMedia handles agreed maintenance and support.</li>
+                <li>Customer retains ownership of their domain and website files.</li>
+              </ul>
+              <p class="hosting-confirm">Hosting and ongoing management fees would be separate from the once-off website development fee.</p>
+            </article>
+          </div>
+
+          <div class="ownership-lead" id="quote-cta">
+            <h3>Ready to Give Your Business a Professional Online Presence?</h3>
+            <p>Let's build a website that represents your business, showcases what you offer and makes it easier for customers to reach you.</p>
+            <p style="margin-top: 0.75rem;"><strong>Request a Free Quote:</strong> No two businesses are exactly alike. Tell us what you need, and we'll prepare a solution that fits your requirements and budget.</p>
+            <div style="margin-top: 1rem;">
+              <a href="contact.html#quote" class="pkg-btn" style="display: inline-block; width: auto;" onclick="selectPackage('Free Website Quote Request')">Request Your Website Quote</a>
             </div>
           </div>
         </div>
@@ -792,16 +711,16 @@
     <div class="footer-grid">
       <div>
         <div class="footer-heading">WebToolMedia</div>
-        <p>Professional website design &amp; development in South Africa with transparent pricing and clear website ownership—based in Ka-Bungeni, Limpopo.</p>
+        <p>Professional website design &amp; development in South Africa with affordable solutions built around your business—based in Ka-Bungeni, Limpopo.</p>
         <a href="mailto:info@webtoolmedia.co.za">info@webtoolmedia.co.za</a>
       </div>
       <div>
         <div class="footer-heading">Packages</div>
-        <a href="packages.html">Landing Page Website (From R1,500)</a>
-        <a href="packages.html">WordPress Website (From R2,500)</a>
+        <a href="packages.html">Custom Static Website (From R1,500)</a>
         <a href="packages.html">Business Website (From R3,500)</a>
-        <a href="packages.html">E-commerce Website (From R5,000)</a>
-        <a href="packages.html">Booking Website (From R4,500)</a>
+        <a href="packages.html">Professional Business Website (From R5,000)</a>
+        <a href="packages.html">Advanced Custom Website (From R7,500)</a>
+        <a href="packages.html#specialised-development">Shopify &amp; E-commerce</a>
       </div>
       <div>
         <div class="footer-heading">Quick Links</div>
