@@ -37,17 +37,21 @@
   </div>
   <header>
     <div class="nav-container">
-      <a href="index.html" class="logo">
+      <a href="index.html" class="logo" aria-label="WebToolMedia Home">
         <span class="logo-icon">&lt;/&gt;</span> WebTool<span>Media</span>
       </a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="index.html" >Home</a></li>
-        <li><a href="packages.html" >Packages</a></li>
-        <li><a href="templates.html" >Templates</a></li>
-        <li><a href="contact.html" class="active">Contact & Map</a></li>
-        <li><a href="contact.html#quote" class="nav-cta">Request Quote</a></li>
-      </ul>
+      <nav aria-label="Primary Navigation">
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation Menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+          <li><a href="packages.html">Packages</a></li>
+          <li><a href="templates.html">Templates</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="terms.html">Terms &amp; Conditions</a></li>
+          <li><a href="#quote" class="nav-cta">Request Quote</a></li>
+        </ul>
+      </nav>
     </div>
   </header>
 
