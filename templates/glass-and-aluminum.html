@@ -1,1806 +1,1091 @@
 <!DOCTYPE html>
-<html lang="en-ZA" class="scroll-smooth">
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  
-  <!-- ==================== SEO META TAGS (UPDATE [EDIT] FIELDS) ==================== -->
-  <title>[EDIT: YOUR BUSINESS NAME] | Aluminium Windows, Garage Doors, Glass & Stainless Steel Balustrades, Repairs & Roofing</title>
-  <meta name="description" content="Custom aluminium windows & doors, automated garage doors, security doors, glass & stainless steel balustrades, gates, gutters, fascia boards, roof proofing & glass/window repairs. Serving Soweto, Ka-Bungeni & Giyani." />
-  <meta name="keywords" content="aluminium windows Soweto, aluminium doors Giyani, garage doors Ka-Bungeni, glass stainless steel balustrades, glass replacement repairs, stainless steel gates South Africa, fascia board installation, roof proofing" />
-  <meta name="robots" content="index, follow" />
-  <link rel="canonical" href="https://www.[EDIT-YOUR-DOMAIN].co.za/" />
-
-  <!-- Open Graph / Social Sharing -->
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="[EDIT: YOUR BUSINESS NAME] — Architectural Aluminium, Steel, Glass, Repairs & Roofing" />
-  <meta property="og:description" content="Precision manufacturing, repairs & installation across Soweto, Ka-Bungeni, and Giyani. Request a free branch quote today." />
-  <meta property="og:image" content="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80" />
-
-  <!-- Multi-Branch LocalBusiness JSON-LD Schema for Google Rich Results -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "HomeAndConstructionBusiness",
-    "name": "[EDIT: YOUR BUSINESS NAME]",
-    "description": "Specialists in aluminium windows and doors, garage doors, sliding doors, security doors, glass and stainless steel balustrades, stainless steel gutters and gates, fascia board installation, roof proofing, and maintenance, glass & general repairs.",
-    "telephone": "[EDIT: +27 XX XXX XXXX]",
-    "email": "[EDIT: quotes@yourdomain.co.za]",
-    "areaServed": [
-      { "@type": "City", "name": "Soweto" },
-      { "@type": "City", "name": "Ka-Bungeni" },
-      { "@type": "City", "name": "Giyani" }
-    ],
-    "department": [
-      {
-        "@type": "HomeAndConstructionBusiness",
-        "name": "[EDIT: YOUR BUSINESS NAME] - Soweto Branch",
-        "address": { "@type": "PostalAddress", "addressLocality": "Soweto", "addressRegion": "Gauteng", "addressCountry": "ZA" },
-        "telephone": "[EDIT: SOWETO PHONE NUMBER]"
-      },
-      {
-        "@type": "HomeAndConstructionBusiness",
-        "name": "[EDIT: YOUR BUSINESS NAME] - Ka-Bungeni Branch",
-        "address": { "@type": "PostalAddress", "addressLocality": "Ka-Bungeni", "addressRegion": "Limpopo", "addressCountry": "ZA" },
-        "telephone": "[EDIT: KA-BUNGENI PHONE NUMBER]"
-      },
-      {
-        "@type": "HomeAndConstructionBusiness",
-        "name": "[EDIT: YOUR BUSINESS NAME] - Giyani Branch",
-        "address": { "@type": "PostalAddress", "addressLocality": "Giyani", "addressRegion": "Limpopo", "addressCountry": "ZA" },
-        "telephone": "[EDIT: GIYANI PHONE NUMBER]"
-      }
-    ]
-  }
-  </script>
-
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet" />
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="WebToolMedia Glass And Aluminum - Professional architectural glass and aluminum installations, custom window frames, glass garage doors, and sliding doors.">
+  <title>J WebToolMedia Glass And Aluminum | Architectural Glass & Aluminum</title>
   <style>
-    /* ==================== BLENDED RED & BLUE ARCHITECTURAL THEME ==================== */
+    /* CSS Variables & Business Theme Palette */
     :root {
-      --bg-primary: #080d1a;
-      --bg-secondary: #0e172a;
-      --bg-card: #15223d;
-      --bg-glass: rgba(8, 13, 26, 0.9);
-      --text-main: #f8fafc;
-      --text-muted: #9fb0c7;
-      --accent-blue: #2563eb;
-      --accent-blue-light: #3b82f6;
-      --accent-red: #ef4444;
-      --accent-green: #10b981;
-      --accent-green-dark: #059669;
-      --border-subtle: rgba(148, 163, 184, 0.15);
-      --shadow-glow: 0 14px 30px -12px rgba(37, 99, 235, 0.3);
-      --radius-lg: 14px;
-      --radius-md: 8px;
+      --primary: #0b132b;
+      --primary-light: #1c2541;
+      --secondary: #0284c7;
+      --secondary-hover: #0369a1;
+      --accent: #22c55e;
+      --accent-hover: #16a34a;
+      --bg-light: #f8fafc;
+      --card-bg: #ffffff;
+      --text-main: #1e293b;
+      --text-muted: #64748b;
+      --border-color: #e2e8f0;
     }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    /* Smooth Scrolling for Navigation */
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 80px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
     body {
-      font-family: 'Inter', sans-serif;
-      font-size: 14.5px;
-      background: linear-gradient(180deg, var(--bg-primary) 0%, var(--bg-secondary) 50%, var(--bg-primary) 100%);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-light);
       color: var(--text-main);
-      line-height: 1.55;
+      line-height: 1.6;
       overflow-x: hidden;
     }
-    h1, h2, h3, h4, .brand-font { font-family: 'Space Grotesk', sans-serif; }
-    img { max-width: 100%; display: block; }
-    a, button, .service-img-wrap, .portfolio-item { touch-action: manipulation; }
-    a { text-decoration: none; color: inherit; }
 
-   /* Inline highlight badge that wraps cleanly without inflating boxes */
-    .editable-highlight {
-      display: inline;
-      -webkit-box-decoration-break: clone;
-      box-decoration-break: clone;
-      background: rgba(239, 68, 68, 0.18);
-      color: #fecaca;
-      border: 1px dashed var(--accent-red);
-      padding: 1px 6px;
-      border-radius: 5px;
-      font-weight: 700;
-      font-size: 0.92em;
+    /* Keyframe Animations */
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
     }
 
-    .container {
-      width: 100%;
-      max-width: 1180px;
-      margin: 0 auto;
-      padding: 0 18px;
+    @keyframes pulseGlow {
+      0%, 100% {
+        box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.5);
+      }
+      50% {
+        box-shadow: 0 0 0 12px rgba(34, 197, 94, 0);
+      }
     }
 
-    /* ==================== EASY-ADD SECTION & COLUMN HELPERS ==================== */
-    .custom-section {
-      background:
-        radial-gradient(ellipse 70% 45% at 50% 0%, rgba(37, 99, 235, 0.1), transparent 70%),
-        var(--bg-secondary);
-    }
-    .cols-2 {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 18px;
-    }
-    .cols-3 {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 18px;
-    }
-    .cols-4 {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 18px;
-    }
-    .info-card {
-      background: linear-gradient(160deg, rgba(21, 34, 61, 0.92), rgba(14, 23, 42, 0.96));
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-lg);
-      padding: 18px;
-      transition: transform 0.22s ease, border-color 0.22s ease;
-    }
-    .info-card:hover {
-      transform: translateY(-3px);
-      border-color: var(--accent-blue-light);
-    }
-    .info-card h3 { font-size: 1rem; margin-bottom: 6px; }
-    .info-card p { font-size: 0.82rem; color: var(--text-muted); }
-
-    /* ==================== TOP UTILITY BAR ==================== */
-    .top-bar {
-      background: rgba(6, 10, 20, 0.96);
-      border-bottom: 1px solid var(--border-subtle);
-      font-size: 0.74rem;
-      padding: 6px 0;
-      color: var(--text-muted);
-    }
-    .top-bar-inner {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 6px;
+    /* Scroll Reveal Utility Classes */
+    .reveal {
+      opacity: 0;
+      transform: translateY(35px);
+      transition: all 0.7s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
-    /* ==================== STICKY NAVBAR ==================== */
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .delay-1 { transition-delay: 0.1s; }
+    .delay-2 { transition-delay: 0.2s; }
+    .delay-3 { transition-delay: 0.3s; }
+    .delay-4 { transition-delay: 0.4s; }
+    .delay-5 { transition-delay: 0.5s; }
+
+    /* Sticky Header & Navigation */
     header {
+      background-color: rgba(11, 19, 43, 0.95);
+      backdrop-filter: blur(10px);
+      color: #ffffff;
       position: sticky;
       top: 0;
-      z-index: 100;
-      background: var(--bg-glass);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border-subtle);
+      z-index: 1000;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
     }
-    .nav-inner {
+
+    .nav-container {
+      max-width: 1140px;
+      margin: 0 auto;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      height: 62px;
-      gap: 10px;
+      padding: 1rem 1.5rem;
     }
+
     .logo {
-      font-size: 1rem;
+      font-size: 1.25rem;
       font-weight: 800;
-      letter-spacing: -0.02em;
+      color: #ffffff;
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
       display: flex;
       align-items: center;
-      gap: 8px;
-      min-width: 0;
+      gap: 0.5rem;
     }
+
     .logo span {
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      max-width: 185px;
+      color: #38bdf8;
     }
-    .logo-icon {
-      width: 32px;
-      height: 32px;
-      flex-shrink: 0;
-      border-radius: 8px;
-      background: linear-gradient(135deg, var(--accent-red), var(--accent-blue));
-      display: grid;
-      place-items: center;
-      color: #ffffff;
-      font-weight: 900;
-      font-size: 0.85rem;
-    }
-    nav ul {
+
+    .nav-links {
       display: flex;
+      gap: 2rem;
       list-style: none;
-      gap: 22px;
       align-items: center;
     }
-    nav a {
+
+    .nav-links a {
+      color: #cbd5e1;
+      text-decoration: none;
       font-weight: 600;
-      font-size: 0.86rem;
-      color: var(--text-muted);
-      white-space: nowrap;
-      transition: color 0.2s;
-    }
-    nav a:hover { color: var(--accent-blue-light); }
-
-    .nav-actions {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-shrink: 0;
-    }
-
-    /* ==================== BLUE BUTTON SYSTEM ==================== */
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      padding: 9px 16px;
-      border-radius: var(--radius-md);
-      font-weight: 700;
-      font-size: 0.82rem;
-      white-space: nowrap;
-      cursor: pointer;
-      border: none;
-      transition: all 0.22s ease;
-    }
-    .btn-blue {
-      background: linear-gradient(135deg, var(--accent-blue-light), var(--accent-blue));
-      color: #ffffff;
-      box-shadow: 0 6px 18px rgba(37, 99, 235, 0.32);
-    }
-    .btn-blue:hover { transform: translateY(-2px); filter: brightness(1.08); }
-    .btn-outline-blue {
-      background: rgba(37, 99, 235, 0.14);
-      color: #93c5fd;
-      border: 1px solid rgba(59, 130, 246, 0.45);
-    }
-    .btn-outline-blue:hover {
-      background: linear-gradient(135deg, var(--accent-blue-light), var(--accent-blue));
-      border-color: transparent;
-      color: #ffffff;
-    }
-    .btn-whatsapp {
-      background: linear-gradient(135deg, var(--accent-green), var(--accent-green-dark));
-      color: #ffffff;
-      box-shadow: 0 6px 18px rgba(16, 185, 129, 0.28);
-    }
-    .btn-whatsapp:hover { transform: translateY(-2px); filter: brightness(1.08); }
-
-    /* ==================== WIDE HERO SHOWCASING ALUMINIUM WINDOWS & DOORS ==================== */
-    .hero {
+      font-size: 0.95rem;
       position: relative;
-      min-height: 68vh;
-      display: flex;
-      align-items: center;
-      background:
-        linear-gradient(95deg, rgba(8, 13, 26, 0.95) 0%, rgba(14, 23, 42, 0.82) 55%, rgba(8, 13, 26, 0.38) 100%),
-        url('https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0030.jpg?raw=true') center/cover no-repeat;
-      padding: 46px 0;
+      padding-bottom: 4px;
+      transition: color 0.3s;
     }
-    .hero::after {
+
+    .nav-links a::after {
       content: "";
       position: absolute;
       bottom: 0;
       left: 0;
-      right: 0;
-      height: 80px;
-      background: linear-gradient(to bottom, transparent, var(--bg-primary));
-      pointer-events: none;
-    }
-    .hero-content { max-width: 640px; position: relative; z-index: 2; }
-    .hero-eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: linear-gradient(90deg, rgba(239, 68, 68, 0.18), rgba(37, 99, 235, 0.2));
-      border: 1px solid rgba(59, 130, 246, 0.38);
-      color: #93c5fd;
-      padding: 4px 11px;
-      border-radius: 999px;
-      font-size: 0.72rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      margin-bottom: 12px;
-    }
-    .hero h1 {
-      font-size: clamp(1.65rem, 3.4vw, 2.7rem);
-      line-height: 1.12;
-      font-weight: 800;
-      margin-bottom: 12px;
-      letter-spacing: -0.02em;
-    }
-    .hero h1 span.gradient-text {
-      background: linear-gradient(90deg, #f87171, #60a5fa);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-    .hero-slogan {
-      font-size: 0.92rem;
-      margin-bottom: 12px;
-    }
-    .hero p.lead {
-      color: #cbd5e1;
-      font-size: 0.92rem;
-      margin-bottom: 20px;
-      max-width: 570px;
-    }
-    .hero-cta-group {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 24px;
-    }
-    .hero-stats {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 12px;
-      padding-top: 16px;
-      border-top: 1px solid var(--border-subtle);
-    }
-    .hero-stats strong {
-      display: block;
-      font-size: 1.05rem;
-      color: #60a5fa;
-      font-family: 'Space Grotesk', sans-serif;
-    }
-    .hero-stats span {
-      font-size: 0.76rem;
-      color: var(--text-muted);
+      width: 0%;
+      height: 2px;
+      background-color: #38bdf8;
+      transition: width 0.3s ease;
     }
 
-    /* ==================== SEAMLESS BLENDED SECTIONS ==================== */
-    section {
-      padding: 56px 0;
-      position: relative;
-    }
-    .section-header {
-      text-align: center;
-      max-width: 660px;
-      margin: 0 auto 32px;
-    }
-    .section-tag {
-      color: #f87171;
-      font-weight: 700;
-      font-size: 0.72rem;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      display: block;
-      margin-bottom: 5px;
-    }
-    .section-header h2 {
-      font-size: clamp(1.35rem, 2.5vw, 1.95rem);
-      margin-bottom: 8px;
-    }
-    .section-header p {
-      color: var(--text-muted);
-      font-size: 0.88rem;
+    .nav-links a:hover {
+      color: #ffffff;
     }
 
-    /* ==================== SERVICES SECTION ==================== */
-    .services-section {
-      background:
-        radial-gradient(ellipse 75% 45% at 50% 0%, rgba(37, 99, 235, 0.12), transparent 70%),
-        var(--bg-primary);
+    .nav-links a:hover::after {
+      width: 100%;
     }
-    .services-grid {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 18px;
+
+    .nav-cta {
+      background-color: var(--secondary);
+      color: #ffffff !important;
+      padding: 0.5rem 1.1rem !important;
+      border-radius: 6px;
+      transition: background-color 0.3s, transform 0.2s !important;
     }
-    .service-card {
-      background: linear-gradient(160deg, rgba(21, 34, 61, 0.92), rgba(14, 23, 42, 0.96));
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-lg);
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+
+    .nav-cta::after {
+      display: none;
     }
-    .service-card:hover {
-      transform: translateY(-4px);
-      border-color: var(--accent-blue-light);
-      box-shadow: var(--shadow-glow);
+
+    .nav-cta:hover {
+      background-color: var(--secondary-hover);
+      transform: translateY(-2px);
     }
-    .service-img-wrap {
-      position: relative;
-      height: 165px;
-      overflow: hidden;
-      background: #090e1a;
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      color: #ffffff;
+      font-size: 1.75rem;
       cursor: pointer;
     }
-    .service-img-wrap img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transition: transform 0.4s ease;
-    }
-    .service-card:hover .service-img-wrap img { transform: scale(1.05); }
-    .service-badge {
-      position: absolute;
-      top: 8px;
-      left: 8px;
-      background: rgba(8, 13, 26, 0.88);
-      backdrop-filter: blur(6px);
-      color: #93c5fd;
-      font-size: 0.68rem;
-      font-weight: 700;
-      padding: 3px 8px;
-      border-radius: 5px;
-      border: 1px solid rgba(59, 130, 246, 0.35);
-      pointer-events: none;
-    }
-    .view-pill {
-      position: absolute;
-      bottom: 8px;
-      right: 8px;
-      background: rgba(8, 13, 26, 0.84);
-      color: #e2e8f0;
-      font-size: 0.68rem;
-      font-weight: 600;
-      padding: 3px 8px;
-      border-radius: 5px;
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      pointer-events: none;
-    }
-    .service-body {
-      padding: 15px;
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-    }
-    .service-body h3 {
-      font-size: 0.98rem;
-      margin-bottom: 6px;
-    }
-    .service-body p {
-      color: var(--text-muted);
-      font-size: 0.81rem;
-      margin-bottom: 14px;
-      flex: 1;
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      background-image: linear-gradient(
+          135deg,
+          rgba(11, 19, 43, 0.90) 0%,
+          rgba(28, 37, 65, 0.82) 55%,
+          rgba(2, 132, 199, 0.72) 100%
+        ),
+        url("https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920&q=80");
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      color: #ffffff;
+      padding: 6.5rem 1.5rem;
+      text-align: center;
     }
 
-    /* ==================== ANIMATED 4-STEP PROCESS SECTION ==================== */
-    .process-section {
-      background:
-        radial-gradient(ellipse 70% 50% at 85% 20%, rgba(239, 68, 68, 0.1), transparent 70%),
-        radial-gradient(ellipse 70% 50% at 15% 80%, rgba(37, 99, 235, 0.12), transparent 70%),
-        var(--bg-secondary);
+    .hero-content {
+      max-width: 850px;
+      margin: 0 auto;
+      animation: fadeInUp 0.9s ease-out forwards;
     }
-    .process-grid {
+
+    .hero-badge {
+      display: inline-block;
+      background-color: rgba(56, 189, 248, 0.15);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      color: #7dd3fc;
+      padding: 0.4rem 1rem;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero h1 {
+      font-size: 3.1rem;
+      font-weight: 800;
+      margin-bottom: 1.25rem;
+      line-height: 1.15;
+      letter-spacing: -0.5px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      color: #e2e8f0;
+      margin-bottom: 2.25rem;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .cta-group {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.95rem 1.9rem;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 1rem;
+      text-decoration: none;
+      transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-call {
+      background-color: var(--secondary);
+      color: #ffffff;
+    }
+
+    .btn-call:hover {
+      background-color: var(--secondary-hover);
+    }
+
+    .btn-whatsapp {
+      background-color: var(--accent);
+      color: #ffffff;
+      animation: pulseGlow 2.5s infinite;
+    }
+
+    .btn-whatsapp:hover {
+      background-color: var(--accent-hover);
+    }
+
+    /* 6-Item Trust Strip */
+    .trust-bar {
+      background-color: #ffffff;
+      border-bottom: 1px solid var(--border-color);
+      padding: 2.25rem 1.5rem;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+    }
+
+    .trust-grid {
+      max-width: 1140px;
+      margin: 0 auto;
       display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 16px;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      text-align: center;
     }
-    .process-step {
-      background: linear-gradient(165deg, rgba(21, 34, 61, 0.92), rgba(14, 23, 42, 0.95));
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-lg);
-      padding: 20px 18px;
+
+    .trust-item {
+      padding: 1rem;
+      border-radius: 10px;
+      background-color: var(--bg-light);
+      border: 1px solid var(--border-color);
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .trust-item:hover {
+      transform: translateY(-3px);
+      border-color: #bae6fd;
+    }
+
+    .trust-item strong {
+      display: block;
+      font-size: 1.15rem;
+      color: var(--primary);
+      font-weight: 800;
+      margin-bottom: 0.25rem;
+    }
+
+    .trust-item span {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    /* Container */
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 5rem 1.5rem;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 3.25rem;
+    }
+
+    .section-subtitle {
+      color: var(--secondary);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-size: 0.85rem;
+      margin-bottom: 0.4rem;
+      display: block;
+    }
+
+    .section-title h2 {
+      font-size: 2.25rem;
+      color: var(--primary);
+      margin-bottom: 0.75rem;
+      font-weight: 800;
+    }
+
+    .section-title p {
+      color: var(--text-muted);
+      max-width: 620px;
+      margin: 0 auto;
+      font-size: 1.05rem;
+    }
+
+    /* Services Grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 1.75rem;
+    }
+
+    .card {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 2rem;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+      transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
       position: relative;
       overflow: hidden;
-      opacity: 0;
-      transform: translateY(24px) scale(0.98);
-      transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1),
-                  transform 0.6s cubic-bezier(0.22, 1, 0.36, 1),
-                  border-color 0.3s ease;
     }
-    .process-step.in-view {
-      opacity: 1;
-      transform: translateY(0) scale(1);
-    }
-    .process-step:nth-child(1) { transition-delay: 0.05s; }
-    .process-step:nth-child(2) { transition-delay: 0.16s; }
-    .process-step:nth-child(3) { transition-delay: 0.27s; }
-    .process-step:nth-child(4) { transition-delay: 0.38s; }
 
-    .process-step::before {
+    .card::before {
       content: "";
       position: absolute;
       top: 0;
       left: 0;
-      right: 0;
-      height: 3px;
-      background: linear-gradient(90deg, var(--accent-red), var(--accent-blue-light));
+      width: 100%;
+      height: 4px;
+      background: linear-gradient(90deg, var(--secondary), #38bdf8);
       transform: scaleX(0);
       transform-origin: left;
       transition: transform 0.35s ease;
     }
-    .process-step:hover {
-      transform: translateY(-5px);
-      border-color: var(--accent-blue-light);
-    }
-    .process-step:hover::before { transform: scaleX(1); }
 
-    .step-number-badge {
-      width: 38px;
-      height: 38px;
+    .card:hover {
+      transform: translateY(-7px);
+      box-shadow: 0 16px 30px rgba(11, 19, 43, 0.1);
+      border-color: #bae6fd;
+    }
+
+    .card:hover::before {
+      transform: scaleX(1);
+    }
+
+    .card-icon {
+      width: 54px;
+      height: 54px;
+      background-color: #e0f2fe;
+      color: var(--secondary);
       border-radius: 10px;
-      background: linear-gradient(135deg, var(--accent-red), var(--accent-blue));
-      color: #ffffff;
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 1.05rem;
-      font-weight: 800;
-      display: grid;
-      place-items: center;
-      margin-bottom: 12px;
-      animation: pulseBadge 3s infinite ease-in-out;
-    }
-    .process-step:nth-child(2) .step-number-badge { animation-delay: 0.75s; }
-    .process-step:nth-child(3) .step-number-badge { animation-delay: 1.5s; }
-    .process-step:nth-child(4) .step-number-badge { animation-delay: 2.25s; }
-
-    @keyframes pulseBadge {
-      0%, 100% { transform: scale(1); }
-      50% { transform: scale(1.06); }
-    }
-
-    .process-step h3 { font-size: 1.02rem; margin-bottom: 6px; }
-    .process-step p { font-size: 0.82rem; color: var(--text-muted); line-height: 1.5; }
-
-    /* ==================== ABOUT US SECTION ==================== */
-    .about-section {
-      background:
-        radial-gradient(ellipse 65% 50% at 20% 50%, rgba(37, 99, 235, 0.11), transparent 70%),
-        var(--bg-primary);
-    }
-    .about-grid {
-      display: grid;
-      grid-template-columns: 1fr 1.05fr;
-      gap: 32px;
-      align-items: center;
-    }
-    .about-visual {
-      position: relative;
-      border-radius: var(--radius-lg);
-      overflow: hidden;
-      border: 1px solid var(--border-subtle);
-    }
-    .about-visual img {
-      height: 320px;
-      width: 100%;
-      object-fit: cover;
-    }
-    .about-floating-card {
-      position: absolute;
-      bottom: 12px;
-      left: 12px;
-      right: 12px;
-      background: rgba(8, 13, 26, 0.92);
-      backdrop-filter: blur(8px);
-      border: 1px solid var(--accent-blue-light);
-      border-radius: 10px;
-      padding: 11px 14px;
       display: flex;
-      justify-content: space-between;
       align-items: center;
-      gap: 10px;
-    }
-    .about-features {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 10px;
-      margin: 16px 0 20px;
-    }
-    .about-feature-item {
-      background: var(--bg-card);
-      padding: 10px 12px;
-      border-radius: var(--radius-md);
-      border: 1px solid var(--border-subtle);
-      font-size: 0.8rem;
-      font-weight: 600;
-    }
-    .about-feature-item span { color: var(--accent-red); margin-right: 5px; font-weight: 800; }
-
-    /* ==================== OUR PORTFOLIO GALLERY (12 IMAGES + VIEW ALL BUTTON) ==================== */
-    .portfolio-section {
-      background:
-        radial-gradient(ellipse 75% 45% at 50% 15%, rgba(239, 68, 68, 0.1), transparent 70%),
-        var(--bg-secondary);
-    }
-    .filter-tabs {
-      display: flex;
       justify-content: center;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 24px;
+      font-size: 1.75rem;
+      margin-bottom: 1.25rem;
+      transition: transform 0.3s ease;
     }
-    .filter-btn {
-      background: var(--bg-card);
+
+    .card:hover .card-icon {
+      transform: scale(1.1) rotate(3deg);
+    }
+
+    .card h3 {
+      font-size: 1.3rem;
+      margin-bottom: 0.75rem;
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    .card p {
       color: var(--text-muted);
-      border: 1px solid var(--border-subtle);
-      padding: 7px 14px;
-      border-radius: 999px;
-      font-weight: 600;
-      font-size: 0.78rem;
-      cursor: pointer;
-      transition: all 0.2s;
+      font-size: 0.96rem;
+      margin-bottom: 1.1rem;
     }
-    .filter-btn.active, .filter-btn:hover {
-      background: linear-gradient(135deg, var(--accent-blue-light), var(--accent-blue));
-      color: #ffffff;
-      border-color: transparent;
+
+    .card-list {
+      list-style: none;
+      border-top: 1px solid var(--border-color);
+      padding-top: 0.9rem;
     }
-    .portfolio-grid {
+
+    .card-list li {
+      font-size: 0.88rem;
+      color: var(--text-main);
+      margin-bottom: 0.4rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .card-list li::before {
+      content: "✓";
+      color: var(--secondary);
+      font-weight: 800;
+    }
+
+    /* Unique Gallery Showcase Section */
+    .gallery-section {
+      background-color: #ffffff;
+      border-top: 1px solid var(--border-color);
+      border-bottom: 1px solid var(--border-color);
+      padding: 5rem 1.5rem;
+    }
+
+    .gallery-grid {
+      max-width: 1140px;
+      margin: 0 auto;
       display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 16px;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
     }
-    .portfolio-item {
+
+    .gallery-card {
       position: relative;
-      border-radius: var(--radius-lg);
+      border-radius: 12px;
       overflow: hidden;
-      height: 195px;
-      border: 1px solid var(--border-subtle);
-      cursor: pointer;
+      box-shadow: 0 10px 25px rgba(11, 19, 43, 0.08);
+      height: 280px;
+      background-color: var(--primary);
     }
-    .portfolio-item img {
+
+    .gallery-card img {
       width: 100%;
       height: 100%;
       object-fit: cover;
-      transition: transform 0.4s ease;
-    }
-    .portfolio-item:hover img { transform: scale(1.06); }
-    .portfolio-overlay {
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(to top, rgba(8, 13, 26, 0.95) 12%, rgba(8, 13, 26, 0.15) 75%);
-      display: flex;
-      flex-direction: column;
-      justify-content: flex-end;
-      padding: 13px;
-    }
-    .portfolio-cat {
-      color: #93c5fd;
-      font-size: 0.67rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-    }
-    .portfolio-overlay h4 { font-size: 0.92rem; line-height: 1.25; margin: 2px 0; }
-    .portfolio-overlay p { font-size: 0.72rem; color: var(--text-muted); line-height: 1.35; }
-    .gallery-badge {
-      position: absolute;
-      top: 8px;
-      right: 8px;
-      background: rgba(8, 13, 26, 0.84);
-      color: #e2e8f0;
-      font-size: 0.68rem;
-      font-weight: 600;
-      padding: 3px 8px;
-      border-radius: 5px;
-      border: 1px solid rgba(255, 255, 255, 0.15);
-    }
-    .portfolio-cta-bottom {
-      text-align: center;
-      margin-top: 28px;
+      transition: transform 0.5s ease;
+      display: block;
     }
 
-    /* ==================== CONTACT US / 3 BRANCHES & QUOTE FORM ==================== */
-    .contact-section {
-      background:
-        radial-gradient(ellipse 75% 45% at 50% 0%, rgba(37, 99, 235, 0.12), transparent 70%),
-        var(--bg-primary);
-    }
-    .branches-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 16px;
-      margin-bottom: 34px;
-    }
-    .branch-card {
-      background: linear-gradient(160deg, rgba(21, 34, 61, 0.92), rgba(14, 23, 42, 0.96));
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-lg);
-      padding: 18px;
-      transition: border-color 0.2s, transform 0.2s;
-    }
-    .branch-card:hover {
-      border-color: var(--accent-blue-light);
-      transform: translateY(-3px);
-    }
-    .branch-region {
-      color: #60a5fa;
-      font-size: 0.7rem;
-      font-weight: 700;
-      text-transform: uppercase;
-    }
-    .branch-card h3 { font-size: 1.12rem; margin: 3px 0 8px; }
-    .branch-detail {
-      font-size: 0.8rem;
-      color: var(--text-muted);
-      margin-bottom: 5px;
+    .gallery-card:hover img {
+      transform: scale(1.08);
     }
 
-    .quote-wrapper {
-      background: linear-gradient(160deg, rgba(21, 34, 61, 0.95), rgba(14, 23, 42, 0.98));
-      border: 1px solid rgba(59, 130, 246, 0.3);
-      border-radius: var(--radius-lg);
-      padding: 26px;
-      max-width: 820px;
-      margin: 0 auto;
-      box-shadow: var(--shadow-glow);
-    }
-    .form-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 14px;
-    }
-    .form-group { display: flex; flex-direction: column; gap: 5px; }
-    .form-group.full { grid-column: 1 / -1; }
-    label {
-      font-size: 0.8rem;
-      font-weight: 600;
-      color: #e2e8f0;
-    }
-    label .req { color: var(--accent-red); }
-    input, select, textarea {
-      background: #080d18;
-      border: 1px solid var(--border-subtle);
-      color: var(--text-main);
-      padding: 10px 12px;
-      border-radius: var(--radius-md);
-      font-family: inherit;
-      font-size: 0.86rem;
+    .gallery-overlay {
+      position: absolute;
+      bottom: 0;
+      left: 0;
       width: 100%;
-    }
-    input:focus, select:focus, textarea:focus {
-      outline: none;
-      border-color: var(--accent-blue-light);
-    }
-    .quote-submit-row {
-      grid-column: 1 / -1;
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 12px;
-      margin-top: 4px;
+      background: linear-gradient(to top, rgba(11, 19, 43, 0.95), transparent);
+      padding: 1.5rem 1.25rem 1rem;
+      color: #ffffff;
     }
 
-    /* ==================== FULL-SCREEN SWIPEABLE DIGITAL GALLERY ==================== */
-    .gallery-modal {
-      position: fixed;
-      inset: 0;
-      background: rgba(4, 7, 15, 0.96);
-      backdrop-filter: blur(12px);
-      z-index: 500;
-      display: none;
-      flex-direction: column;
-      justify-content: space-between;
-      padding: 16px;
-      touch-action: pan-y;
-      user-select: none;
-    }
-    .gallery-modal.open { display: flex; }
-    .gallery-topbar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      color: var(--text-muted);
-      font-size: 0.82rem;
-      z-index: 520;
-    }
-    .gallery-counter {
-      background: rgba(21, 34, 61, 0.9);
-      border: 1px solid rgba(59, 130, 246, 0.35);
-      color: #93c5fd;
-      padding: 5px 12px;
-      border-radius: 999px;
-      font-weight: 700;
-    }
-    .gallery-close {
-      width: 38px;
-      height: 38px;
-      border-radius: 50%;
-      background: linear-gradient(135deg, var(--accent-blue-light), var(--accent-blue));
-      color: #ffffff;
-      border: none;
+    .gallery-overlay h4 {
       font-size: 1.1rem;
+      margin-bottom: 0.2rem;
       font-weight: 700;
-      cursor: pointer;
-      display: grid;
-      place-items: center;
     }
-    .gallery-stage {
-      position: relative;
-      flex: 1;
+
+    .gallery-overlay p {
+      font-size: 0.85rem;
+      color: #cbd5e1;
+    }
+
+    /* Why Choose Us Section (No Image) */
+    .why-section {
+      background-color: var(--bg-light);
+    }
+
+    .why-content-box {
+      max-width: 900px;
+      margin: 0 auto;
+      background: #ffffff;
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 3.5rem;
+      box-shadow: 0 10px 30px rgba(11, 19, 43, 0.05);
+    }
+
+    .why-content-box h3 {
+      font-size: 2rem;
+      color: var(--primary);
+      margin-bottom: 1rem;
+      font-weight: 800;
+      text-align: center;
+    }
+
+    .why-content-box > p {
+      color: var(--text-muted);
+      text-align: center;
+      margin-bottom: 2.5rem;
+      font-size: 1.05rem;
+    }
+
+    .process-steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .step-box {
+      background-color: var(--bg-light);
+      padding: 1.25rem;
+      border-radius: 10px;
+      border-left: 4px solid var(--secondary);
+    }
+
+    .step-box strong {
+      display: block;
+      color: var(--primary);
+      font-size: 1rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .step-box span {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    /* Contact & Full Embedded Map Location Section */
+    .contact-section {
+      background-color: #ffffff;
+    }
+
+    .contact-box {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+      color: #ffffff;
+      border-radius: 16px 16px 0 0;
+      padding: 3rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 2.5rem;
+      box-shadow: 0 20px 40px rgba(11, 19, 43, 0.18);
+    }
+
+    .contact-info h3 {
+      font-size: 1.75rem;
+      margin-bottom: 0.75rem;
+      font-weight: 800;
+    }
+
+    .contact-info p {
+      color: #cbd5e1;
+      margin-bottom: 1.75rem;
+    }
+
+    .contact-detail {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+      margin-bottom: 1.15rem;
+      font-size: 1.05rem;
+    }
+
+    .contact-icon {
+      width: 40px;
+      height: 40px;
+      background-color: rgba(255, 255, 255, 0.1);
+      border-radius: 8px;
       display: flex;
       align-items: center;
       justify-content: center;
-      overflow: hidden;
-      margin: 10px 0;
-    }
-    .gallery-stage img {
-      max-width: 100%;
-      max-height: 70vh;
-      width: auto;
-      height: auto;
-      border-radius: var(--radius-lg);
-      border: 1px solid rgba(59, 130, 246, 0.38);
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8);
-      transition: opacity 0.2s ease;
-    }
-    .gallery-nav-btn {
-      position: fixed;
-      top: 50%;
-      transform: translateY(-50%);
-      width: 40px;
-      height: 40px;
-      border-radius: 50%;
-      background: rgba(21, 34, 61, 0.9);
-      border: 1px solid rgba(59, 130, 246, 0.45);
-      color: #ffffff;
-      font-size: 1.25rem;
-      cursor: pointer;
-      display: grid;
-      place-items: center;
-      z-index: 520;
-      transition: all 0.2s ease;
-    }
-    .gallery-nav-btn:hover {
-      background: linear-gradient(135deg, var(--accent-blue-light), var(--accent-blue));
-    }
-    .gallery-prev { left: 12px; }
-    .gallery-next { right: 12px; }
-    .gallery-footer-info {
-      text-align: center;
-      max-width: 720px;
-      margin: 0 auto;
-      padding-bottom: 4px;
-    }
-    .gallery-image-name {
-      font-size: 1.1rem;
-      color: #ffffff;
-      margin-bottom: 3px;
-    }
-    .gallery-image-meta {
-      font-size: 0.82rem;
-      color: var(--text-muted);
-    }
-    .gallery-swipe-tip {
-      font-size: 0.72rem;
-      color: #60a5fa;
-      margin-top: 4px;
+      font-size: 1.2rem;
     }
 
-    /* ==================== FLOATING BOTTOM-RIGHT BUTTONS (WHATSAPP, FACEBOOK, INSTAGRAM) ==================== */
-    .floating-stack {
-      position: fixed;
-      bottom: 16px;
-      right: 16px;
-      z-index: 300;
+    .contact-detail a {
+      color: #7dd3fc;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .contact-detail a:hover {
+      text-decoration: underline;
+    }
+
+    .quote-card {
+      background-color: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 12px;
+      padding: 2rem;
       display: flex;
       flex-direction: column;
-      align-items: flex-end;
-      gap: 9px;
+      justify-content: center;
     }
-    .fab-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 8px 13px;
-      border-radius: 999px;
+
+    .quote-card h4 {
+      font-size: 1.35rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .quote-card p {
+      color: #cbd5e1;
+      font-size: 0.95rem;
+      margin-bottom: 1.5rem;
+    }
+
+    /* Full Width Map Container */
+    .full-map-wrapper {
+      width: 100%;
+      border-radius: 0 0 16px 16px;
+      overflow: hidden;
+      border: 1px solid var(--border-color);
+      border-top: none;
+      box-shadow: 0 20px 40px rgba(11, 19, 43, 0.12);
+      background-color: #e2e8f0;
+    }
+
+    .full-map-header {
+      background-color: #070d1f;
       color: #ffffff;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .full-map-header span {
       font-weight: 700;
-      font-size: 0.76rem;
-      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.42);
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      cursor: pointer;
-      transition: transform 0.2s ease, filter 0.2s ease;
+      font-size: 0.95rem;
+      color: #e2e8f0;
     }
-    .fab-btn:hover {
-      transform: translateY(-2px);
-      filter: brightness(1.08);
+
+    .full-map-header a {
+      color: #38bdf8;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.9rem;
     }
-    .fab-btn svg {
-      width: 15px;
-      height: 15px;
-      fill: currentColor;
-      flex-shrink: 0;
+
+    .full-map-header a:hover {
+      text-decoration: underline;
     }
-    .fab-whatsapp { background: linear-gradient(135deg, #10b981, #059669); }
-    .fab-facebook { background: linear-gradient(135deg, #3b82f6, #1d4ed8); }
-    .fab-instagram { background: linear-gradient(135deg, #ef4444, #be185d); }
+
+    .full-map-iframe {
+      width: 100%;
+      height: 420px;
+      border: 0;
+      display: block;
+    }
 
     /* Footer */
     footer {
-      background: #050914;
-      border-top: 1px solid var(--border-subtle);
-      padding: 36px 0 84px;
-      color: var(--text-muted);
-      font-size: 0.8rem;
-    }
-    .footer-grid {
-      display: grid;
-      grid-template-columns: 1.4fr 1fr 1fr;
-      gap: 24px;
-      margin-bottom: 22px;
-    }
-    .footer-bottom {
-      border-top: 1px solid var(--border-subtle);
-      padding-top: 16px;
-      display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 8px;
-      font-size: 0.76rem;
+      background-color: #070d1f;
+      color: #94a3b8;
+      text-align: center;
+      padding: 2.5rem 1.5rem;
+      font-size: 0.92rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
     }
 
-    /* Mobile Menu & Responsive Breakpoints (Desktop / Tablet / Mobile) */
-    .mobile-menu-btn {
-      display: none;
-      background: rgba(21, 34, 61, 0.85);
-      border: 1px solid var(--border-subtle);
-      color: var(--text-main);
-      padding: 6px 10px;
-      border-radius: 7px;
-      font-size: 0.95rem;
-      line-height: 1;
-      cursor: pointer;
+    footer a {
+      color: #38bdf8;
+      text-decoration: none;
+      font-weight: 600;
     }
 
-    /* Tablet Breakpoint (<= 1024px) */
-    @media (max-width: 1024px) {
-      .services-grid,
-      .portfolio-grid,
-      .cols-4 {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-      .about-grid {
-        grid-template-columns: 1fr;
-        gap: 24px;
-      }
-      .about-visual img {
-        height: 280px;
-      }
-      .branches-grid,
-      .cols-3 {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-      .branches-grid .branch-card:last-child {
-        grid-column: 1 / -1;
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    /* Responsive Mobile Styles */
+    @media (max-width: 900px) {
+      .trust-grid {
+        grid-template-columns: repeat(2, 1fr);
       }
     }
 
-    /* Mobile Drawer & Layout Breakpoint (<= 820px) */
-    @media (max-width: 820px) {
-      .footer-grid { grid-template-columns: 1fr; }
-      nav ul {
+    @media (max-width: 768px) {
+      .hero {
+        padding: 4.5rem 1.25rem;
+        background-attachment: scroll;
+      }
+
+      .hero h1 {
+        font-size: 2.1rem;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-links {
         display: none;
-        position: absolute;
-        top: 62px;
-        left: 0;
-        right: 0;
-        background: var(--bg-secondary);
         flex-direction: column;
-        padding: 16px;
-        gap: 14px;
-        border-bottom: 1px solid var(--border-subtle);
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: var(--primary);
+        padding: 1.5rem;
+        gap: 1.25rem;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
       }
-      nav ul.show { display: flex; }
-      .mobile-menu-btn { display: inline-flex; }
-    }
 
-    /* Small Phone Breakpoint (<= 640px) */
-    @media (max-width: 640px) {
-      .services-grid,
-      .portfolio-grid,
-      .branches-grid,
-      .form-grid,
-      .process-grid,
-      .hero-stats,
-      .quote-submit-row,
-      .about-features,
-      .cols-2,
-      .cols-3,
-      .cols-4 {
+      .nav-links.open {
+        display: flex;
+      }
+
+      .trust-grid {
         grid-template-columns: 1fr;
       }
-      .branches-grid .branch-card:last-child {
-        grid-column: auto;
+
+      .why-content-box {
+        padding: 2rem 1.25rem;
       }
-      .quote-wrapper { padding: 18px; }
-      .btn { padding: 8px 13px; font-size: 0.78rem; }
-      .logo span { max-width: 130px; font-size: 0.88rem; }
-      .fab-label { display: none; }
-      .fab-btn { padding: 10px; border-radius: 50%; }
-      .gallery-nav-btn { width: 34px; height: 34px; font-size: 1rem; }
-      .gallery-prev { left: 6px; }
-      .gallery-next { right: 6px; }
+
+      .contact-box {
+        padding: 2rem 1.5rem;
+      }
+
+      .full-map-iframe {
+        height: 320px;
+      }
     }
   </style>
 </head>
 <body>
 
-  <!-- ==================== TOP UTILITY BAR ==================== -->
-  <div class="top-bar">
-    <div class="container top-bar-inner">
-      <div>
-        Direct: <span class="editable-highlight">[+27 XX XXX XXXX]</span> &nbsp;|&nbsp;
-        Email: <span class="editable-highlight">[quotes@yourdomain.co.za]</span>
-      </div>
-      <div></div>
-    </div>
-  </div>
-
-  <!-- ==================== STICKY HEADER (5 NAV LINKS ONLY) ==================== -->
+  <!-- Navigation Header -->
   <header>
-    <div class="container nav-inner">
-      <a href="#home" class="logo">
-        <div class="logo-icon">BT</div>
-        <span><span class="editable-highlight">[BUSINESS NAME]</span></span>
-      </a>
-
-      <nav>
-        <ul id="navMenu">
-          <li><a href="#home" onclick="closeMobileMenu()">Home</a></li>
-          <li><a href="#about" onclick="closeMobileMenu()">About Us</a></li>
-          <li><a href="#services" onclick="closeMobileMenu()">Our Services</a></li>
-          <li><a href="#portfolio" onclick="closeMobileMenu()">Our Portfolio</a></li>
-          <li><a href="#contact" onclick="closeMobileMenu()">Contact Us</a></li>
-        </ul>
-      </nav>
-
-      <div class="nav-actions">
-        <a href="#quote-section" class="btn btn-blue">Request Quote</a>
-        <button class="mobile-menu-btn" onclick="document.getElementById('navMenu').classList.toggle('show')" aria-label="Toggle navigation menu">☰</button>
-      </div>
+    <div class="nav-container">
+      <a href="#home" class="logo">WebToolMedia <span>Glass & Aluminum</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#why">Why Us</a></li>
+        <li><a href="#contact">Contact & Map</a></li>
+        <li><a href="https://wa.me/27703572248?text=Hi%20WebToolMedia%20Glass%20and%20Aluminum,%20I'd%20like%20to%20request%20a%20quote." target="_blank" rel="noopener noreferrer" class="nav-cta">Get Quote</a></li>
+      </ul>
     </div>
   </header>
 
-  <!-- ==================== HERO SECTION (WIDE ALUMINIUM WINDOWS & DOORS SHOWCASE) ==================== -->
-  <section id="home" class="hero">
-    <div class="container">
-      <div class="hero-content">
-        <div class="hero-eyebrow">★ Soweto • Ka-Bungeni • Giyani</div>
-        <h1>
-          Architectural <span class="gradient-text">Aluminium Windows, Doors</span> &amp; Steel Solutions
-        </h1>
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <span class="hero-badge">Residential & Commercial Specialists</span>
+      <h1>Modern Architectural Glass & Aluminum Solutions</h1>
+      <p>We manufacture, supply, and install precision-crafted aluminum windows, glass garage doors, sliding doors, and custom architectural glazing built for lasting beauty and security.</p>
+      <div class="cta-group">
+        <a href="tel:0703572248" class="btn btn-call">
+          📞 Call 070 357 2248
+        </a>
+        <a href="https://wa.me/27703572248?text=Hi%20WebToolMedia%20Glass%20and%20Aluminum,%20I'd%20like%20to%20request%20a%20quote." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+          💬 WhatsApp Instant Quote
+        </a>
+      </div>
+    </div>
+  </section>
 
-        <!-- SLOGAN PLACEHOLDER YOU CAN CHANGE AT THE END -->
-        <p class="hero-slogan">
-          <span class="editable-highlight">[EDIT SLOGAN AT THE END: "Precision Built. Security Assured. Crafted for Modern Living."]</span>
-        </p>
+  <!-- 6-Card Business Highlights Strip -->
+  <div class="trust-bar">
+    <div class="trust-grid">
+      <div class="trust-item reveal">
+        <strong>100% Custom Fit</strong>
+        <span>Measured & built to your exact house plans</span>
+      </div>
+      <div class="trust-item reveal delay-1">
+        <strong>Heavy-Duty Aluminum</strong>
+        <span>Weather-resistant, rust-free frames</span>
+      </div>
+      <div class="trust-item reveal delay-2">
+        <strong>Safety Glazing</strong>
+        <span>SANS-compliant toughened & laminated glass</span>
+      </div>
+      <div class="trust-item reveal delay-3">
+        <strong>Full Installation</strong>
+        <span>Clean, professional on-site fitting</span>
+      </div>
+      <div class="trust-item reveal delay-4">
+        <strong>Modern Color Finishes</strong>
+        <span>Available in charcoal, bronze, silver & white</span>
+      </div>
+      <div class="trust-item reveal delay-5">
+        <strong>Free On-Site Quotes</strong>
+        <span>Fast turnaround on house plan estimates</span>
+      </div>
+    </div>
+  </div>
 
-        <p class="lead">
-          Custom-manufactured aluminium windows and sliding doors, automated garage doors, security doors, glass &amp; stainless steel balustrades, stainless steel gates &amp; gutters, fascia boards, roof proofing, and glass/window repairs.
-        </p>
+  <!-- Services Section -->
+  <section class="container" id="services">
+    <div class="section-title reveal">
+      <span class="section-subtitle">What We Do</span>
+      <h2>Our Glass & Aluminum Services</h2>
+      <p>From new home builds to modern renovations, we deliver durable craftsmanship tailored to your property.</p>
+    </div>
 
-        <div class="hero-cta-group">
-          <a href="#quote-section" class="btn btn-blue">Get a Branch Quote →</a>
-          <a href="#services" class="btn btn-outline-blue">Explore Services</a>
+    <div class="services-grid">
+      <div class="card reveal">
+        <div class="card-icon">🪟</div>
+        <h3>Aluminum Window Frames</h3>
+        <p>Sleek, low-maintenance aluminum windows available in bronze, charcoal, natural silver, and white finishes.</p>
+        <ul class="card-list">
+          <li>Top-hung & side-hung casement windows</li>
+          <li>Large corner & architectural picture windows</li>
+          <li>Burglar bar & weather-seal compatibility</li>
+        </ul>
+      </div>
+
+      <div class="card reveal delay-1">
+        <div class="card-icon">🚘</div>
+        <h3>Aluminum & Glass Garage Doors</h3>
+        <p>Upgrade your home's curb appeal with modern frameless or framed aluminum glass garage doors.</p>
+        <ul class="card-list">
+          <li>Clear, tinted, or frosted safety glass</li>
+          <li>Smooth, quiet motorized or manual operation</li>
+          <li>Weatherproof seals against dust and rain</li>
+        </ul>
+      </div>
+
+      <div class="card reveal delay-2">
+        <div class="card-icon">🚪</div>
+        <h3>Sliding, Folding & Pivot Doors</h3>
+        <p>Maximize natural light and indoor-outdoor flow with smooth-gliding patio and main entrance doors.</p>
+        <ul class="card-list">
+          <li>Heavy-duty patio sliding & stack-away doors</li>
+          <li>Custom decorative front entrance doors</li>
+          <li>High-security multi-point locking systems</li>
+        </ul>
+      </div>
+
+      <div class="card reveal">
+        <div class="card-icon">🏢</div>
+        <h3>Shopfronts & Commercial Glazing</h3>
+        <p>Professional aluminum shopfronts and office partitions engineered for high-traffic business spaces.</p>
+        <ul class="card-list">
+          <li>Full-height retail glass storefronts</li>
+          <li>Commercial swing & double-action doors</li>
+          <li>Custom branding & tinted privacy glass</li>
+        </ul>
+      </div>
+
+      <div class="card reveal delay-1">
+        <div class="card-icon">🚿</div>
+        <h3>Shower Enclosures & Balustrades</h3>
+        <p>Clean, modern toughened glass enclosures and stair railings that elevate your interior finishes.</p>
+        <ul class="card-list">
+          <li>Frameless & semi-frameless shower doors</li>
+          <li>Glass staircase & balcony balustrades</li>
+          <li>Custom-cut bathroom mirrors</li>
+        </ul>
+      </div>
+
+      <div class="card reveal delay-2">
+        <div class="card-icon">🛠️</div>
+        <h3>Glass Replacement & Maintenance</h3>
+        <p>Fast, reliable repairs for broken window panes, worn sliding door rollers, locks, and hinges.</p>
+        <ul class="card-list">
+          <li>Emergency broken glass replacement</li>
+          <li>Sliding door wheel & track servicing</li>
+          <li>Window handle, stay, and rubber seal upgrades</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Unique Gallery Showcase Section -->
+  <section class="gallery-section" id="gallery">
+    <div class="section-title reveal" style="margin-bottom: 2.5rem;">
+      <span class="section-subtitle">Project Showcase</span>
+      <h2>Our Installation Gallery</h2>
+      <p>A glimpse of completed residential window frames, glass garage doors, and custom aluminum fittings.</p>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-card reveal">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=700&q=80" alt="Modern Aluminum Windows">
+        <div class="gallery-overlay">
+          <h4>Modern Window Frames</h4>
+          <p>Sleek charcoal aluminum casement windows</p>
         </div>
+      </div>
 
-        <div class="hero-stats">
+      <div class="gallery-card reveal delay-1">
+        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=700&q=80" alt="Glass Sliding Doors">
+        <div class="gallery-overlay">
+          <h4>Patio & Sliding Doors</h4>
+          <p>Seamless indoor-outdoor transitions</p>
+        </div>
+      </div>
+
+      <div class="gallery-card reveal delay-2">
+        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=700&q=80" alt="Architectural Glazing">
+        <div class="gallery-overlay">
+          <h4>Architectural Glass</h4>
+          <p>Custom residential glazing & entryways</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us Section -->
+  <section class="container why-section" id="why">
+    <div class="why-content-box reveal">
+      <span class="section-subtitle" style="text-align: center;">Why Choose WebToolMedia</span>
+      <h3>Precision Craftsmanship From Measurement to Fit</h3>
+      <p>We take pride in transforming residential homes and commercial buildings with clean lines, natural light, and secure aluminum framing.</p>
+
+      <div class="process-steps">
+        <div class="step-box">
+          <strong>1. Send Plans / Measure</strong>
+          <span>Share your window schedule or book an on-site measurement.</span>
+        </div>
+        <div class="step-box">
+          <strong>2. Free Detailed Quote</strong>
+          <span>Receive transparent pricing with zero hidden costs.</span>
+        </div>
+        <div class="step-box">
+          <strong>3. Custom Fabrication</strong>
+          <span>Built to exact dimensions using quality aluminum profiles.</span>
+        </div>
+        <div class="step-box">
+          <strong>4. Neat Installation</strong>
+          <span>Fitted, sealed, and tested for smooth operation.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Full Interactive Map Section -->
+  <section class="container contact-section" id="contact">
+    <div class="contact-box reveal">
+      <div class="contact-info">
+        <span class="section-subtitle" style="color: #7dd3fc;">Contact Us</span>
+        <h3>Ready to Start Your Project?</h3>
+        <p>Call, email, or WhatsApp us today for a free quotation, house plan estimation, or on-site consultation.</p>
+        
+        <div class="contact-detail">
+          <div class="contact-icon">📞</div>
           <div>
-            <strong>3 Branches</strong>
-            <span>Soweto, Ka-Bungeni &amp; Giyani</span>
+            <div style="font-size: 0.8rem; color: #94a3b8;">Phone / WhatsApp</div>
+            <a href="tel:0703572248">070 357 2248</a>
           </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="contact-icon">✉️</div>
           <div>
-            <strong>Supply &amp; Repairs</strong>
-            <span>New Installs + Glass/Hardware</span>
+            <div style="font-size: 0.8rem; color: #94a3b8;">Email Address</div>
+            <a href="mailto:WebToolMedia@gmail.com">WebToolMedia@gmail.com</a>
           </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="contact-icon">🌐</div>
           <div>
-            <strong>24-Hour Quotes</strong>
-            <span>Fast Turnaround &amp; Site Visits</span>
+            <div style="font-size: 0.8rem; color: #94a3b8;">Official Facebook Page</div>
+            <a href="https://www.facebook.com/WebToolMedia" target="_blank" rel="noopener noreferrer">WebToolMedia Glass And Aluminum</a>
           </div>
         </div>
       </div>
+      
+      <div class="quote-card">
+        <h4>Request a Fast Quote on WhatsApp</h4>
+        <p>Have a window schedule, house plan, or rough measurements? Send them straight to our WhatsApp for a quick price estimate.</p>
+        <a href="https://wa.me/27703572248?text=Hi%20WebToolMedia%20Glass%20and%20Aluminum,%20I%20would%20like%20to%20request%20a%20quote." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" style="justify-content: center; width: 100%; margin-bottom: 0.75rem;">
+          💬 Chat on WhatsApp Now
+        </a>
+        <a href="tel:0703572248" class="btn btn-call" style="justify-content: center; width: 100%;">
+          📞 Call Direct: 070 357 2248
+        </a>
+      </div>
+    </div>
+
+    <!-- Full Embedded Google Map -->
+    <div class="full-map-wrapper reveal">
+      <div class="full-map-header">
+        <span>📍 Our Location & Service Area</span>
+        <a href="https://maps.app.goo.gl/9ThiVzFQHKNsjBZb6?g_st=ac" target="_blank" rel="noopener noreferrer">Open in Google Maps App ↗</a>
+      </div>
+      <iframe 
+        class="full-map-iframe"
+        src="https://maps.google.com/maps?q=WebToolMedia%20Glass%20And%20Aluminum&t=&z=14&ie=UTF8&iwloc=&output=embed"
+        allowfullscreen="" 
+        loading="lazy" 
+        referrerpolicy="no-referrer-when-downgrade"
+        title="J Mafunisa Glass And Aluminum Location Map">
+      </iframe>
     </div>
   </section>
 
-  <!-- ==================== ABOUT US SECTION ==================== -->
-  <section id="about" class="about-section">
-    <div class="container about-grid">
-      <div class="about-visual">
-        <img src="https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0081.jpg?raw=true" alt="Modern aluminium sliding doors and architectural glass installation" loading="lazy" />
-        <div class="about-floating-card">
-          <div>
-            <strong style="color: #60a5fa; display:block; font-size:0.86rem;">Direct Manufacturing &amp; Fitment</strong>
-            <span style="font-size:0.74rem; color: var(--text-muted);">Gauteng &amp; Limpopo Teams</span>
-          </div>
-          <a href="#quote-section" class="btn btn-blue">Book Measure</a>
-        </div>
-      </div>
-
-      <div>
-        <span class="section-tag">About Us</span>
-        <h2 style="font-size: 1.55rem; margin-bottom: 10px;">
-          Trusted Craftsmanship Across <span class="editable-highlight">[BUSINESS NAME]</span>
-        </h2>
-        <p style="color: var(--text-muted); margin-bottom: 10px; font-size:0.88rem;">
-          We are a specialist architectural aluminium, glass, stainless steel, and exterior building solutions company operating across three branches in <strong>Soweto (Gauteng)</strong>, <strong>Ka-Bungeni (Limpopo)</strong>, and <strong>Giyani (Limpopo)</strong>.
-        </p>
-        <p style="color: var(--text-muted); font-size:0.88rem;">
-          From new installations of glass &amp; stainless steel balustrades and security doors to urgent glass replacements, maintenance, and roof proofing, our local technicians deliver clean, lasting results.
-        </p>
-
-        <div class="about-features">
-          <div class="about-feature-item"><span>✓</span> SABS-Compliant Aluminium &amp; Glass</div>
-          <div class="about-feature-item"><span>✓</span> Rust-Free 304 Stainless Steel</div>
-          <div class="about-feature-item"><span>✓</span> Fast Glass &amp; Hardware Repairs</div>
-          <div class="about-feature-item"><span>✓</span> 3 Local Branches for Fast Support</div>
-        </div>
-
-        <a href="#portfolio" class="btn btn-blue">Explore Our Portfolio</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== OUR SERVICES SECTION ==================== -->
-  <section id="services" class="services-section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Our Services</span>
-        <h2>Precision Installations, Maintenance &amp; Repairs</h2>
-        <p>Tap any service photo to view full screen, or click "Get Quote" to pre-select that service.</p>
-      </div>
-
-      <!-- To add a card, append an object to servicesData in the <script> below -->
-      <div class="services-grid" id="servicesGrid">
-        <!-- Rendered dynamically from JS -->
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== ANIMATED 4-STEP PROCESS SECTION ==================== -->
-  <section id="process" class="process-section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">How We Work</span>
-        <h2>From first measure to final install.</h2>
-        <p>A simple, transparent process — handled by one accountable team.</p>
-      </div>
-
-      <div class="process-grid">
-        <div class="process-step reveal-step">
-          <div class="step-number-badge">1</div>
-          <h3>Free On-Site Measure</h3>
-          <p>We visit your home, take precise measurements and talk through options.</p>
-        </div>
-
-        <div class="process-step reveal-step">
-          <div class="step-number-badge">2</div>
-          <h3>Custom Quote &amp; Design</h3>
-          <p>You receive a clear, itemised quote with the right product and finish for your space.</p>
-        </div>
-
-        <div class="process-step reveal-step">
-          <div class="step-number-badge">3</div>
-          <h3>Precision Manufacture</h3>
-          <p>Your units are custom-fabricated to size with premium profiles and hardware.</p>
-        </div>
-
-        <div class="process-step reveal-step">
-          <div class="step-number-badge">4</div>
-          <h3>Professional Installation</h3>
-          <p>Our team installs cleanly and on schedule, backed by a workmanship guarantee.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== OUR PORTFOLIO GALLERY (12 IMAGES + VIEW ALL BUTTON) ==================== -->
-  <section id="portfolio" class="portfolio-section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Our Portfolio</span>
-        <h2>Completed Work by Category</h2>
-        <p>Tap any photo to open the full-screen gallery and swipe through projects with image names.</p>
-      </div>
-
-      <div class="filter-tabs" role="tablist">
-        <button class="filter-btn active" data-filter="all" id="allProjectsFilterBtn">All Projects (12)</button>
-        <button class="filter-btn" data-filter="aluminium">Aluminium Windows &amp; Doors</button>
-        <button class="filter-btn" data-filter="garage-security">Garage &amp; Security Doors</button>
-        <button class="filter-btn" data-filter="stainless-balustrades">Glass &amp; Stainless Steel</button>
-        <button class="filter-btn" data-filter="roofing-repairs">Roofing, Fascia &amp; Repairs</button>
-      </div>
-
-      <!-- To add a project card, append an object to portfolioData in the <script> below -->
-      <div class="portfolio-grid" id="portfolioGrid">
-        <!-- Rendered dynamically from JS -->
-      </div>
-
-      <!-- Button Below Portfolio to Open All Portfolio Images in Full-Screen Gallery -->
-      <div class="portfolio-cta-bottom">
-        <button type="button" class="btn btn-blue" id="viewAllPortfolioBtn" onclick="openAllPortfolioGallery()">
-          View All Portfolio Images (12 Photos) →
-        </button>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== ADD NEW SECTIONS / COLUMNS / CARDS HERE (NO EXISTING CODE CHANGED) ====================
-  Copy the block below whenever you want a brand-new section with 2, 3, or 4 columns and cards:
-
-  <section id="new-section" class="custom-section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Section Tag</span>
-        <h2>New Section Heading</h2>
-        <p>Short description for this section.</p>
-      </div>
-      <div class="cols-3">
-        <div class="info-card">
-          <h3>Card Title</h3>
-          <p>Card description goes here.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-  ======================================================================================================= -->
-
-  <!-- ==================== CONTACT US / 3 BRANCHES & QUOTE FORM (EMAIL + WHATSAPP) ==================== -->
-  <section id="contact" class="contact-section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Contact Us • 3 Branches</span>
-        <h2>Select Your Nearest Branch for a Quote</h2>
-        <p>Every enquiry is routed directly to your chosen branch team in Soweto, Ka-Bungeni, or Giyani.</p>
-      </div>
-
-      <!-- Branch Cards Grid (Add more .branch-card items here if needed) -->
-      <div class="branches-grid">
-        <div class="branch-card">
-          <span class="branch-region">Gauteng Branch</span>
-          <h3>Soweto Branch</h3>
-          <p class="branch-detail">📍 <span class="editable-highlight">[EDIT: Soweto Address]</span></p>
-          <p class="branch-detail">📞 <span class="editable-highlight">[EDIT: Soweto Phone]</span></p>
-          <p class="branch-detail">🕒 Mon – Sat: 07:30 – 17:00</p>
-          <button class="btn btn-outline-blue" style="width:100%; margin-top:8px;" onclick="selectBranchForQuote('Soweto Branch')">Enquire at Soweto →</button>
-        </div>
-
-        <div class="branch-card">
-          <span class="branch-region">Limpopo Branch</span>
-          <h3>Ka-Bungeni Branch</h3>
-          <p class="branch-detail">📍 <span class="editable-highlight">[EDIT: Ka-Bungeni Address]</span></p>
-          <p class="branch-detail">📞 <span class="editable-highlight">[EDIT: Ka-Bungeni Phone]</span></p>
-          <p class="branch-detail">🕒 Mon – Sat: 07:30 – 17:00</p>
-          <button class="btn btn-outline-blue" style="width:100%; margin-top:8px;" onclick="selectBranchForQuote('Ka-Bungeni Branch')">Enquire at Ka-Bungeni →</button>
-        </div>
-
-        <div class="branch-card">
-          <span class="branch-region">Limpopo Branch</span>
-          <h3>Giyani Branch</h3>
-          <p class="branch-detail">📍 <span class="editable-highlight">[EDIT: Giyani Address]</span></p>
-          <p class="branch-detail">📞 <span class="editable-highlight">[EDIT: Giyani Phone]</span></p>
-          <p class="branch-detail">🕒 Mon – Sat: 07:30 – 17:00</p>
-          <button class="btn btn-outline-blue" style="width:100%; margin-top:8px;" onclick="selectBranchForQuote('Giyani Branch')">Enquire at Giyani →</button>
-        </div>
-      </div>
-
-      <!-- Branch-Specific Quote Request Form -->
-      <div id="quote-section" class="quote-wrapper">
-        <div style="text-align:center; margin-bottom: 18px;">
-          <h3 style="font-size: 1.35rem; margin-bottom: 4px;">Request Your Free Branch Quote</h3>
-          <p style="color: var(--text-muted); font-size: 0.82rem;">
-            Specify your nearest branch, choose your service or repair, and send via Email or WhatsApp.
-          </p>
-        </div>
-
-        <form id="leadQuoteForm" onsubmit="submitQuote(event)">
-          <div class="form-grid">
-            <div class="form-group">
-              <label for="branchSelect">Select Branch <span class="req">*</span></label>
-              <select id="branchSelect" required>
-                <option value="" disabled selected>-- Choose Your Branch --</option>
-                <option value="Soweto Branch">Soweto Branch (Gauteng)</option>
-                <option value="Ka-Bungeni Branch">Ka-Bungeni Branch (Limpopo)</option>
-                <option value="Giyani Branch">Giyani Branch (Limpopo)</option>
-              </select>
-            </div>
-
-            <div class="form-group">
-              <label for="serviceSelect">Service Required <span class="req">*</span></label>
-              <select id="serviceSelect" required>
-                <option value="" disabled selected>-- Select Service --</option>
-                <option value="Aluminium Windows & Doors">Aluminium Windows &amp; Doors</option>
-                <option value="Garage Doors & Automation">Garage Doors &amp; Automation</option>
-                <option value="Aluminium Sliding & Folding Doors">Aluminium Sliding &amp; Folding Doors</option>
-                <option value="Security Doors & Windows">Security Doors &amp; Windows</option>
-                <option value="Glass & Stainless Steel Balustrades">Glass &amp; Stainless Steel Balustrades</option>
-                <option value="Stainless Steel Gutters (Gadas)">Stainless Steel Gutters (Gadas)</option>
-                <option value="Fascia Board Installation">Fascia Board Installation</option>
-                <option value="Stainless Steel Gates">Stainless Steel Gates</option>
-                <option value="Roof Proofing & Waterproofing">Roof Proofing &amp; Waterproofing</option>
-                <option value="Custom Stainless Steel House Numbers">Custom Stainless Steel House Numbers</option>
-                <option value="Stainless Steel Pillar Covers">Stainless Steel Pillar Covers</option>
-                <option value="Maintenance, Glass & General Repairs / Replacement">Maintenance, Glass &amp; General Repairs / Replacement</option>
-                <option value="Multiple Services / Full Home Package">Multiple Services / Full Home Package</option>
-              </select>
-            </div>
-
-            <div class="form-group">
-              <label for="custName">Full Name <span class="req">*</span></label>
-              <input type="text" id="custName" placeholder="e.g. Thabo Mokoena" required />
-            </div>
-
-            <div class="form-group">
-              <label for="custPhone">Phone / WhatsApp Number <span class="req">*</span></label>
-              <input type="tel" id="custPhone" placeholder="e.g. 072 123 4567" required />
-            </div>
-
-            <div class="form-group">
-              <label for="custEmail">Email Address</label>
-              <input type="email" id="custEmail" placeholder="you@example.com" />
-            </div>
-
-            <div class="form-group">
-              <label for="custSuburb">Your Suburb / Village <span class="req">*</span></label>
-              <input type="text" id="custSuburb" placeholder="e.g. Diepkloof / Bungeni / Giyani" required />
-            </div>
-
-            <div class="form-group full">
-              <label for="projectNotes">Sizes, Colours &amp; Project / Repair Details</label>
-              <textarea id="projectNotes" rows="2" placeholder="Sizes, colour (Charcoal, Bronze, White, Stainless Steel), broken glass/roller repairs, or roof details..."></textarea>
-            </div>
-
-            <!-- Two Send Options: Email & WhatsApp -->
-            <div class="quote-submit-row">
-              <button type="submit" class="btn btn-blue">Send Quote via Email</button>
-              <button type="button" onclick="sendViaWhatsApp()" class="btn btn-whatsapp">Send Quote via WhatsApp</button>
-            </div>
-          </div>
-        </form>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== FOOTER ==================== -->
+  <!-- Footer -->
   <footer>
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <h3 style="color: var(--text-main); margin-bottom:6px; font-size:1rem;">
-            <span class="editable-highlight">[BUSINESS NAME]</span>
-          </h3>
-          <p style="margin-bottom:8px;">
-            <span class="editable-highlight">[EDIT SLOGAN: "Precision Built. Security Assured. Crafted for Modern Living."]</span>
-          </p>
-          <p>Aluminium windows &amp; doors, garage doors, security doors, glass &amp; stainless steel balustrades, gates, gutters, fascia boards, roof proofing &amp; glass/window repairs.</p>
-        </div>
-
-        <div>
-          <h4 style="color: var(--text-main); margin-bottom:6px; font-size:0.9rem;">3 Branches</h4>
-          <p>• Soweto Branch (Gauteng)</p>
-          <p>• Ka-Bungeni Branch (Limpopo)</p>
-          <p>• Giyani Branch (Limpopo)</p>
-        </div>
-
-        <div>
-          <h4 style="color: var(--text-main); margin-bottom:6px; font-size:0.9rem;">Contact</h4>
-          <p>Email: <span class="editable-highlight">[quotes@yourdomain.co.za]</span></p>
-          <p>Phone: <span class="editable-highlight"> [+27 XX XXX XXXX]</span></p>
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <span>© 2026 <span class="editable-highlight">Bisah Trading</span>. All Rights Reserved.</span>
-        <span></span>
-      </div>
-    </div>
+    <p>&copy; <span id="year"></span> <strong>WebToolMedia Glass And Aluminum</strong>. All rights reserved.</p>
+    <p style="margin-top: 0.5rem;">
+      Follow our latest installations on <a href="https://www.facebook.com/WebToolMedia" target="_blank" rel="noopener noreferrer">Facebook</a>
+    </p>
   </footer>
 
-  <!-- ==================== FLOATING BOTTOM-RIGHT BUTTONS (WHATSAPP, FACEBOOK, INSTAGRAM) ==================== -->
-  <div class="floating-stack" aria-label="Quick Contact & Social Media">
-    <!-- [EDIT: REPLACE href="#" WITH YOUR INSTAGRAM PROFILE URL LATER] -->
-    <a href="#" target="_blank" rel="noopener noreferrer" class="fab-btn fab-instagram" aria-label="Instagram">
-      <svg viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
-      <span class="fab-label">Instagram</span>
-    </a>
-
-    <!-- [EDIT: REPLACE href="#" WITH YOUR FACEBOOK PAGE URL LATER] -->
-    <a href="#" target="_blank" rel="noopener noreferrer" class="fab-btn fab-facebook" aria-label="Facebook">
-      <svg viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg>
-      <span class="fab-label">Facebook</span>
-    </a>
-
-    <!-- [EDIT: REPLACE 27000000000 WITH YOUR REAL WHATSAPP NUMBER IN INTERNATIONAL FORMAT WITHOUT +] -->
-    <a href="https://wa.me/27000000000?text=Hello%2C%20I%20would%20like%20to%20request%20a%20quote." target="_blank" rel="noopener noreferrer" class="fab-btn fab-whatsapp" aria-label="WhatsApp">
-      <svg viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m.05 1.75c2.17 0 4.2.84 5.73 2.37 1.53 1.53 2.37 3.56 2.37 5.73 0 4.47-3.64 8.1-8.1 8.1-1.4 0-2.78-.36-4-1.05l-.29-.17-3.12.82.83-3.04-.19-.31a8.04 8.04 0 0 1-1.24-4.29c.01-4.46 3.64-8.1 8.13-8.1m4.45 6.06c-.24-.12-1.44-.71-1.66-.79-.22-.08-.39-.12-.55.12-.16.24-.63.79-.77.95-.14.16-.29.18-.53.06-.24-.12-1.02-.38-1.95-1.21-.72-.64-1.21-1.44-1.35-1.68-.14-.24-.02-.37.1-.49.11-.11.24-.29.36-.43.12-.14.16-.24.24-.41.08-.16.04-.31-.02-.43-.06-.12-.55-1.32-.75-1.81-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.22.24-.86.84-.86 2.05s.88 2.38 1 2.54c.12.16 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.52.59.19 1.12.16 1.54.1.47-.07 1.44-.59 1.64-1.16.2-.57.2-1.06.14-1.16-.06-.1-.22-.16-.46-.28z"/></svg>
-      <span class="fab-label">WhatsApp</span>
-    </a>
-  </div>
-
-  <!-- ==================== FULL-SCREEN SWIPEABLE DIGITAL GALLERY ==================== -->
-  <div class="gallery-modal" id="galleryModal" role="dialog" aria-modal="true" aria-label="Full screen photo gallery">
-    <div class="gallery-topbar">
-      <span class="gallery-counter" id="galleryCounter">1 / 12</span>
-      <button class="gallery-close" onclick="closeGallery()" aria-label="Close gallery">✕</button>
-    </div>
-
-    <button class="gallery-nav-btn gallery-prev" onclick="prevGalleryImage()" aria-label="Previous image">‹</button>
-
-    <div class="gallery-stage" id="galleryStage">
-      <img id="galleryImg" src="" alt="" />
-    </div>
-
-    <button class="gallery-nav-btn gallery-next" onclick="nextGalleryImage()" aria-label="Next image">›</button>
-
-    <div class="gallery-footer-info">
-      <h4 class="gallery-image-name" id="galleryImageName"></h4>
-      <p class="gallery-image-meta" id="galleryImageMeta"></p>
-      <p class="gallery-swipe-tip">Swipe left or right • Tap ‹ / › or press ← / → keys</p>
-    </div>
-  </div>
-
-  <!-- ==================== INTERACTIVE JAVASCRIPT ==================== -->
+  <!-- Scripts -->
   <script>
-    // 1. Services Catalog — ADD NEW SERVICE CARDS BY PUSHING/APPENDING AN OBJECT HERE
-    const servicesData = [
-      {
-        name: 'Aluminium Windows & Doors',
-        categoryLabel: 'Architectural Glass',
-        meta: 'Custom top-hung, side-hung, casement windows & pivot entrance doors',
-        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0006.jpg?raw=true'
-      },
-      {
-        name: 'Garage Doors & Automation',
-        categoryLabel: 'Sectional & Roll-Up',
-        meta: 'Aluminium, glass & aluzinc sectional garage doors with heavy-duty motors',
-        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0064.jpg?raw=true'
-      },
-      {
-        name: 'Aluminium Sliding & Folding Doors',
-        categoryLabel: 'Patio & Stacker Systems',
-        meta: 'Smooth-glide patio sliding doors & multi-panel stacker folding doors',
-        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0063.jpg?raw=true'
-      },
-      {
-        name: 'Security Doors & Windows',
-        categoryLabel: 'Max Protection',
-        meta: 'Reinforced security gates, burglar bars & slam-lock security doors',
-        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0023.jpg?raw=true'
-      },
-      {
-        name: 'Glass & Stainless Steel Balustrades',
-        categoryLabel: 'Balconies & Staircases',
-        meta: 'Toughened safety glass & brushed 304 stainless steel balustrades',
-        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0037.jpg?raw=true'
-      },
-      {
-        name: 'Stainless Steel Fascia Board & Gutters Installation',
-        categoryLabel: 'Corrosion-Free Drainage',
-        meta: 'Seamless, rust-proof stainless steel gutters & downpipes',
-        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0059.jpg?raw=true'
-      },
-      {
-        name: 'Burial Stands Installation',
-        categoryLabel: 'Roofline Finishing',
-        meta: 'Weather-resistant fibre-cement & PVC fascia and barge boards',
-        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0007.jpg?raw=true'
-      },
-      {
-        name: 'Stainless Steel Gates',
-        categoryLabel: 'Custom Fabrication',
-        meta: '304-grade brushed stainless steel sliding driveway & pedestrian gates',
-        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0072.jpg?raw=true'
-      },
-      {
-        name: 'Roof Proofing & Waterproofing',
-        categoryLabel: 'Leak Protection',
-        meta: 'Torch-on waterproofing, rubberised roof coatings & ridge sealing',
-        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0077.jpg?raw=true'
-      },
-      {
-        name: 'Custom Stainless Steel House Numbers',
-        categoryLabel: 'Entrance Signage',
-        meta: 'Modern, custom-made stainless steel house numbers with premium finishes, designed to enhance your property\'s entrance and street appeal.',
-        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0082.jpg?raw=true'
-      },
-      {
-        name: 'Stainless Steel Pillar Covers',
-        categoryLabel: 'Pillar Cladding',
-        meta: 'Custom-fabricated stainless steel pillar cladding and covers, providing a sleek, modern finish and added protection for entrance pillars and columns.',
-        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0056.jpg?raw=true'
-      },
-      {
-        name: 'Maintenance, Glass & General Repairs / Replacement',
-        categoryLabel: 'Repairs & Maintenance',
-        meta: 'Broken window/door glass replacement, sliding rollers, hinges, locks, roof & gutter maintenance',
-        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0031.jpg?raw=true'
-      }
-      // ADD NEW SERVICE OBJECT HERE:
-      // , { name: 'New Service Title', categoryLabel: 'Tag', meta: 'Description', img: 'https://...' }
-    ];
+    document.getElementById('year').textContent = new Date().getFullYear();
 
-    // 2. Portfolio Gallery Items — ADD NEW PORTFOLIO CARDS BY APPENDING AN OBJECT HERE
-    const portfolioData = [
-      {
-        name: '',
-        categoryLabel: '',
-        categoryKey: 'aluminium',
-        meta: '',
-        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0001.jpg?raw=true'
-      },
-      {
-        name: '',
-        categoryLabel: '',
-        categoryKey: 'stainless-balustrades',
-        meta: '',
-        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0000.jpg?raw=true'
-      },
-      {
-        name: '',
-        categoryLabel: '',
-        categoryKey: 'garage-security',
-        meta: '',
-        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0015.jpg?raw=true'
-      },
-      {
-        name: '',
-        categoryLabel: '',
-        categoryKey: 'stainless-balustrades',
-        meta: '',
-        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0002.jpg?raw=true'
-      },
-      {
-        name: '',
-        categoryLabel: '',
-        categoryKey: 'roofing-repairs',
-        meta: '',
-        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0003.jpg?raw=true'
-      },
-      {
-        name: '',
-        categoryLabel: '',
-        categoryKey: 'garage-security',
-        meta: '',
-        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0004.jpg?raw=true'
-      },
-      {
-        name: '',
-        categoryLabel: '',
-        categoryKey: 'aluminium',
-        meta: '',
-        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0008.jpg?raw=true'
-      },
-      {
-        name: '',
-        categoryLabel: '',
-        categoryKey: 'roofing-repairs',
-        meta: '',
-        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0010.jpg?raw=true'
-      },
-      {
-        name: '',
-        categoryLabel: '',
-        categoryKey: 'aluminium',
-        meta: '',
-        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0013.jpg?raw=true'
-      },
-      {
-        name: '',
-        categoryLabel: '',
-        categoryKey: 'stainless-balustrades',
-        meta: '',
-        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0024.jpg?raw=true'
-      },
-      {
-        name: '',
-        categoryLabel: '',
-        categoryKey: 'garage-security',
-        meta: '',
-        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0027.jpg?raw=true'
-      },
-      {
-        name: '',
-        categoryLabel: '',
-        categoryKey: 'roofing-repairs',
-        meta: '',
-        img: 'https://github.com/Tp-Master/CPM_GARAGE/blob/main/Images/IMG-20261210-WA0069.jpg?raw=true'
-      }
-      
-      // ADD NEW PORTFOLIO OBJECT HERE:
-      // , { name: 'Project Name', categoryLabel: 'Category', categoryKey: 'aluminium', meta: 'Details', img: 'https://...' }
-    ];
+    // Mobile Menu Toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
 
-    let filteredPortfolioList = [...portfolioData];
-    let activeGalleryList = [...portfolioData];
-    let currentGalleryIndex = 0;
-
-    function syncPortfolioCounts() {
-      const total = portfolioData.length;
-      const allBtn = document.getElementById('allProjectsFilterBtn');
-      const viewAllBtn = document.getElementById('viewAllPortfolioBtn');
-      if (allBtn) allBtn.textContent = `All Projects (${total})`;
-      if (viewAllBtn) viewAllBtn.textContent = `View All Portfolio Images (${total} Photos) →`;
-    }
-
-    function renderServices() {
-      const grid = document.getElementById('servicesGrid');
-      grid.innerHTML = servicesData.map((item, idx) => {
-        const safeName = item.name.replace(/'/g, "\\'");
-        return `
-          <article class="service-card">
-            <div class="service-img-wrap" onclick="openGalleryWithList(servicesData, ${idx})">
-              <span class="service-badge">${item.categoryLabel}</span>
-              <img src="${item.img}" alt="${item.name}" loading="lazy" />
-              <span class="view-pill">⛶ Full Screen</span>
-            </div>
-            <div class="service-body">
-              <h3>${item.name}</h3>
-              <p>${item.meta}</p>
-              <button type="button" class="btn btn-blue" style="width:100%;" onclick="enquireService('${safeName}')">
-                Get Quote →
-              </button>
-            </div>
-          </article>
-        `;
-      }).join('');
-    }
-
-    function renderPortfolio(filter = 'all') {
-      syncPortfolioCounts();
-      const grid = document.getElementById('portfolioGrid');
-      filteredPortfolioList = filter === 'all'
-        ? [...portfolioData]
-        : portfolioData.filter(item => item.categoryKey === filter);
-
-      grid.innerHTML = filteredPortfolioList.map((item, idx) => `
-        <div class="portfolio-item" onclick="openGalleryWithList(filteredPortfolioList, ${idx})">
-          <img src="${item.img}" alt="${item.name}" loading="lazy" />
-          <span class="gallery-badge">⛶ Gallery</span>
-          <div class="portfolio-overlay">
-            <span class="portfolio-cat">${item.categoryLabel}</span>
-            <h4>${item.name}</h4>
-            <p>${item.meta}</p>
-          </div>
-        </div>
-      `).join('');
-    }
-
-    // Opens ALL portfolio images in full-screen gallery from the button below portfolio
-    function openAllPortfolioGallery() {
-      openGalleryWithList(portfolioData, 0);
-    }
-
-    // Full-Screen Swipeable Gallery Logic
-    function openGalleryWithList(list, startIndex = 0) {
-      activeGalleryList = list;
-      currentGalleryIndex = startIndex;
-      updateGalleryDisplay();
-      document.getElementById('galleryModal').classList.add('open');
-      document.body.style.overflow = 'hidden';
-    }
-
-    function closeGallery() {
-      document.getElementById('galleryModal').classList.remove('open');
-      document.body.style.overflow = '';
-    }
-
-    function updateGalleryDisplay() {
-      const item = activeGalleryList[currentGalleryIndex];
-      if (!item) return;
-      const imgEl = document.getElementById('galleryImg');
-      imgEl.style.opacity = '0.35';
-      imgEl.src = item.img;
-      imgEl.alt = item.name;
-      imgEl.onload = () => { imgEl.style.opacity = '1'; };
-
-      document.getElementById('galleryImageName').textContent = item.name;
-      document.getElementById('galleryImageMeta').textContent = `${item.categoryLabel} — ${item.meta}`;
-      document.getElementById('galleryCounter').textContent = `${currentGalleryIndex + 1} / ${activeGalleryList.length}`;
-    }
-
-    function nextGalleryImage() {
-      currentGalleryIndex = (currentGalleryIndex + 1) % activeGalleryList.length;
-      updateGalleryDisplay();
-    }
-
-    function prevGalleryImage() {
-      currentGalleryIndex = (currentGalleryIndex - 1 + activeGalleryList.length) % activeGalleryList.length;
-      updateGalleryDisplay();
-    }
-
-    // Touch Swipe Support in Full-Screen Gallery
-    let swipeStartX = 0;
-    const galleryModalEl = document.getElementById('galleryModal');
-
-    galleryModalEl.addEventListener('touchstart', (e) => {
-      swipeStartX = e.changedTouches[0].clientX;
-    }, { passive: true });
-
-    galleryModalEl.addEventListener('touchend', (e) => {
-      const swipeEndX = e.changedTouches[0].clientX;
-      const diff = swipeEndX - swipeStartX;
-      if (Math.abs(diff) > 45) {
-        if (diff < 0) nextGalleryImage();
-        else prevGalleryImage();
-      }
-    }, { passive: true });
-
-    document.addEventListener('keydown', (e) => {
-      if (!galleryModalEl.classList.contains('open')) return;
-      if (e.key === 'Escape') closeGallery();
-      if (e.key === 'ArrowRight') nextGalleryImage();
-      if (e.key === 'ArrowLeft') prevGalleryImage();
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
     });
 
-    // Portfolio Category Filter Tabs
-    document.querySelectorAll('.filter-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        renderPortfolio(btn.dataset.filter);
-      });
-    });
+    // Close mobile menu and smooth scroll when a nav link is clicked
+    document.querySelectorAll('.nav-links a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        navLinks.classList.remove('open');
 
-    function closeMobileMenu() {
-      document.getElementById('navMenu').classList.remove('show');
-    }
-
-    function enquireService(serviceTitle) {
-      document.getElementById('serviceSelect').value = serviceTitle;
-      document.getElementById('quote-section').scrollIntoView({ behavior: 'smooth' });
-      document.getElementById('branchSelect').focus();
-    }
-
-    function selectBranchForQuote(branchName) {
-      const select = document.getElementById('branchSelect');
-      select.value = branchName;
-      document.getElementById('quote-section').scrollIntoView({ behavior: 'smooth' });
-      select.focus();
-    }
-
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('in-view');
+        const targetId = this.getAttribute('href');
+        const targetElement = document.querySelector(targetId);
+        if (targetElement) {
+          targetElement.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+          });
         }
       });
-    }, { threshold: 0.15 });
+    });
 
-    document.querySelectorAll('.reveal-step').forEach(step => observer.observe(step));
+    // Scroll Reveal Intersection Observer
+    const revealElements = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {
+      threshold: 0.12,
+      rootMargin: "0px 0px -40px 0px"
+    });
 
-    // Shared Enquiry Builder for Email & WhatsApp
-    function buildEnquiryMessage() {
-      const branch = document.getElementById('branchSelect').value;
-      const service = document.getElementById('serviceSelect').value;
-      const name = document.getElementById('custName').value.trim();
-      const phone = document.getElementById('custPhone').value.trim();
-      const email = document.getElementById('custEmail').value.trim();
-      const suburb = document.getElementById('custSuburb').value.trim();
-      const notes = document.getElementById('projectNotes').value.trim();
-
-      if (!branch || !service || !name || !phone || !suburb) {
-        alert('Please select your Branch (Soweto, Ka-Bungeni, or Giyani), choose a Service, and fill in your Name, Phone, and Suburb.');
-        return null;
-      }
-
-      return `NEW BRANCH QUOTE ENQUIRY\n` +
-             `Branch: ${branch}\n` +
-             `Service Required: ${service}\n` +
-             `Customer: ${name}\n` +
-             `Phone: ${phone}\n` +
-             `Email: ${email || 'Not provided'}\n` +
-             `Location: ${suburb}\n\n` +
-             `Project / Repair Details:\n${notes || 'None provided'}`;
-    }
-
-    function submitQuote(e) {
-      e.preventDefault();
-      const msg = buildEnquiryMessage();
-      if (!msg) return;
-      const branch = document.getElementById('branchSelect').value;
-      // [EDIT: REPLACE quotes@yourdomain.co.za WITH YOUR REAL BUSINESS EMAIL]
-      const businessEmail = 'quotes@yourdomain.co.za';
-      window.location.href = `mailto:${businessEmail}?subject=${encodeURIComponent('Quote Request - ' + branch)}&body=${encodeURIComponent(msg)}`;
-    }
-
-    function sendViaWhatsApp() {
-      const msg = buildEnquiryMessage();
-      if (!msg) return;
-      // [EDIT: REPLACE 27000000000 WITH YOUR REAL WHATSAPP NUMBER IN INTERNATIONAL FORMAT WITHOUT +]
-      const whatsappNumber = '27000000000';
-      window.open(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(msg)}`, '_blank');
-    }
-
-    // Initialize
-    renderServices();
-    renderPortfolio('all');
+    revealElements.forEach(el => revealObserver.observe(el));
   </script>
 </body>
 </html>
